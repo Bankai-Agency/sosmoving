@@ -33,9 +33,22 @@ export async function generateStaticParams() {
  * registry, not from the slug.
  */
 function originalPath(slug: string): string {
+  const override = SERVICE_COPY_SOURCES[slug];
+  if (override) return override;
   const entry = getAllCitySlugs().find((c) => c.slug === slug);
   return entry?.parentSlug ? `/${entry.parentSlug}/${slug}` : `/${slug}`;
 }
+
+/**
+ * Copies taken from a service page rather than a city page: their slug is not
+ * a city, so the canonical has to be named here. Client request of 01.12.2026
+ * (Anton): the long-distance page with Portland, OR and Seattle, WA in the
+ * headings, ads only.
+ */
+const SERVICE_COPY_SOURCES: Record<string, string> = {
+  'long-distance-movers-portland': '/services/long-distance-movers',
+  'long-distance-movers-seattle': '/services/long-distance-movers',
+};
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
