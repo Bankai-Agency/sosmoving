@@ -42,11 +42,11 @@ function originalPath(slug: string): string {
 /**
  * Copies taken from a service page rather than a city page: their slug is not
  * a city, so the canonical has to be named here. Client request of 01.12.2026
- * (Anton), shaped by Женя: one ad-only copy of the long-distance page for
- * moves from Seattle and Vancouver, WA.
+ * (Anton), shaped by Женя: one ad-only copy of the long-distance page with
+ * Seattle, WA and Portland, OR in place of Los Angeles.
  */
 const SERVICE_COPY_SOURCES: Record<string, string> = {
-  'long-distance-movers-seattle-vancouver': '/services/long-distance-movers',
+  'long-distance-movers-seattle-portland': '/services/long-distance-movers',
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
