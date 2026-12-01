@@ -746,10 +746,15 @@ if (document.getElementById("exit-popup")) {
     setTimeout(function () {
       tracks.forEach(function (t, i) {
         if (t.style.transform !== before[i]) return; // IX2 работает сам
+        // y: 0 matters. On the service pages the left track arrives with
+        // Webflow's rest state already inline (translate3d(0, 100%, 0));
+        // GSAP reads that as a pixel y and keeps it under its own yPercent,
+        // so the track ran one full height too low and the top of the
+        // mask stayed empty (Женя, 01.12.2026, /services/long-distance-movers).
         if (t.classList.contains('is-left-track')) {
-          gsap.fromTo(t, { yPercent: 100 }, { yPercent: 0, duration: 10, ease: 'none', repeat: -1 });
+          gsap.fromTo(t, { yPercent: 100, y: 0 }, { yPercent: 0, duration: 10, ease: 'none', repeat: -1 });
         } else {
-          gsap.fromTo(t, { yPercent: 0 }, { yPercent: 100, duration: 10, ease: 'none', repeat: -1 });
+          gsap.fromTo(t, { yPercent: 0, y: 0 }, { yPercent: 100, duration: 10, ease: 'none', repeat: -1 });
         }
       });
     }, 2000);
