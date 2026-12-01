@@ -545,8 +545,11 @@ body.sos-lightbox-lock #chatbase-message-bubbles {
   }
   /* Review cards: run on to the edge of the screen like they do at 1440,
      instead of being cut at the container. The left side stays clipped so
-     cards do not slide under the rating card. */
-  .section-reviews .reviews-slider-wrapper {
+     cards do not slide under the rating card. Two section names carry the
+     same block: .section-reviews on the long-distance template and
+     .reviews-section on the home page, cities and services. Both clip at
+     their own edge, so the cards cannot widen the page. */
+  :is(.section-reviews, .reviews-section) .reviews-slider-wrapper {
     min-width: 0;
     overflow: visible;
     clip-path: inset(-1rem -100vw -1rem 0);
