@@ -44,7 +44,7 @@ Local movers are not required to have a USDOT by federal law. However, it’s wo
 ![Tempting Quotes and Mode of Payment](../../assets/cdn/645ab1d97922878b6f5bef7f/645ab1d979228722935bf236_get-everything-in-writing-read-thoroughly-your-agreement.png)
 ## Tempting Quotes and Mode of Payment
 
-A mover’s fees might be competitive vis-à-vis the [average price range](/blog/how-much-do-movers-cost-cost-of-hiring-a-moving-company-in-2022) in the industry, but **the lowest estimates can be fooling.**
+A mover’s fees might be competitive vis-à-vis the [average price range](/blog/average-cost-of-moving-in-los-angeles) in the industry, but **the lowest estimates can be fooling.**
 
 Some companies (not necessarily scammers) use low quotes as bait to lure gullible customers, but it is not until when your belongings are in their custody that the games begin. Chances are you might end up paying more than you bargained for.
 

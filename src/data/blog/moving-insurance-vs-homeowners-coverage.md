@@ -1,10 +1,10 @@
 ---
 slug: "moving-insurance-vs-homeowners-coverage"
-title: "Moving Insurance vs Homeowners Coverage: Which Protects You in 2026"
-metaDescription: "Moving insurance vs homeowners coverage — what actually protects your belongings during a move? Compare options before your LA move. 909-443-0004"
+title: "Does Homeowners Insurance Cover Moving? What It Pays For"
+metaDescription: "Homeowners insurance can cover belongings in transit for perils like fire and theft, and it excludes mover breakage. See who pays in six moving scenarios."
 featuredImage: "/images/blog/6995a1f35124d142b587f114_moving-insurance-vs-homeowners-coverage.png"
 publishDate: "February 18, 2026"
-lastUpdated: "February 18, 2026"
+lastUpdated: "December 1, 2026"
 category: "moving-day-preparation"
 categories: ["moving-day-preparation"]
 readTime: ""
@@ -14,114 +14,98 @@ author:
   photo: ""
 ---
 
-Your homeowners insurance probably will not pay a cent if movers drop your television. I tell customers this every week at SOS Moving, and the reaction is almost always the same — disbelief, then concern. The truth is, standard homeowners and renters policies carry exclusions for damage that happens during loading, transit, and unloading, and most people discover this only after filing a denied claim.
+Homeowners insurance covers moving in part: the [Insurance Information Institute (Triple-I)](https://www.iii.org/article/getting-the-right-insurance-coverage-for-moving) says the policy covers belongings in transit and in storage but excludes damage done by movers handling them. The covered causes depend on your policy. Your deductible applies to every claim for belongings in transit, the [National Association of Insurance Commissioners (NAIC)](https://content.naic.org/article/consumer-insight-leaving-home-insurance-considerations-move) notes. Breakage by the crew falls to the mover's valuation coverage.
 
-This guide compares homeowners coverage against moving company insurance for Los Angeles moves in 2026, breaks down what each option actually protects, and shows you how to close the gaps before moving day — not after.
+## What does homeowners insurance cover during a move?
 
-## How Homeowners Insurance Handles Moving Damage
+Your policy's list of covered causes decides it: under many standard homeowners policies, personal property is covered for specific causes of loss listed in the policy, called named perils, [American Family](https://www.amfam.com/resources/articles/at-home/homeowners-coverage-and-moving) explains. Triple-I includes theft, disappearance and fire among the perils homeowners and renters policies cover in transit and in storage. A truck accident can count too. If a moving truck overturns, the loss can be covered when the event falls within your policy terms, American Family says. [Liberty Mutual](https://www.libertymutual.com/insurance-resources/property/moving-home-insurance) advises checking your policy for exclusions and limits.
 
-Homeowners and renters policies cover your belongings against named perils: fire, theft, vandalism, certain water damage. Most policies extend this protection to items temporarily away from your home, which is why the assumption exists that you are covered during a move.
+### Are belongings in storage covered?
 
-The problem hides in the exclusions. Damage caused by handling, loading, and transport is not a named peril — it is an accident during transit. Your insurer draws a hard line here. A mover drops a dresser and cracks the frame? Denied. Boxes shift in the truck and dishes break? Denied. These are mechanical and handling events, not covered perils.
+It depends on the insurer: Liberty Mutual, for one, applies 100% of personal property coverage to belongings in a formal storage unit. Triple-I counts storage facilities among the places homeowners and renters policies cover. It also notes that trip transit insurance excludes flooding at a storage facility.
 
-What about the coverage that does extend off-premises? Most policies cap it at 10 percent of your total insured value, and your deductible still applies. If your deductible is $1,000 and the damage totals $1,200, you are filing paperwork for a $200 check — and risking a premium increase on your next renewal.
+## Does homeowners insurance cover moving damage caused by movers?
 
-There is also a timing gap most people miss entirely. If your old lease ended Tuesday and your new lease starts Thursday, you may have no active residential policy covering those belongings at all. Homeowners insurance protects items at a fixed address. The hours your furniture spends on a truck and in limbo between addresses create a gray zone that insurers interpret in their favor, not yours.
+No: Triple-I states that homeowners and renters policies do not pay for damage done while movers pack or physically move your belongings. That exclusion takes in a dresser dropped on the stairs and plates cracked in a box. American Family gives the same warning about poor packing and improper handling.
 
-## What Moving Companies Are Required to Offer
+Handling damage belongs to the mover. Under federal rules, an interstate mover answers for the goods it carries at the valuation level you choose ([FMCSA](https://www.fmcsa.dot.gov/consumer-protection/protect-your-move/are-you-moving/liability-protection)). Released Value pays at most 60 cents per pound per article; Full Value Protection pays replacement value.
 
-Every licensed moving company in California must offer cargo coverage under [California Public Utilities Commission](https://www.cpuc.ca.gov/)regulations. This is not optional — it is a legal requirement. But the default coverage is far thinner than most people realize.
+## How much does the policy pay after the deductible?
 
-$0.60 per pound per item. That is the default, called released value protection. It comes at no extra charge with every move, and it sounds reasonable until you do the math. Your 30-pound flat-screen TV worth $1,800? Covered for $18. A 50-pound antique mirror worth $3,000? Covered for $30. The payout has almost no relationship to actual value.
+A covered loss on the move is paid minus your deductible, which NAIC says applies to any claim for belongings in transit. A loss smaller than the deductible pays nothing. NAIC also expects homeowners and renters policies to give limited coverage for belongings in transit, so get the exact terms from your agent in writing.
 
-Full value protection is the second tier, and this is where real coverage begins. Under this option, your moving company must repair, replace, or reimburse you at current market value for any item lost or damaged during the move. It typically costs 1 to 3 percent of your total declared shipment value, with deductibles ranging from $250 to $500. For a household declared at $50,000, expect to pay $500 to $1,500 for genuine protection.
+Two numbers decide the result: the personal property limit and the deductible. Liberty Mutual advises updating that limit after buying or selling major items.
 
-I help customers choose between these options before every move at SOS Moving. Our rates start at $119 per hour for a two-person crew Monday through Thursday and $135 per hour Friday through Sunday as of early 2026, and those rates already include premium moving blankets, unlimited shrink wrap, furniture wrapping, and the careful handling that prevents most damage from happening in the first place.
+## Which coverage pays in common moving scenarios?
 
-## The Gap That Costs People Thousands
+The cause of the loss decides who pays: theft and fire can fall under the homeowners policy, while crew breakage falls under the mover's valuation coverage. The table matches six common losses to three kinds of cover.
 
-Here is a scenario I see play out regularly. A couple moves from a two-bedroom apartment in Echo Park to a townhouse in Burbank. During unloading, their $3,000 sectional sofa gets a deep tear and an $800 floor lamp shatters.
+| What happens                                   | Homeowners or renters policy                                       | Mover's valuation coverage                                                                                                                                                                     | Trip transit insurance              |
+|------------------------------------------------|--------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|
+| Fire in the truck or the storage unit          | A covered peril in transit and storage; your deductible applies    | Pays at the level you chose: 60 cents per pound per article, or replacement value under Full Value                                                                                             | Covered                             |
+| Theft or disappearance on the way              | A covered peril; your deductible applies                           | Pays at the level you chose                                                                                                                                                                    | Covered                             |
+| The crew drops a TV or a dresser               | Not covered: handling damage                                       | The basic level pays by weight, so a 25-pound TV returns $15; under Full Value the mover repairs, replaces or pays cash                                                                       | Not covered: breakage is excluded   |
+| Dishes break inside a box you packed           | Not covered: handling damage                                       | California: no liability for breakage of china or glassware in normal handling unless the mover packed it; interstate: harder to prove                                                         | Not covered: breakage is excluded   |
+| A TV or appliance stops working, box undamaged | Not covered when handling caused it                                | California: no liability for mechanical or electrical failure without exterior damage                                                                                                          | Not covered: breakage is excluded   |
+| Jewelry or cash goes missing                   | Theft is a covered peril; a floater protects jewelry at full value | Interstate: items worth more than $100 per pound can be limited unless you list them in the shipping documents (FMCSA). California: declare each item of extraordinary value on the inventory | Theft and disappearance are covered |
 
-They call their renters insurance company. Claim denied — damage during professional moving is excluded. They fall back on the moving company's released value protection. The sofa weighs about 150 pounds: $90 payout. The lamp weighs 10 pounds: $6. Total recovery on $3,800 worth of damage? Exactly $96.
+Sources: Triple-I (homeowners, renters, trip transit, Full Value repairs), FMCSA and the California tariff (mover column), NAIC (deductible).
 
-This is not an edge case. It happens when people assume coverage exists without confirming it. The fix is not complicated, but it needs to happen before your move, not after. Either purchase full value protection through your mover, confirm in writing with your homeowners insurer that transit damage is explicitly covered, or buy standalone moving insurance from a third-party provider.
+Row four is the trap for California moves. Dishes you packed yourself that break in normal handling fall outside all three columns. The homeowners policy excludes handling damage, and so does trip transit insurance. California's [Maximum Rate Tariff 4](https://bhgs.dca.ca.gov/forms_pubs/2026_max_rate_tariff.pdf), issued by the Bureau of Household Goods and Services (BHGS), frees the mover from such breakage unless it packed the items.
 
-That third option — standalone moving insurance — is something most people do not know exists. Companies that specialize in transit coverage offer policies designed specifically for household goods in motion, with premiums typically running $100 to $300 for a local move.
+The practical fix is to let the mover pack the fragile boxes. SOS Moving's packing services page states that items customers pack themselves are not covered by its moving insurance. The BHGS tariff also advises carrying money, jewelry and important papers yourself.
 
-## Side-by-Side: What Each Option Actually Covers
+## What fills the gap your homeowners policy leaves?
 
-**Homeowners / Renters Insurance:** Covers belongings against named perils at your residence. Limited off-premises extension, usually 10 percent of total coverage. Does not cover handling or transit damage. Deductible applies. Filing a claim may raise premiums. You are already paying for it.
+Five kinds of coverage close the gap, from the mover's valuation to a floater for high-value items (Triple-I, FMCSA).
 
-**Released Value Protection (mover's default):** Covers every item at $0.60 per pound regardless of actual value. Free, automatic, no deductible. Applies specifically to damage during the move. Payout rarely matches replacement cost.
+- **Mover's valuation.** Interstate movers must offer Full Value Protection and Released Value at no more than 60 cents per pound per article (FMCSA). Within California, the BHGS tariff effective January 1, 2026 adds Actual Cash Value and defaults to actual cash value up to $20,000 when you declare no value. The [guide to moving valuation coverage](/blog/moving-insurance-valuation-coverage-guide) compares the levels and their maximum rates.
+- **Separate liability coverage through the mover.** The mover pays up to 60 cents per pound per article, and the insurer pays the rest up to the policy limit. The mover must give you a written record of the policy.
+- **Trip transit insurance.** It covers theft, disappearance and fire in transit or storage, at full value or as excess over the mover's coverage, and excludes breakage and flooding at a storage facility.
+- **Special perils contents coverage.** It adds breakage, except for fragile items.
+- **A floater.** It protects listed valuables such as jewelry, collectibles, china and fine art at full value; Liberty Mutual suggests scheduled personal property endorsements for jewelry, collectibles and expensive equipment.
 
-**Full Value Protection (mover's upgrade):** Covers items at current market replacement value. Costs 1-3 percent of declared value. Deductible typically $250-$500. Clear claims process directly through the moving company.
+Before you buy third-party movers insurance, FMCSA suggests checking your homeowners policy. As of November 2026, SOS Moving's FAQ lists its basic coverage at 60 cents per pound per item. For full value coverage, it points customers to additional insurance from its third-party partner, Baker International.
 
-**Third-Party Moving Insurance:** Covers full declared value during transit, loading, and unloading. Independent from both homeowners policy and mover's coverage. Premiums based on total value and distance. Streamlined claims process built for moving damage.
+## What changes if you move yourself?
 
-For most LA moves involving furniture and electronics worth more than a few thousand dollars, full value protection through your mover or a third-party policy provides the most reliable coverage.
+Your homeowners policy can extend to belongings you move yourself, American Family says, but coverage depends on the situation and the cause of the damage. Liberty Mutual adds that some policies exclude breakage. The rented truck needs its own cover. Triple-I advises buying the rental company's collision damage waiver, since it expects your collision and comprehensive coverage not to transfer to a non-owned moving van. NAIC describes two more counter options: Supplemental Liability Insurance for claims by other parties and a Limited Damage Waiver for damage to the truck.
 
-## What to Verify Before Moving Day
+American Family suggests asking your agent four questions before you rent. They cover whether your auto policy applies to the truck, physical damage to it, liability and whether to add the rental company's coverage.
 
-Start with a phone call to your homeowners or renters insurance company. Do not skim the policy summary — call an agent and ask directly: "Does my policy cover damage caused during a professional move, including loading, transit, and unloading?" Ask about exclusions. Get the answer documented in your account notes or in an email.
+## When should your policy move to the new home?
 
-Next, have the coverage conversation with your moving company. A reputable mover explains both released value and full value protection clearly and gives you time to decide before moving day. If a company dodges [this conversation or cannot explain their coverage](/blog/moving-quotes-how-to-compare-apples-to-apples), treat that as a serious warning sign.
+Start coverage on the new home the day you take ownership or move in, and keep the old policy until the sale closes, Liberty Mutual advises. A mortgage lender can require proof of homeowners insurance at closing. Bind the new policy before that date.
 
-**Want clarity on exactly what is covered? Call SOS Moving at **[**909-443-0004**](tel:9094430004)** or **[**request your free estimate**](/free-estimate)** — I walk every customer through their coverage options before we book anything.**
-![](../../assets/cdn/645ab1d97922878b6f5bef7f/6995a2854e339372374f02d5_moving-insurance-vs-homeowners-coverage.png)
-## Protecting High-Value and Specialty Items
+NAIC recommends giving your agent the move timeline so coverage transfers on time. Confirm in the same call that your belongings are covered during the move itself.
 
-Standard coverage — from any source — is almost never adequate for items where weight and value have no relationship. A painting worth $10,000 might weigh two pounds. A vintage guitar worth $5,000 weighs eight pounds. Released value protection would cover them for $1.20 and $4.80 respectively.
+## What should you check before moving day and at delivery?
 
-For individual items worth more than $5,000, consider scheduling them on your homeowners policy as a separate rider. This type of coverage, sometimes called a floater, protects specific high-value items against a broader range of perils — often including accidental damage during a move. Premiums typically run $1 to $2 per $100 of value per year.
+Six checks protect a claim, from a call to your agent to a written claim within nine months of delivery (NAIC, FMCSA, BHGS).
 
-Professional [white-glove moving service](/services/white-glove-movers) adds another layer of protection through prevention. Custom crating for artwork, specialized wrapping for antiques, and experienced handling for pianos and pool tables reduce risk before insurance even enters the picture. At SOS Moving, our $200 piano moving fee covers a four-person crew with the training and equipment to handle instruments that most general movers will not touch.
+1.  Ask your agent which perils cover your things in transit and storage, and the deductible (NAIC).
+2.  Update your home inventory before packing (Triple-I). NAIC suggests photos and a list as you unpack.
+3.  Ask the mover which valuation level the contract uses. In California, no declared value means actual cash value up to $20,000 (BHGS tariff, effective January 1, 2026).
+4.  List items worth more than $100 per pound in the shipping documents, or the mover can limit its liability for them (FMCSA).
+5.  At delivery, note damage on the paperwork and get the crew's signature before the truck leaves (NAIC, BHGS).
+6.  File a written claim within nine months of delivery (FMCSA, BHGS). With SOS Moving, also report damage in writing within 24 hours after the move, per its company policy.
 
-## Filing a Claim When Damage Happens
+Prevention shortens that list. On SOS Moving's [local moves in Los Angeles](/services/local-moving), blankets, shrink wrap, packing tape, wardrobe boxes, furniture disassembly and reassembly, and TV unmounting come at no extra charge. For dishes, glassware and mirrors, its company policy drops the need to prove crew negligence when the crew both packs and unpacks them.
 
-Document everything immediately. Photos of the damage, the packaging used, the surrounding area. Note the exact time and what happened. If the crew is still present, have the lead acknowledge the damage on your bill of lading before they leave — this single step makes the biggest difference in successful claims.
+## Frequently asked questions
 
-**Against your mover's coverage:** File a written claim within nine months of delivery. The company has 30 days to acknowledge and 120 days to resolve under [federal regulations](https://www.transportation.gov/). Keep copies of everything.
+### Does renters insurance cover moving?
 
-**Against your homeowners policy:** Contact your insurer immediately. Be prepared for them to investigate whether the damage falls under a covered peril or an excluded transit event. Written documentation of what happened strengthens your position significantly.
+Renters insurance follows the same rules during a move, according to Triple-I. Belongings are covered in transit and in storage, and damage done while movers handle them is excluded.
 
-**Against third-party moving insurance:** Follow the policy's claims process. These providers typically resolve faster than homeowners insurers because their entire business is built around transit damage.
+### Does home insurance cover moving if you hire movers?
 
-The one thing that helps across all three: a detailed inventory with photos created before the move begins. Photograph valuable items from multiple angles, note pre-existing wear, and keep receipts or appraisals accessible. This is the difference between a paid claim and a disputed one.
+Partly: the policy covers perils such as theft or fire on the road and excludes damage the movers cause while handling your things (Triple-I). That damage is the mover's responsibility at the valuation level you chose, and the [moving valuation coverage guide](/blog/moving-insurance-valuation-coverage-guide) compares those levels.
 
-## Why the Best Insurance Is a Move Where Nothing Breaks
+### Does homeowners insurance cover items in a moving truck?
 
-Every coverage option compensates you after something goes wrong. Prevention means nothing goes wrong in the first place. The question I ask customers who are debating coverage levels is simple: "Would you rather get a check for your broken dresser, or have your dresser arrive intact?"
+It can: theft, disappearance and fire count as perils in transit (Triple-I). If the truck overturns, American Family says the loss can be covered when the event falls within your policy terms.
 
-At SOS Moving, every job includes premium moving blankets, unlimited shrink wrap, heavy-duty packing tape, and wardrobe boxes — no extra charge. Our crews wrap and protect furniture before it leaves your home, [disassemble and reassemble](/blog/moving-services-complete-list-whats-actually-needed) what needs it, and use techniques refined over thousands of [Los Angeles relocations](/la-movers). The materials and training that prevent damage are built into our rates, not tacked on as optional extras.
+### What happens to homeowners insurance when you move to another state?
 
-Hiring a licensed, insured company with transparent pricing and strong reviews reduces your risk more than any policy can. When you combine a quality mover with appropriate coverage, you have genuine protection — not just paperwork.
-
-## Frequently Asked Questions
-
-**Does homeowners insurance cover damage during a move?**
-
-Most homeowners policies exclude damage caused by handling, loading, and transit during a professional move. Even when limited off-premises coverage applies, deductibles reduce the payout and filing a claim can raise future premiums. Always confirm directly with your insurer before relying on this assumption.
-
-**What is the difference between released value and full value protection?**
-
-Released value protection is free and covers items at $0.60 per pound regardless of actual worth — a $2,000 TV weighing 30 pounds would pay out just $18. Full value protection costs 1-3 percent of your declared shipment value but covers items at current market replacement cost, which means the mover must repair, replace, or reimburse at real value.
-
-**Is third-party moving insurance worth it?**
-
-For long-distance moves, high-value households, or situations where your homeowners policy explicitly excludes transit damage, third-party moving insurance fills the gap effectively at $100-$300 for a local move. For local moves with a reputable licensed mover, full value protection through the company is usually simpler and sufficient.
-
-**Can I negotiate moving insurance costs?**
-
-The released value rate ($0.60/lb) is set by regulation and cannot change. Full value protection costs vary by mover and by the deductible you choose — a higher deductible lowers the premium. Ask your mover to quote multiple deductible levels so you can compare.
-
-**What insurance does SOS Moving include with every move?**
-
-Every SOS Moving job includes released value protection at no extra charge, full commercial general liability insurance, and workers' compensation for every crew member. Full value protection is available as an upgrade. We also include premium moving blankets, shrink wrap, and professional furniture wrapping with every move — the prevention that keeps most claims from ever being filed. Rates start at $119/hr Monday through Thursday and $135/hr Friday through Sunday as of early 2026.
-
-## Get Started with Full Transparency
-
-Every SOS Moving customer gets a clear explanation of their coverage options before booking — not after the truck is loaded. Call us at [909-443-0004](tel:9094430004) or [request your free estimate](/free-estimate) to get a transparent quote and understand exactly how your belongings are protected throughout your entire move.
-
-‍
-
-‍
+NAIC notes that not every insurer or agent is licensed in every state, so ask your agent whether the policy can transfer before an out-of-state move. If it cannot, you need a new policy or a new company for the new home.

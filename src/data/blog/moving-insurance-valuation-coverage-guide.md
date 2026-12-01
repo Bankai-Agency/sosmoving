@@ -1,10 +1,10 @@
 ---
 slug: "moving-insurance-valuation-coverage-guide"
-title: "Moving Insurance vs Valuation: What You Need to Know"
-metaDescription: "Understand the difference between moving insurance and valuation coverage. Learn what's covered, costs, and how to protect your belongings properly."
+title: "Moving Valuation Coverage: Options, Costs, California Rules"
+metaDescription: "Moving valuation coverage: Released Value at 60 cents per pound, Full Value Protection, and California's 2026 MAX 4 options with maximum rates per $100."
 featuredImage: "/images/blog/68dab3f45f29f0f3e2b17a9d_moving-insurance-valuation-coverage-guide-img.jpg"
 publishDate: "September 25, 2025"
-lastUpdated: "September 25, 2025"
+lastUpdated: "December 1, 2026"
 category: "moving-professionals"
 categories: ["moving-professionals"]
 readTime: ""
@@ -14,208 +14,117 @@ author:
   photo: ""
 ---
 
-Every year, thousands of moves result in damaged or lost items. While professional movers like SOS Moving take every precaution, accidents can happen—trucks can be in accidents, boxes can be dropped, and items can mysteriously disappear. Understanding the difference between moving insurance and valuation coverage could save you thousands of dollars and countless headaches. This comprehensive guide breaks down everything you need to know about protecting your belongings during a move.
+Moving valuation coverage is the mover's liability for goods lost or damaged in its care; the basic level pays at most 60 cents per pound per article ([FMCSA](https://www.fmcsa.dot.gov/consumer-protection/protect-your-move/are-you-moving/liability-protection)). Interstate movers must also offer Full Value Protection, which pays replacement value. For moves within California, the [Maximum Rate Tariff 4](https://bhgs.dca.ca.gov/forms_pubs/2026_max_rate_tariff.pdf) of the Bureau of Household Goods and Services (BHGS), effective January 1, 2026, adds a third level, Actual Cash Value. It also caps what movers charge.
 
-## The Critical Difference: Insurance vs. Valuation
+## What is moving valuation coverage?
 
-Here's the most important fact most people don't know: **moving companies cannot legally sell insurance**. What they offer is "valuation coverage," which is different from insurance in crucial ways.
+Valuation is the mover's liability for the goods it transports, and the level you choose sets the ceiling on a claim (FMCSA). It is separate from the mover's business insurance. FMCSA describes that policy as cover for the company's facilities, equipment, vehicles and employees. A [certificate of insurance](/blog/certificate-of-insurance-complete-guide) proves that policy. Your goods are protected by the valuation entry in the bill of lading or, in California, by the declared value on the Agreement for Moving Services (BHGS tariff, Item 136).
 
-**Moving Insurance:**
+In California, a mover's Full Value guarantee must itself be backed by insurance under General Order 136, unless the Bureau approves another form of protection (Item 136, Note 4).
 
-- Purchased from third-party insurance companies- Covers full replacement value- Files claims with insurance company- Regulated by state insurance commissions- Can cover acts of God, natural disasters
+## Which valuation levels do movers offer?
 
-**Valuation Coverage:**
+Interstate movers offer two valuation levels, and California's tariff provides three (FMCSA; MAX 4, Items 450 and 470). The default differs too.
 
-- Provided by moving company- Limited liability protection- File claims with mover- Regulated by federal/state transportation agencies- May exclude certain types of damage
+|                              | Interstate moves (FMCSA)                                                                                   | Moves within California (MAX 4, effective January 1, 2026)                                                  |
+|------------------------------|------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
+| Levels                       | Released Value; Full Value Protection                                                                      | 60 cents per pound per article; Actual Cash Value; Full Value                                               |
+| What the basic level pays    | 60 cents times the article's weight: a 25-pound TV returns $15                                            | 60 cents times the weight of the item or carton: a 20-pound item returns $12                               |
+| Price of the basic level     | No additional charge                                                                                       | Included in the mover's rate                                                                                |
+| Middle level                 | None                                                                                                       | Actual Cash Value: fair market value after depreciation, up to the declared value                           |
+| Top level                    | Full Value Protection: replacement value; the price is set by each mover, and deductibles can lower it     | Full Value: replacement value up to the declared value; a $250 or $500 deductible lowers the maximum rate |
+| If you choose nothing        | Full Value Protection                                                                                      | Actual cash value up to $20,000                                                                            |
+| How the basic level applies  | Only with your signature on it in the moving paperwork                                                     | You pick it on the Agreement for Moving Services, which lists each option with its charge                   |
+| Items of extraordinary value | Worth more than $100 per pound: list them in the shipping documents, or the mover can limit its liability | Describe each one separately on the inventory and declare its value                                         |
 
-Understanding this distinction is crucial for making informed decisions about protecting your belongings.
+Both basic levels pay by weight, so a light, expensive item recovers little. Actual Cash Value pays the depreciated value, set by the item's cost new, its age and its condition when the mover received it (Item 470). Full Value pays what replacing the item costs; the mover repairs it, replaces it or settles in cash ([Triple-I](https://www.iii.org/article/getting-the-right-insurance-coverage-for-moving)).
 
-## Types of Valuation Coverage
+In California, deductibles apply to damage claims only. No deductible applies to a documented claim for an article the mover lost or failed to deliver (Item 136, Note 5).
 
-Federal law requires interstate movers to offer two types of valuation coverage:
+## How much does valuation coverage cost?
 
-### Released Value Protection (Basic Coverage)
+In California, the charge equals the declared value divided by $100, times the mover's rate, capped at $2.20 for Full Value and $1.12 for Actual Cash Value (Item 136).
 
-**Cost:** Free (included in every move)
+| California level               | Maximum rate per $100 of declared value | Storage-in-transit, maximum per $100 |
+|--------------------------------|------------------------------------------|---------------------------------------|
+| 60 cents per pound per article | No additional charge                     | No additional charge                  |
+| Actual Cash Value              | $1.12                                   | $0.16                                |
+| Full Value, no deductible      | $2.20                                   | $0.38                                |
+| Full Value, $250 deductible   | $0.67                                   | $0.15                                |
+| Full Value, $500 deductible   | $0.38                                   | $0.07                                |
 
-**Coverage:** $0.60 per pound per item
+Source: MAX 4, effective January 1, 2026, Item 136; ceilings checked in November 2026. The rate on your Agreement can be lower. With no rate on the Agreement, the charge is $0.
 
-**Reality Check:** This is essentially worthless. If your 50-pound flat-screen TV worth $2,000 is destroyed, you'll receive $30 (50 pounds × $0.60).
+| Declared value | Actual Cash Value (max $1.12) | Full Value (max $2.20) | Full Value, $250 deductible (max $0.67) | Full Value, $500 deductible (max $0.38) |
+|----------------|--------------------------------|-------------------------|-------------------------------------------|-------------------------------------------|
+| $20,000       | $224                          | $440                   | $134                                     | $76                                      |
+| $50,000       | $560                          | $1,100                 | $335                                     | $190                                     |
 
-**When It Makes Sense:** Only if you're moving replaceable items with no sentimental or monetary value.
+The deductible moves the ceiling more than the choice of level. On $50,000 of declared value, a $500 deductible lowers the Full Value maximum from $1,100 to $190. You then cover the first $500 of damage.
 
-### Full Value Protection (Comprehensive Coverage)
+Storage-in-transit you request can add up to $0.38 per $100 for Full Value, while storage for the mover's convenience adds nothing (Items 136 and 470). For interstate moves, FMCSA leaves the Full Value price to each mover, so ask for the written details of the plan.
 
-**Cost:** Varies, typically $100-500 for local moves, more for long-distance
+## What reduces the amount a mover pays?
 
-**Coverage:** Repair, replace, or reimburse for current market value
+Six shipper actions cut what an interstate mover owes (FMCSA). California's booklet sets its own counterparts (Item 470).
 
-**The Fine Print:**
+| Your action                                                                 | Interstate move (FMCSA)                        | Move within California (Item 470)                                                                                                        |
+|-----------------------------------------------------------------------------|------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| Packing your own boxes                                                      | Damage inside them is harder to prove          | No liability for damage from your improper packing, or for breakage of china and glassware in normal handling unless the mover packed it |
+| Leaving out items worth more than $100 per pound                           | The mover can limit its liability for them     | The booklet asks you to describe and declare each item of extraordinary value; without that, the mover can avoid paying its full value   |
+| Shipping perishable, dangerous or hazardous goods without telling the mover | Limits the mover's liability                   | No liability for a change in condition or flavor of perishables                                                                          |
+| Keeping the 60-cent level for goods worth more                              | You recover by weight only                     | Same rule: 60 cents times the weight of the item or carton                                                                               |
+| Signing a delivery receipt with release language                            | It releases the mover; strike that wording out | Note damage on the shipping order or freight bill; that note supports the claim                                                          |
+| Filing late                                                                 | Written claim within nine months of delivery   | The same nine months, in writing                                                                                                         |
 
-- Deductibles may apply ($250-500 typical)- Depreciation considered (your 5-year-old laptop isn't worth retail)- "Extraordinary value" items must be declared
+Item 470 also lists limits with no match in the federal list. They include electronics or appliances that fail with no sign of exterior damage; insects, moths, vermin and ordinary wear and tear; defects in the item itself. The booklet also advises carrying money, jewelry and important papers yourself.
 
-**Important:** Even "Full Value" has limitations. Items valued over $100 per pound must be specifically declared.
+## How do you choose a valuation level?
 
-## What's Actually Covered?
+Run the per-pound test first: if your goods are worth more than 60 cents per pound per article, the basic level caps what you recover (FMCSA).
 
-### Typically Covered Under Full Value Protection:
+1.  List your goods with their replacement costs; Triple-I notes that an up-to-date home inventory makes this easier.
+2.  Check your homeowners or renters policy first, as FMCSA and the California booklet both advise.
+3.  Compare the per-pound payout with your lightest valuable items: a 20-pound item returns $12 at the California basic level (Item 470).
+4.  Pick the deductible from the rate table (MAX 4, effective January 1, 2026). On $20,000 of declared value, the ceiling falls from $440 with no deductible to $76 with a $500 deductible.
+5.  Write the declared value and your level on the paperwork, and list items worth more than $100 per pound (FMCSA). In California, describe and declare each item of extraordinary value (Item 470).
 
-- Furniture damage from improper handling- Electronics broken during transport- Lost boxes (if properly inventoried)- Water damage from mover negligence- Items damaged by mover-caused accidents
+## How is valuation different from moving insurance?
 
-### Usually NOT Covered:
+Triple-I notes that a mover's liability is not technically insurance and is not governed by state insurance laws. Valuation is the mover's own liability under its contract and tariff. Moving insurance is a policy from an insurer.
 
-- Pre-existing damage- Items you packed yourself (unless obviously mishandled)- Natural disasters (floods, earthquakes)- Items in storage over 90 days- Perishables, plants, or pets- Important documents or cash
+Two insurance products sit on top of valuation. With separate liability coverage bought through the mover, the mover still owes up to 60 cents per pound per article. The insurer pays the rest of the loss up to the policy limit. Trip transit insurance covers theft, disappearance and fire at full value or as excess over the mover's coverage, and it excludes breakage (Triple-I).
 
-### The "Packed by Owner" Exclusion
+Your homeowners or renters policy is a third layer that stops at handling damage, as explained in [what homeowners insurance covers during a move](/blog/moving-insurance-vs-homeowners-coverage). FMCSA suggests checking that policy before buying third-party movers insurance.
 
-This is huge: **if you pack a box yourself and items inside break, coverage typically doesn't apply** unless the entire box is crushed or obviously mishandled. This is why [professional packing services](/services/packing-services) can actually save money—they ensure coverage eligibility.
+## How do you file a valuation claim, and how long do you have?
 
-## Third-Party Moving Insurance Options
+File a written claim within nine months after delivery, the deadline for interstate moves (FMCSA) and for moves within California (Item 470). In California, the mover must acknowledge the claim in writing within 30 days. Within 60 days it must pay, decline or make a firm settlement offer. If a delay beyond its control keeps the claim open, the mover sends you a written status at day 60 and every 30 days after. Copies go to the Bureau (Item 92).
 
-For complete protection, consider actual moving insurance from these providers:
+A note on the shipping order supports a claim. It does not replace one. Keep the damaged item, its box and the packing material (Item 470). If you packed the box yourself, you will have to show that packing did not cause the damage. If a California mover misses these deadlines, the booklet lists the Bureau's number, (833) 488-2327, as of November 2026. SOS Moving's company policy adds its own step: report damage found during unpacking in writing within 24 hours after the move is complete.
 
-### Specialized Moving Insurance Companies
+## What valuation does SOS Moving offer?
 
-**Companies:** MovingInsurance.com, Baker International, Transit Insurance
+SOS Moving's FAQ lists basic coverage of 60 cents per pound per item (as of November 2026). For full value coverage, the FAQ points customers to additional insurance from its third-party partner, Baker International. The page for its [long-distance moving service](/services/long-distance-movers) lists basic value protection at $0.60 per pound per item among the inclusions of a flat-rate quote. Self-packed items are not covered (packing services page). For dishes, glassware and mirrors, the company policy drops the need to prove crew negligence only when SOS both packs and unpacks them.
 
-**Coverage:** Up to full replacement value
+## Frequently asked questions
 
-**Cost:** Typically 1-2% of declared value
+### Is valuation coverage the same as moving insurance?
 
-**Advantages:**
+No: valuation limits what the mover owes you, while moving insurance pays from an insurer's policy, up to its limit. In California, a mover that offers Full Value must back that guarantee with insurance (Item 136, Note 4).
 
-- Covers everything valuation doesn't- No depreciation (replacement cost coverage available)- Covers PBO (packed by owner) items- Natural disaster protection
+### What coverage applies if I don't choose a valuation level?
 
-**Example Pricing:** $100,000 of coverage costs $1,000-2,000
+For interstate moves, Full Value Protection applies unless you sign for Released Value (FMCSA). Within California, an Agreement with no declared value defaults to actual cash value up to $20,000 (Item 136).
 
-### Homeowners/Renters Insurance
+### Does valuation cover boxes I pack myself?
 
-**Check Your Policy:** Some policies cover moves, but usually with limitations:
+Only with proof: FMCSA says self-packed boxes make a claim harder to establish, and the California tariff excludes damage from the shipper's improper packing. SOS Moving does not cover items customers pack themselves.
 
-- Often only 10% of personal property coverage applies- High deductibles may apply- May not cover professional movers (only DIY moves)- Interstate moves often excluded
+### Are my things covered in storage-in-transit?
 
-**Action Step:** Call your agent BEFORE moving to understand coverage.
+In California, yes, at the level you chose: storage-in-transit you request can carry an extra charge of up to $0.38 per $100 for Full Value (Items 136 and 470). Storage for the mover's convenience adds no charge.
 
-## High-Value Items: Special Considerations
+### Is Full Value Protection worth it?
 
-Items requiring extra attention and coverage:
-
-### Art and Antiques
-
-- Require professional appraisal- Consider separate fine arts policy- Document with photos from multiple angles- Use [white glove moving services](/services/white-glove-movers) for handling
-
-### Electronics and Computers
-
-- Back up all data (not covered by any insurance)- Original packaging provides best protection- Serial numbers must be documented- Consider replacement cost coverage
-
-### Jewelry and Collectibles
-
-- Often excluded from standard coverage- May need separate valuable items policy- Should travel with you, not in moving truck- Document with photos and appraisals
-
-### Wine Collections
-
-- Temperature-sensitive, needs special coverage- Professional wine moving services recommended- Individual bottle documentation required- Consider specialized wine insurance
-
-## Filing a Claim: The Step-by-Step Process
-
-If damage occurs, proper claim filing is crucial:
-
-### Immediate Steps (At Delivery)
-
-- **Note damage on Bill of Lading** before signing- Take photos immediately- Keep all damaged items (don't throw away)- Unpack everything within reasonable time
-
-### Filing Timeline
-
-**Interstate Moves:**
-
-- 9 months to file claim- 120 days for carrier to acknowledge- 120 days to deny or settle
-
-**Local Moves:**
-
-- Check state regulations (varies widely)- Typically 30-90 days to file- Faster resolution than interstate
-
-### Documentation Needed
-
-- Original Bill of Lading- Inventory list with noted exceptions- Photos of damage- Repair estimates or replacement costs- Original receipts when possible
-
-## The Real Cost-Benefit Analysis
-
-Let's break down when additional coverage makes sense:
-
-### Scenario 1: Local Move, Basic Belongings
-
-**Value:** $10,000 total**Full Value Protection:** $150**Third-Party Insurance:** $150**Recommendation:** Full Value Protection is sufficient
-
-### Scenario 2: Cross-Country Move, Average Home
-
-**Value:** $50,000 total**Full Value Protection:** $400**Third-Party Insurance:** $750**Recommendation:** Combine both for complete coverage
-
-### Scenario 3: High-Value/Antique Collection
-
-**Value:** $150,000+**Full Value Protection:** Insufficient (caps apply)**Third-Party Insurance:** $2,000-3,000**Recommendation:** Third-party insurance essential
-
-## Red Flags to Avoid
-
-Watch out for these insurance/valuation scams:
-
-**"We're Fully Insured"**: This means THEY'RE insured (for liability), not your belongings
-
-**Extremely Low Quotes**: Often exclude adequate valuation coverage
-
-**"Insurance Included"**: Usually means worthless Released Value Protection
-
-**No Written Documentation**: Legitimate movers provide everything in writing
-
-**Pressure to Decline Coverage**: Reputable movers explain options without pressure
-
-## Smart Protection Strategies
-
-Maximize protection while minimizing costs:
-
-### Before Moving Day
-
-- Photograph everything valuable- Create detailed inventory with values- Review all insurance policies- Declutter (less stuff = lower insurance costs)- Get appraisals for high-value items
-
-### Choosing Coverage
-
-- Calculate actual replacement cost- Consider deductibles vs. premiums- Read exclusions carefully- Declare high-value items specifically- Keep coverage documents accessible
-
-### During the Move
-
-- Supervise loading/unloading- Transport irreplaceable items yourself- Document box conditions- Note any concerns immediately- Keep inventory list handy
-
-## Special Situations
-
-### Military Moves
-
-- Different rules apply for PCS moves- Government provides some coverage- Additional insurance often worthwhile- Special provisions for overseas moves
-
-### Corporate Relocations
-
-- Company may provide coverage- Understand what's included- Personal items may need separate coverage- Get policy details in writing
-
-### International Moves
-
-- Marine insurance typically required- Coverage very different from domestic- Work with international moving specialists- Consider "all-risk" policies
-
-## Making Your Decision
-
-To determine appropriate coverage:
-
-- **Calculate Total Value**: Be realistic about replacement costs- **Assess Risk Tolerance**: Can you afford to replace items?- **Consider Move Distance**: Longer = higher risk- **Evaluate Items**: Irreplaceable needs more coverage- **Check Existing Coverage**: Don't double-pay- **Read Everything**: Understand exclusions and limits
-
-## The SOS Moving Advantage
-
-At SOS Moving, we're transparent about valuation coverage options and help you understand exactly what protection you need. We offer:
-
-- Clear explanation of coverage options- Assistance with documentation- Professional packing to ensure coverage eligibility- Careful handling to minimize claims- Support through any claim process
-
-We encourage clients to consider additional insurance for valuable items because your peace of mind is our priority.
-
-## Conclusion
-
-Protecting your belongings during a move isn't just about choosing the cheapest option or hoping for the best. It's about understanding the real differences between valuation coverage and insurance, honestly assessing your needs, and making informed decisions. Whether you're moving across Los Angeles or across the country, the right coverage turns potential disasters into minor inconveniences. Don't let confusion about insurance versus valuation leave you vulnerable—take time to understand your options and choose protection that matches your belongings' true value.
-
-**Ready to move with confidence?** [Contact our team](/about-us/contact-us) to discuss your upcoming move and learn about our comprehensive valuation coverage options. At SOS Moving, we're not just moving your belongings—we're protecting your peace of mind.
-
-‍
+It pays off when your goods are worth more than 60 cents per pound per article, the point at which FMCSA says the basic level limits your recovery. In California its maximum price is $2.20 per $100 of declared value, or $0.38 with a $500 deductible (MAX 4, effective January 1, 2026).

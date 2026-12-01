@@ -60,7 +60,7 @@ Don't confuse this with a posted hourly rate. A rate tells you what an hour of a
 
 Get at least three quotes and compare them line by line, not just the bottom number. If one is dramatically lower, ask what it leaves out. Stairs? Long carries? Packing materials? The drive to your place?
 
-Every licensed mover pays for the same trucks, fuel, insurance and labor. So how does one of them do the job for half? Usually it doesn't. It bills you the difference later, when your things are already on board. Not sure what normal looks like? Start with [how much movers cost](/blog/how-much-do-movers-cost-cost-of-hiring-a-moving-company-in-2022).
+Every licensed mover pays for the same trucks, fuel, insurance and labor. So how does one of them do the job for half? Usually it doesn't. It bills you the difference later, when your things are already on board. Not sure what normal looks like? Start with [how much movers cost](/blog/average-cost-of-moving-in-los-angeles).
 
 ### 7. Nothing in writing, or no "not to exceed" price
 

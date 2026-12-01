@@ -1,10 +1,10 @@
 ---
 slug: "how-much-do-movers-cost-cost-of-hiring-a-moving-company-in-2022"
-title: "How Much Do Movers Cost in 2022? - SOS Moving & Storage"
-metaDescription: "How much do local and long-distance movers cost? What affects your moving cost? Additional services and fees. Tips to decrease your moving cost. Read more"
+title: "Office Moving Cost in Los Angeles: What Movers Charge"
+metaDescription: "What an office relocation costs: published ranges by office size, how commercial movers bill by the hour, worked examples on LA rates and the weekend premium."
 featuredImage: "/images/blog/645ab1d9792287467f5bf21b_how-much-do-movers-cost-in-2022.jpg"
 publishDate: "April 18, 2022"
-lastUpdated: "April 18, 2022"
+lastUpdated: "December 1, 2026"
 category: "general"
 categories: ["general"]
 readTime: ""
@@ -14,134 +14,117 @@ author:
   photo: ""
 ---
 
-How much do movers cost is a question we encounter a lot from people considering the services of a professional moving company. And understandably so.
+Office relocation cost starts at $1,000 for a small office and passes $30,000 for a large or complex one, according to cost guides published by four moving and relocation companies. The guides draw the size lines differently. In Los Angeles, SOS Moving bills office moves by the hour: three movers with a truck cost $159 an hour Monday through Thursday with cash payment, as of November 2026. Hours on the clock, the day of the week and fixed charges such as the $30 fuel fee set the final number.
 
-Moving is not the cheapest service in the world. As such, you want to properly budget for it because chances are it’s going to cost you way more than you can dig from the back of the sofa.
+## How much does it cost to relocate an office?
 
-Then again, that depends… On a slew of factors.
+Published guides put a small office move at $1,000–$5,000 and a large one anywhere from $15,000 to over $100,000, depending on whose estimate you read. Two of the four size offices by square feet, one by headcount and one by description. None of them names the data behind its ranges, so the table below is market context for a budget.
 
-You see, the average moving company cost can be tricky to gauge because unlike services that come with a fixed price tag, the cost of moving services can depend on a million things.
+| Guide (date)                                    | Sized by    | Small office                 | Medium office                 | Large office                               |
+|-------------------------------------------------|-------------|------------------------------|-------------------------------|--------------------------------------------|
+| Clancy Relocation & Logistics (February 2026)   | description | $1,000–$5,000              | not given                     | $30,000+ for large or complex moves       |
+| College HUNKS Hauling Junk & Moving (July 2026) | employees   | up to 10: $1,000–$5,000    | 10–100: $5,000–$15,000      | 200+: $15,000–$30,000+                   |
+| Stack Moves (updated August 2025)               | square feet | under 1,000: $1,500–$5,000 | 1,000–5,000: $5,000–$20,000 | 5,000+: $20,000+                          |
+| Move Solutions (undated)                        | square feet | under 1,500: $1,500–$5,000 | up to 5,000: $5,000–$15,000 | larger or multi-floor: $15,000–$100,000+ |
 
-Before a mover can charge you, there are several considerations they have to factor in. Like the scale of the job, for instance. Or distance to be covered. How far the moving truck will be parked from your residence (old or new). Or if there are any specialty items to be moved. Or if there are additional services such as storage you will require. And much more.
+The guides agree on the small office: every one starts at $1,000 or $1,500 and stops at $5,000. Above that line they split. A 1,200 sq ft office is small for Move Solutions and medium for Stack Moves, so the same space falls into the $1,500–$5,000 band in one guide and the $5,000–$20,000 band in the other.
 
-How much do movers cost is the topic we shall be covering in this post, and for simplicity purposes, we will break it down into two types of moves: local moves and long-distance moves. The costs of both types of moves differ by a wide margin, and we will explain why.
+## What makes an office move take more crew-hours?
 
-Of course, you always have the option to [move yourself or hire movers](/blog/moving-yourself-vs-hiring-movers-which-is-better) (depending on your budget). But if you’re like most people and would rather not deal with the hassle of a DIY move, knowing how much to hire movers for is important.
-![How Much Do Professional Movers Cost: Local Moving Cost](../../assets/cdn/645ab1d97922878b6f5bef7f/645ab1d97922873a1a5bf228_local-moving-costs.png)
-## How Much Do Professional Movers Cost: Local Moving Cost
+Anything that slows the crew adds billed time: at SOS, the clock runs from the crew's arrival at your current address until the last item is unloaded at the new one, and crew breaks stay off the bill. Clancy Relocation & Logistics notes that a dense 3,000 sq ft office can cost more to move than a lightly furnished 5,000 sq ft one. The time goes into a short list of jobs, with SOS fees as of November 2026:
 
-First things first… By definition, a local move is generally a move not exceeding 150 miles, usually within the same area.
+- **Freight elevator and dock windows.** The building assigns the slots, and a crew waiting for a single freight car is still on the clock.
+- **Cubicles and modular workstations.** Each panel system is taken down, carried flat and rebuilt to the new floor plan.
+- **IT equipment.** An SOS crew disconnects, pads and lifts computers and network gear; configuration stays with your IT team.
+- **Heavy items.** Anything over 300 lbs, such as a safe, needs a crew of three and adds $150 at SOS.
+- **Distance between the two addresses.** When they are more than 10 miles apart, SOS counts the drive between them twice.
+- **Files and storage rooms.** Full cabinets mean more boxes, and SOS sells moving boxes from $4 each, paid only for the ones used.
 
-A local move could involve shifting furniture up a flight of stairs to an apartment down the block or relocating a 5-bedroom house 50 miles away.
+## How do commercial movers charge for an office move?
 
-### Common Price Ranges
+Most local moves are billed by the hour, College HUNKS writes, and SOS Moving prices office moves the same way: the rate depends on crew size, day of the week and payment method. The bill follows one formula. Crew rate × billed hours + $30 fuel charge + extras = total. At SOS, as of November 2026, three rules change the billed hours: a 3-hour minimum, 1.5 times the rate after the eighth hour, and a drive counted twice when the two addresses are more than 10 miles apart. The examples below use three extras: $200 for a second truck, $50 for a certificate of insurance and $150 for any item over 300 lbs. A $50 deposit counts toward the final bill.
 
-Local moves are usually charged on a per-hour basis, although some moving companies also offer a flat fee; in some cases, both.
+The same rate table prices home moves, and [what Los Angeles movers charge by home size](/blog/average-cost-of-moving-in-los-angeles) applies it to homes from a studio to a 4-bedroom house.
 
-Question is then, how much do movers cost per hour?
+### Crew rate or per-mover rate: how do you compare two quotes?
 
-As we mentioned earlier, there is no definite figure on the cost of hiring a professional moving company (local or not) as this is dependent on a spectrum of factors. However, there are general price ranges you can expect that can help you estimate how much are movers per hour.
+Divide a crew rate by the number of movers: SOS's $159 an hour for three movers works out to $53 per mover-hour. SOS's company policy states that its hourly rate covers the whole crew at once. Some companies quote per worker instead.
 
-On average, a local move in 2022 can fall anywhere between $200 on the lower side and $12,000 on the higher end; sometimes more. A wild average, we know. But there’s a reason.
+| Crew with a truck | Mon–Thu, cash | Per mover-hour | Fri–Sun, cash | Per mover-hour |
+|-------------------|---------------|----------------|---------------|----------------|
+| 2 movers          | $119         | $59.50        | $135         | $67.50        |
+| 3 movers          | $159         | $53.00        | $175         | $58.33        |
+| 4 movers          | $199         | $49.75        | $215         | $53.75        |
 
-### Hourly Rates
+Card rates are $10 an hour higher in every row (SOS rates as of November 2026). Move Solutions, a Texas office mover, puts labor at $50–$125 per hour per worker in its undated cost guide, read in November 2026, so a quote of $60 per mover for three people equals a $180 crew rate. A bigger crew costs more per hour and less per mover-hour: four movers at $199 cost $49.75 each, while two at $119 cost $59.50 each.
 
-Perhaps the best way to explain why the average moving company cost varies so much is to break it down:
+## What does an office move cost on real rates? Three examples
 
-- **Studio Apartment** – Usually takes 2 workers working at the rate of $125/hour, a common hourly rate with many [reputable movers](/blog/how-to-choose-a-reputable-moving-company). Approximate time to move a studio is 3 hours;- **1 Bedroom** – Takes 2 workers on average who are on $125-$150/hour depending on the company. Approximate time to move a standard 1-bedroom is 4 hours;- **2 Bedroom** – Takes 3 movers on average at a fee of $125-$150 an hour. Approximate time to move is 6 hours;- **3 Bedroom** – Requires approximately 4 movers at a fee of $150/hour. Approximate time to move is 7 hours;- **4 Bedroom** – Requires about 4 movers at an average fee of $150/hour. Approximate time to move is 9 hours;- **5 Bedroom** – Could take 5 movers working at a rate of $150-$200/hour. Approximate time is 12 hours.
+On SOS cash rates as of November 2026, a five-hour Wednesday move with three movers and a certificate of insurance comes to $875, or $925 by card, and a ten-hour Thursday job with four movers, a second truck and a safe comes to $2,619. The hours and distances below are assumptions for the arithmetic. A walkthrough sets the real ones.
 
-Keep in mind that these are the going rate estimates to serve as a guide; how much you actually end up paying will depend on many things. The hourly cost aside, a mover’s reputation also informs the cost, as does the actual number of workers involved in each move.
+| Example                    | Crew, day, payment        | Assumed time                                                          | Labor                              | Charges and extras                                                          | Total   |
+|----------------------------|---------------------------|-----------------------------------------------------------------------|------------------------------------|-----------------------------------------------------------------------------|---------|
+| A. Small office            | 3 movers, Wednesday, cash | 5 hours; addresses under 10 miles apart                               | 5 × $159 = $795                  | $30 fuel + $50 certificate of insurance                                   | $875   |
+| A, moved on Saturday       | 3 movers, Saturday, cash  | 5 hours                                                               | 5 × $175 = $875                  | $30 + $50                                                                 | $955   |
+| B. Cross-town office       | 3 movers, Tuesday, cash   | 5 hours, including 1 hour of driving between addresses 20 miles apart | 6 billed hours × $159 = $954     | $30 fuel                                                                   | $984   |
+| C. Larger office, long day | 4 movers, Thursday, cash  | 10 hours                                                              | 8 × $199 + 2 × $298.50 = $2,189 | $200 second truck + $150 safe over 300 lbs + $50 certificate + $30 fuel | $2,619 |
+| C, moved on Saturday       | 4 movers, Saturday, cash  | 10 hours                                                              | 8 × $215 + 2 × $322.50 = $2,365 | $430, same as above                                                        | $2,795 |
 
-As well, you can decide whether to enlist the help of the movers for certain aspects of the move or have them handle the entire relocation for you (full-service move).
+In example B the addresses are more than 10 miles apart, so the hour of driving is billed twice and 5 hours on the clock become 6 billed hours. In example C the ninth and tenth hours cost $298.50 each, half again the $199 rate. Card payment adds $10 per crew-hour. Examples A and B land under the $1,000 floor of the published small-office ranges; example C sits inside them.
 
-### Packing and Moving
+## What does a Saturday office move add to the bill?
 
-The moving company does the packing for you (with the option to provide packing supplies), in addition to transporting your belongings from your current residence to your new home if you don’t have a truck. The loading and unloading part comes at an extra cost; as does the unpacking.
+At SOS every crew pays $16 an hour more Friday through Sunday, which is 13.4% more for two movers, 10.1% for three and 8.0% for four on cash rates, as of November 2026. The gap holds for card rates too. On a whole job the premium equals the hourly gap times the hours: $80 on example A and $176 on example C, where each of the two overtime hours carries a $24 gap. SOS crews work 8AM to 6PM, Monday through Sunday, so a Saturday move is a regular working day billed at the Friday–Sunday rate.
 
-The cost of packing and moving largely depends on the number of rooms and total square footage of your house. Packing alone usually comes in at around $1,000 on average, but subject to other factors, you can expect to fork out anywhere between a few hundred bucks and north of $2,000.
+The choice comes down to one comparison. If a lost workday costs your business more than the weekend premium, the Saturday move is the cheaper plan. Season moves the price as well: College HUNKS (July 2026) names spring and summer as peak season, with higher rates.
 
-### Full-Service Move
+## Which office moving costs never reach the mover's invoice?
 
-A full-service move covers the main aspects of the move, notably:
+IT setup, cabling, lease obligations, address changes and staff time stay outside the moving company's bill: an SOS crew disconnects, pads and lifts the equipment, and configuration stays with your IT team. Budget these lines separately:
 
-- Packing;- Furniture disassembly;- Loading;- Transportation;- Unloading;- Unpacking;- Furniture assembly.
+- **IT relocation and network setup.** Stack Moves, in a guide updated in August 2025, estimates moving IT alone at $1,000–$5,000 or more, depending on the setup; dancker advises planning enough cable drops for every employee plus the conference rooms. The [guide to moving IT equipment](/blog/commercial-moving-companies-it-equipment-focus) covers the handover between movers and your IT provider.
+- **Lease costs.** dancker notes that most landlords ask for a security deposit of at least one month's rent. Tenant CS, an Australian tenant adviser, adds make-good obligations, which can require a tenant to remove its fitout, repair damage or return the space to an agreed condition.
+- **Address change.** Stack Moves counts new signage, stationery and website updates among the costs businesses miss.
+- **Staff time.** Clancy files employee hours spent packing and unpacking, and the wait for internet and system access, under downtime that belongs in the internal budget.
+- **A gap between leases.** At SOS, a load can stay on the truck overnight for $200 as of November 2026, and a longer gap goes into storage.
 
-If you’re curious to know how much do movers cost if you opt for this type of move, the costs are a bit higher for obvious reasons (in the region of $2,000 and above depending on square footage and distance you’re traveling).
+## How much contingency should the budget carry?
 
-If you can swing it, though, a full-service move is the most ideal option as the moving company basically does everything for you; bar aspects like cleaning which falls under a type of moving service known as white glove service.
+Add 10–20% to the quotes you collect: Clancy Relocation & Logistics (February 2026) and dancker both use that band, and Move Solutions suggests 5–15% in its undated guide. On example C, a 10–20% buffer adds $262 to $524 and takes the plan to $2,881–$3,143. On an hourly bill the buffer pays for the slow parts of the day: an elevator slot that starts late, a ninth hour at 1.5 times the rate, or a second day with the load kept on the truck overnight for $200.
 
-Worth remembering is that a full-service move is not usually a one-day affair: it may spread out over the course of a week or two. That’s because movers approach the process piecemeal – they will come and do the packing, put the items in storage for a couple of days, before finally transporting them.
+## Does California's moving tariff cover an office move?
 
-As such, the best way to go about a full-service move is to plan ahead (including booking) to avoid inconveniences. That way, the moving company can work within your schedule going by the agreed-upon dates.
+No: Item 12 of [Maximum Rate Tariff 4](https://bhgs.dca.ca.gov/forms_pubs/2026_max_rate_tariff.pdf), which the Bureau of Household Goods and Services publishes for household movers, says its rates do not apply to the furniture, furnishings and equipment used in an office, store, hospital, library, museum or place of learning. The tariff governs household goods and personal effects. Its current edition took effect on January 1, 2026.
 
-The bonus is that you also get to enjoy [better rates when you book in advance](/blog/how-long-in-advance-to-book-movers)!
-![How Much Do Professional Movers Cost: Long-distance Moving Cost](../../assets/cdn/645ab1d97922878b6f5bef7f/645ab1d9792287635d5bf225_long-distance-moving-costs.png)
-## How Much Do Professional Movers Cost: Long-distance Moving Cost
+For an office move, the terms you sign are your price protection. Put the crew size, hourly rate, minimum, extra charges and dates in writing before move day. SOS publishes three of these terms in its company policy: the 3-hour minimum, 50% overtime after 8 hours and double drive time between addresses more than 10 miles apart.
 
-Now that you know local moving services are largely billed on an hourly basis and have an idea of how much do movers cost per hour, let’s look at how much to hire movers for if you’re traveling long distance.
+## How can you lower the cost of moving an office?
 
-Before we proceed, however, it would be apt to clarify what a long-distance move actually is.
+Book Monday through Thursday and pay cash: at SOS that saves $16 an hour on the day and another $10 an hour on payment, as of November 2026. The rest of the savings come from fewer crew-hours:
 
-This is generally any move that involves more than 400 miles. It may or may not cut across state lines, meaning it can be intrastate (within the same state) or interstate (across states) depending on the distance being covered.
+- **Clear out first.** College HUNKS, Stack Moves and Move Solutions all put decluttering on their savings lists, because every desk you sell or donate is one the crew never carries.
+- **Pack in-house.** College HUNKS contrasts labor-only service, where the crew loads and unloads while your staff packs, with full-service moves that cost more.
+- **Label a floor plan.** Number every box, chair and monitor by room and desk to match a plan posted at the elevator lobby, and the crew sets each piece down once.
+- **Size the crew by the heaviest item.** At SOS anything over 300 lbs needs three movers, so one heavy safe sets the minimum crew for the whole job.
+- **Avoid the first and last days of the month.** SOS's local moving page carries the line "Rates may vary at beginning and end of month."
+- **Book on time.** SOS recommends booking a local office move at least 1–2 weeks ahead; College HUNKS (July 2026) suggests up to six weeks, and twelve in spring and summer.
 
-So, how much do movers cost when relocating long-distance?
+The [office moving checklist](/blog/how-to-organize-an-office-move-office-moving-checklist) puts these steps in order. To price your own move, check the terms on the [SOS office and commercial moving page](/services/commercial-movers) and call 909-443-0004 to ask for a walkthrough of the space.
 
-### Common Price Ranges
+## Office moving cost: quick answers
 
-The average moving company cost for long-distance moves could range broadly, usually between four figures ($1,000+) and five figures ($10,000+) based on distance and weight of belongings.
+### Is the truck included in the hourly rate?
 
-For example, relocating a 1-bedroom that weighs around 2,000 pounds for 450 miles will set you back a few thousand dollars.
+Yes, one truck is. SOS quotes its hourly rates for a crew with a truck, as of November 2026. Every job adds a $30 fuel charge, and a second truck costs $200 when one will not hold the office.
 
-If we are talking a cross-country move of 1,200 miles (think New York to Florida) for a 2-bedroom house weighing 5,000 lbs., you can expect to part with up to $6,000 on average, give or take.
+### What does a certificate of insurance add to the bill?
 
-Moving the same house from California to New York (2,900 miles) can easily cross the $10K mark, although depending on the factors (see “What Affects Moving Costs” below), you could even end up paying as little as $5,000.
+A certificate of insurance adds $50 at SOS, as of November 2026, and is written to the wording and coverage limits your property manager requests. Attach the building's own COI form to the request: a certificate issued to the wrong entity can lose you the reserved dock time.
 
-### Amount of Your Belongings
+### Do stairs or a long carry raise the price at SOS?
 
-The volume of inventory is one of two main factors that dictate the cost of a long-distance move.
+No separate fee applies. SOS's local moving page includes stairs, long carries and multiple stops in the hourly rate, as of November 2026. They still add time on the bill, because the clock runs from the crew's arrival to the last item unloaded.
 
-As we have seen from the example above, the more the amount of belongings in question, the higher the cost.
+### What does a small office move cost on SOS rates?
 
-### Distance Being Traveled
-
-The cost of a long-distance move will also largely depend on mileage.
-
-Most companies will charge you per mile. Obviously, the longer the distance, the more you can expect to pay.
-
-However, there are plenty of other things to take into consideration that can influence the cost of a long-distance move. We have discussed these in the subsequent section.
-![What Affects Moving Costs?](../../assets/cdn/645ab1d97922878b6f5bef7f/645ab1d97922878a5f5bf209_what-affects-moving-costs.png)
-## What Affects Moving Costs?
-
-The answer to the question “how much do movers cost?” will usually not come with a definite figure.
-
-As we have alluded to multiple times herein, there are a host of other factors that could increase or reduce relocation costs, particularly with long-distance moves which tend to be more complex than relocating down the block or from one county of your state to another.
-
-These include:
-
-- **Season of the Year** – Summertime is the most expensive time of year to move. Known as peak moving season, the months between May and September are the busiest window for moving companies as this is when the majority of people traditionally relocate. Therefore, moving rates are typically higher, especially if you happen to book last-minute;- **Date of Your Move** – It’s cheaper to move in the middle of the month than end month when everyone else is moving. Similarly, as weekends are the more preferred days for moving for most people, moving midweek will cost you less;- **Size of Your Move** – The bigger the move, the higher the costs you can expect to contend with. For example, moving a one-bedroom is cheaper compared to a three-bedroom house, be it a local or long-distance move;- **Distance of Your Move** – We have already talked about distance vis-à-vis relocation in detail. In a nutshell, the longer the distance, the more the costs you will be staring at;- **Labor (Partial DIY or Full-Service)** – You can reduce the costs of your move by handling some of the aspects of the move yourself (packing, for instance). However, while a full-service move is costlier, the upside is that it is less stressful and a huge time-saver.
-![How Much to Hire Movers: Additional Services and Fees to Consider](../../assets/cdn/645ab1d97922878b6f5bef7f/645ab1d979228738285bf226_movers-wrapping-couch.png)
-## How Much to Hire Movers: Additional Services and Fees to Consider
-
-When determining how much do movers cost, there is a raft of other (often overlooked) fees that can raise your moving bill. A reputable moving company will often communicate this beforehand rather than surprise you with these charges post-move.
-
-Speaking of reputable, when choosing an ideal moving company, [beware of red flags](/blog/13-red-flags-to-watch-out-for-when-hiring-a-moving-company) associated with fake moving companies that can easily turn your moving experience into a nightmare.
-
-Examples of additional charges you can expect include:
-
-- **Packing Supplies** – Moving companies charge for packing supplies if you source the materials from them, whether it’s moving boxes, bubble wrap, packing paper, etc.;- **Stair Carry Fees** – The first flight of stairs is usually inclusive in the standard cost. However, most movers charge extra for every additional flight;- **Long Carry Fees** – This is a fee charged when the moving company cannot pack their truck within 100-150 feet of your building’s or property’s front door. You can avoid this charge by reserving parking space in advance (where applicable);- **Elevator Fees** – You might also incur an elevator charge if a). your crib is on a floor that requires a lengthy ride up or b). your building elevator is too narrow as to necessitate more trips than would otherwise have been the case;- **Specialty Items** – These are bulky and/or sensitive items which require special skill and are challenging to move. No, not furniture – think bathtubs, safes, antiques, pianos, pool tables, motor bikes etc.; Unpacking – Yup! This is not usually part of the standard package and has to be paid for separately. Most people do their unpacking anyway, but you can put your feet up and let the moving crew sort it out for you at a small extra fee;- **Storage** – If you need a place to store your belongings in the midst of your relocation, a good chunk of moving companies double up as storage companies and would be happy to store the items for you. At an extra cost, of course;- **Extra Stops** – If you need to drop in on granny en route to your destination and want the movers to stop by, most will usually charge an additional fee for it;- **Fast-Tracked Delivery** – An extra charge incurred if you choose to have your items delivered on or before a certain date (aka an earlier delivery than scheduled);- **Tipping** – Of course, tipping is not compulsory but an unspoken rule rather. Moving is a tough job, and if you feel satisfied with the service, you can offer the moving crew a token of appreciation. The [tip amount](/blog/how-much-do-you-tip-movers-in-2022) is up to you.
-![How Much Do Movers Cost: Tips to Decrease your Moving Cost](../../assets/cdn/645ab1d97922878b6f5bef7f/645ab1d9792287234c5bf22b_man-moving-boxes-in-winter.png)
-## How Much Do Movers Cost: Tips to Decrease your Moving Cost
-
-When it comes to moving costs, there are several practical measures you can institute to bring down your moving bill:
-
-- **Change the Move Date** – Instead of moving in summer, consider the cooler months if it’s not too inconvenient (all things considered). As well, if your schedule allows, a date in the middle of the month will cost you less than relocating at the end of the month;- **Embark on a Purge** – Sell, donate, or dispose of items not worth moving with, whether it’s excess clothing, old kitchenware, electronics, or even furniture. The less items you have to move, the lower your moving costs will be;- **Book in Advance** – Many people don’t know this, but booking with a mover ahead of time (30-60 days in advance) will be cheaper compared to doing it a few weeks before your anticipated move. Last-minute bookings in particular are sure to leave a hole in your back pocket. If you’re moving during the peak months, consider booking 90 days in advance. You’ll be glad you did;- **Source Free Supplies** – Packing supplies can add up especially in the case of larger households. The good thing is that it is possible to get these supplies without opening your wallet. This could be from local liquor or retail stores, for example, or online from people who have recently relocated. You can check on Craigslist or local Facebook groups;- **Partial DIY Moving Service** – If you’re tight on budget, consider taking up tasks such as packing yourself and only have the moving company provide transport and do the loading/unloading.
-
-{separator}
-
-If you were wondering how much do movers cost, we hope this post has managed to answer your question. While we have shared the price estimates you can expect, some factors might cause your moving bill to fall outside of that range.
-
-The best way to get a definite figure is to request a free estimate from the moving company you are considering. That gives you a better idea of the costs you’ll be looking at come moving day.
-
-Lastly, while reducing costs is nice and all, [we do recommend getting extra insurance](/blog/what-to-know-about-moving-company-insurance-and-coverage) that is separate from what your mover provides as per the law. Insurance never seems necessary at first, but as always, it can save you a lot in the unfortunate event something goes awry.
-
-‍
+Three movers for five hours on a Wednesday, plus a certificate of insurance and the $30 fuel charge, come to $875 in cash or $925 by card, as of November 2026. Published guides put a small office at $1,000–$5,000, and College HUNKS (July 2026) defines a small office as up to 10 employees.
