@@ -17,10 +17,26 @@ function loadScript(src: string): Promise<void> {
   });
 }
 
-/** Google Maps with loading=async: resolves from the API's own callback. */
+const MAPS_SRC =
+  'https://maps.googleapis.com/maps/api/js?key=AIzaSyBpG6g21XCE6Kd9cDh6Fb433XaoQVGZP_s&libraries=places&loading=async';
+
+type MapsWindow = {
+  google?: { maps?: { places?: unknown } };
+  __sosMapsReady?: () => void;
+  __sosMapsPromise?: Promise<void>;
+  __sosLoadMaps?: () => Promise<void>;
+};
+
+/**
+ * Google Maps with loading=async: resolves from the API's own callback.
+ * One shared promise, so the idle load below and an early keystroke in a
+ * ZIP field (sos-main.js calls window.__sosLoadMaps) never load it twice.
+ */
 function loadMaps(src: string): Promise<void> {
-  return new Promise((resolve, reject) => {
-    const w = window as unknown as { google?: { maps?: { places?: unknown } }; __sosMapsReady?: () => void };
+  const mw = window as unknown as MapsWindow;
+  if (mw.__sosMapsPromise) return mw.__sosMapsPromise;
+  mw.__sosMapsPromise = new Promise<void>((resolve, reject) => {
+    const w = mw;
     if (w.google?.maps?.places) {
       resolve();
       return;
@@ -39,6 +55,25 @@ function loadMaps(src: string): Promise<void> {
     };
     document.body.appendChild(script);
   });
+  return mw.__sosMapsPromise;
+}
+
+/**
+ * Starts the downloads of the whole chain at once. The scripts still RUN
+ * strictly in order (loadScript below finds each one already fetched);
+ * before this every file waited for the previous one to finish, and the
+ * first of them, a 6 KB file, sat 2-4 s behind the page's images because
+ * script-inserted scripts are fetched at low priority.
+ */
+function preloadScripts(srcs: string[]): void {
+  for (const src of srcs) {
+    if (document.querySelector(`link[rel="preload"][href="${src}"]`)) continue;
+    const link = document.createElement('link');
+    link.rel = 'preload';
+    link.as = 'script';
+    link.href = src;
+    document.head.appendChild(link);
+  }
 }
 
 function loadStyle(href: string): void {
@@ -64,6 +99,19 @@ export default function ScriptLoader() {
         // the datepicker sit on them.
         const native = document.documentElement.classList.contains('sos-native');
         if (native) {
+          preloadScripts([
+            '/sos-native.js',
+            '/vendor/gsap.min.js',
+            '/vendor/ScrollTrigger.min.js',
+            '/vendor/ScrollToPlugin.min.js',
+            '/vendor/slick.min.js',
+            '/vendor/masonry.pkgd.min.js',
+            '/vendor/jquery.inputmask.min.js',
+            '/vendor/datepicker.min.js',
+            '/vendor/select2.min.js',
+            '/sos-main.js',
+            '/custom-scripts.js',
+          ]);
           await loadScript('/sos-native.js');
         } else {
           // ── Step 0: Load page config (wf-page ID + correct bundle) ──
@@ -151,18 +199,15 @@ export default function ScriptLoader() {
           loadScript('/vendor/select2.min.js'),
         ]);
 
-        // ── Step 6.5: Google Maps Places — the zip/address autocomplete in
-        // the quote forms (sos-main.js select2 adapter calls
-        // google.maps.places). Same key the old Webflow site shipped in its
-        // <head>. Cannot be self-hosted (Google TOS) — non-fatal on purpose:
-        // if a blocker kills it, only the address dropdown degrades, the
-        // rest of the chain (forms → MoveBoard) must keep working.
-        // loading=async is what Google asks for (it warns in the console
-        // otherwise); the API is then ready only when its callback fires,
-        // so the chain waits for the callback, not for the script's onload.
-        await loadMaps(
-          'https://maps.googleapis.com/maps/api/js?key=AIzaSyBpG6g21XCE6Kd9cDh6Fb433XaoQVGZP_s&libraries=places&loading=async',
-        ).catch((e) => console.warn('[ScriptLoader] Maps blocked/unavailable:', e));
+        // ── Step 6.5: Google Maps Places is NOT part of the chain any more.
+        // It is 390 KB that only the ZIP/address dropdown of the quote form
+        // needs, and it used to hold sos-main.js (sliders, forms) back by
+        // 0.7-5 s. sos-main.js asks for it through window.__sosLoadMaps the
+        // moment someone types in a ZIP field; otherwise it loads when the
+        // page is done and idle (see below). Same key the old Webflow site
+        // shipped in its <head>; cannot be self-hosted (Google TOS). If a
+        // blocker kills it only the address dropdown degrades.
+        (window as unknown as MapsWindow).__sosLoadMaps = () => loadMaps(MAPS_SRC);
 
         // ── Step 7: Main custom script (self-hosted) ──
         // Handles .request-api form submission → MoveBoard CRM
@@ -174,6 +219,20 @@ export default function ScriptLoader() {
 
         // ── Step 8: Custom scripts (exit popup, touchbar, form validation) ──
         await loadScript('/custom-scripts.js');
+
+        // Maps: after the page has finished loading, when the browser is idle.
+        const warmMaps = () => {
+          const go = () => {
+            loadMaps(MAPS_SRC).catch((e) => console.warn('[ScriptLoader] Maps blocked/unavailable:', e));
+          };
+          if ('requestIdleCallback' in window) {
+            window.requestIdleCallback(go, { timeout: 4000 });
+          } else {
+            setTimeout(go, 1500);
+          }
+        };
+        if (document.readyState === 'complete') warmMaps();
+        else window.addEventListener('load', warmMaps, { once: true });
       } catch (error) {
         console.error('[ScriptLoader] Error loading scripts:', error);
       }

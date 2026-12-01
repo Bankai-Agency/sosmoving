@@ -82,7 +82,21 @@
                     for (var i = 0; i < e.length; i++) a.results.push({ id: e[i].place_id.toString(), text: e[i].description.toString() });
                 a.results.push({ id: " ", text: "Powered by Google", disabled: true }), t(a);
             };
-            if (e.term && "" != e.term) new google.maps.places.AutocompleteService().getPlacePredictions({ input: e.term }, s);
+            if (e.term && "" != e.term) {
+                // Maps loads when the page is idle (ScriptLoader). Someone
+                // typing a ZIP before that asks for it here and gets the
+                // predictions as soon as the API is in.
+                var run = function () { new google.maps.places.AutocompleteService().getPlacePredictions({ input: e.term }, s); };
+                if (window.google && google.maps && google.maps.places) run();
+                else if (typeof window.__sosLoadMaps === "function") {
+                    // Several keystrokes can queue up while the API loads:
+                    // only the latest one may answer, or select2 would show
+                    // the predictions of a half-typed ZIP.
+                    var seq = window.__sosZipSeq = (window.__sosZipSeq || 0) + 1;
+                    window.__sosLoadMaps().then(function () { if (seq === window.__sosZipSeq) run(); }, function () { t({ results: [] }); });
+                }
+                else t({ results: [] });
+            }
             else { var a = { results: [] }; a.results.push({ id: " ", text: "Powered by Google", disabled: true }), t(a); }
         }, s);
     });
@@ -556,6 +570,11 @@ function getDetails(placeId, element) {
     if (!placeId || placeId.trim() === "") {
         console.warn("getDetails: получен неверный placeId, запрос не выполнен.");
         return; 
+    }
+
+    if (!(window.google && google.maps && google.maps.Geocoder)) {
+        if (typeof window.__sosLoadMaps === "function") window.__sosLoadMaps().then(function () { getDetails(placeId, element); }, function () {});
+        return;
     }
 
     (new google.maps.Geocoder()).geocode({ 'placeId': placeId }, function (results, status) {
