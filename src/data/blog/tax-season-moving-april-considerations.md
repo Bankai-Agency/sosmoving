@@ -44,7 +44,7 @@ The worst scenario is moving during the first week of April without having filed
 
 April sits in a favorable pricing window for moving in Los Angeles, and understanding the financial dynamics helps you budget effectively.
 
-Moving rates in April are lower than summer peak pricing but slightly higher than the January-through-March winter lull. At SOS Moving, our rates stay consistent year-round — $119 per hour for two movers on weekdays, $135 on weekends — but April availability is better than summer, meaning you're more likely to get your preferred date and start time without booking three weeks in advance.
+Moving rates in April are lower than summer peak pricing but slightly higher than the January-through-March winter lull. At SOS Moving, our rates stay consistent year-round — $119 per hour for two movers Monday through Thursday, $135 Friday through Sunday — but April availability is better than summer, meaning you're more likely to get your preferred date and start time without booking three weeks in advance.
 
 April also falls after tax refund season for many people. If you're expecting a refund, timing your move for late April means the refund may already be in your bank account, providing additional cash flow for moving expenses, security deposits, and first-month rent at your new place. The average federal tax refund exceeds $3,000 — enough to cover a full local move or make a significant dent in an interstate relocation budget.
 
@@ -105,4 +105,4 @@ The timing of relocation payments relative to your move affects which tax year t
 
 ## Get Started with Your April Move
 
-SOS Moving makes spring relocations simple with transparent pricing, detailed invoices for your records, and the scheduling flexibility that April availability provides. Weekday rates start at $119 per hour for two movers with all materials included. Call [909-443-0004](tel:9094430004) or [request your free estimate](/free-estimate) to book your tax-season move with a company that keeps the paperwork as organized as the boxes.
+SOS Moving makes spring relocations simple with transparent pricing, detailed invoices for your records, and the scheduling flexibility that April availability provides. Rates start at $119 per hour for two movers Monday through Thursday with all materials included. Call [909-443-0004](tel:9094430004) or [request your free estimate](/free-estimate) to book your tax-season move with a company that keeps the paperwork as organized as the boxes.

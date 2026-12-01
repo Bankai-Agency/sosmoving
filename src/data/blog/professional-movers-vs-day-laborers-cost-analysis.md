@@ -24,7 +24,7 @@ On paper, the hourly rate difference is real. Here's what a typical two-bedroom 
 
 Day laborers found through Craigslist, Facebook Marketplace, or a street corner typically charge $25 to $40 per hour per person. Two workers for five hours costs $250 to $400 in labor. You provide the truck — a rental runs $50 to $150 depending on size and distance. Add fuel, insurance on the rental truck, and miscellaneous supplies, and the total comes to roughly $350 to $600 for a complete DIY-plus-labor move.
 
-A licensed moving company like SOS Moving charges $119 per hour for two movers on weekdays, or $135 on weekends. That same five-hour move costs $595 to $675 in labor. But the truck, fuel, moving blankets, shrink wrap, tape, and wardrobe boxes are all included — no separate rental, no supply shopping, no fuel calculations. The all-in cost is $595 to $675 versus $350 to $600.
+A licensed moving company like SOS Moving charges $119 per hour for two movers Monday through Thursday, or $135 Friday through Sunday (cash rates). That same five-hour move costs $595 to $675 in labor. But the truck, fuel, moving blankets, shrink wrap, tape, and wardrobe boxes are all included — no separate rental, no supply shopping, no fuel calculations. The all-in cost is $595 to $675 versus $350 to $600.
 
 The gap looks like $100 to $250 in savings for day laborers. That number is accurate as long as absolutely nothing goes wrong. The moment something breaks, someone gets hurt, or the timeline extends — and at least one of those things happens on the majority of day laborer moves — the math flips entirely.
 
@@ -60,7 +60,7 @@ Professional crews bring technique. Wrapping a dresser so no surface is exposed 
 
 Professional crews bring accountability. At SOS Moving, if something is damaged during your move, there's a company with an address, a phone number, a CPUC license, and an insurance policy standing behind the work. If a day laborer damages your belongings and you complain, they can simply not answer the phone. There is no company, no license, no claims process, and no accountability beyond the cash you already paid.
 
-Professional crews bring speed that offsets the hourly rate difference. A three-person professional crew that finishes a job in four hours costs $636 at SOS Moving's weekday rate of $159 per hour. Three day laborers who take seven hours at $30 each cost $630 in labor alone — plus your truck rental, supplies, and time managing workers who need direction on every task. The total cost converges, but the professional job is done in four hours instead of seven, and your belongings arrive undamaged with full insurance coverage.
+Professional crews bring speed that offsets the hourly rate difference. A three-person professional crew that finishes a job in four hours costs $636 at SOS Moving's Monday through Thursday cash rate of $159 per hour. Three day laborers who take seven hours at $30 each cost $630 in labor alone — plus your truck rental, supplies, and time managing workers who need direction on every task. The total cost converges, but the professional job is done in four hours instead of seven, and your belongings arrive undamaged with full insurance coverage.
 ![](../../assets/cdn/645ab1d97922878b6f5bef7f/69aff29ab71a6cb722ce1746_professional-movers-vs-day-laborers-cost-analysis.png)
 **Don't gamble your belongings to save $100.** SOS Moving's professional crews include all materials, insurance coverage, and the experience to finish faster. Call [909-443-0004](tel:9094430004) or [get your free estimate](/free-estimate) to see the real cost difference.
 
@@ -102,6 +102,6 @@ Anyone who can't provide a real name, a phone number that works tomorrow, and at
 
 ## Get Started with Insured, Professional Moving
 
-SOS Moving's crews come with everything — blankets, wrap, tape, trucks, insurance, and the experience to finish your move faster than you expect. Our weekday rate of $119 per hour for two movers includes all materials and full liability protection. No separate truck rental, no supply shopping, no guessing. Call [909-443-0004](tel:9094430004) or [request your free estimate](/free-estimate)to get a transparent quote that covers everything.
+SOS Moving's crews come with everything — blankets, wrap, tape, trucks, insurance, and the experience to finish your move faster than you expect. Our Monday through Thursday cash rate of $119 per hour for two movers includes all materials and full liability protection. No separate truck rental, no supply shopping, no guessing. Call [909-443-0004](tel:9094430004) or [request your free estimate](/free-estimate)to get a transparent quote that covers everything.
 
 ‍

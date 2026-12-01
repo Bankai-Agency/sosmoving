@@ -66,7 +66,7 @@ Divorce often strains finances, making moving costs significant:
 
 **SOS Moving offers:**
 
-- Weekday rates save $16-26/hour over weekends- Smaller moves perfect for apartment transitions- [Packing services](/services/packing-services) save time during stressful period- Storage solutions for undecided items- Payment plans available for qualified customers
+- Monday–Thursday rates save $16/hour over Friday–Sunday- Smaller moves perfect for apartment transitions- [Packing services](/services/packing-services) save time during stressful period- Storage solutions for undecided items- Payment plans available for qualified customers
 
 **Budget moving tips:**Start decluttering early, selling unnecessary items. Use divorce sale proceeds for moving costs. Share moving truck if both parties moving. Move during off-peak (October-February) for savings. Consider tax implications of moving expenses.
 

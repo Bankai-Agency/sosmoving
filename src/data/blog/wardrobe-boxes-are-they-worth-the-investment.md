@@ -102,7 +102,7 @@ When ordering, add one extra box beyond your estimate. Running short on moving d
 
 At SOS Moving, wardrobe boxes are part of every move at no extra cost. Our crew brings them on moving day, hangs your clothes directly from your closets, transports them upright in the truck, and collects the boxes after delivery. You get the full protection of wardrobe boxes without the $50 to $100 retail expense.
 
-This is part of our broader approach to included materials. Every SOS Moving job comes with premium moving blankets, unlimited shrink wrap, heavy-duty packing tape, and wardrobe boxes — all covered by our [hourly rates](/blog/how-much-do-movers-cost-los-angeles-2025) starting at $119/hour for two movers on weekdays and $135/hour on weekends. No separate materials fees, no surprise charges for supplies that should be standard.
+This is part of our broader approach to included materials. Every SOS Moving job comes with premium moving blankets, unlimited shrink wrap, heavy-duty packing tape, and wardrobe boxes — all covered by our [hourly rates](/blog/how-much-do-movers-cost-los-angeles-2025) starting at $119/hour for two movers Monday through Thursday and $135/hour Friday through Sunday (cash rates). No separate materials fees, no surprise charges for supplies that should be standard.
 
 Our professional crew also knows exactly how to pack wardrobe boxes for maximum efficiency and protection. They group garments properly, use the bottom space for shoes and accessories, and secure everything so nothing shifts during transit. It is one less thing you need to figure out on an already hectic day.
 
@@ -132,6 +132,6 @@ Most moving companies charge $8 to $15 per wardrobe box on top of their hourly r
 
 Wardrobe boxes are one of those moving details that seem small until you are staring at a pile of wrinkled suits at your new home. The good news: when you move with SOS Moving, wardrobe boxes are included at no additional cost alongside moving blankets, shrink wrap, and tape.
 
-Call **909-443-0004** or [get a free quote online](/free-estimate) for your upcoming move. Our crew serves the entire Los Angeles area and surrounding regions with weekday rates starting at $119/hour and weekend rates from $135/hour. Your clothes — and your sanity — will thank you.
+Call **909-443-0004** or [get a free quote online](/free-estimate) for your upcoming move. Our crew serves the entire Los Angeles area and surrounding regions with rates for two movers from $119/hour Monday through Thursday and from $135/hour Friday through Sunday. Your clothes — and your sanity — will thank you.
 
 ‍

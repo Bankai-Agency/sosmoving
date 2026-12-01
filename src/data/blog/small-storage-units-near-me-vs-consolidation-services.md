@@ -72,7 +72,7 @@ The psychological component matters. Storage units become repositories for defer
 
 The numbers make the case clearly when you compare total costs over realistic timeframes.
 
-A small storage unit for twelve months: $70 per month base rate plus $15 insurance plus taxes equals roughly $1,020 to $1,200 per year. Add two moving sessions — one to load the unit, one to unload it later — at $357 to $476 each (three to four hours at SOS Moving's weekday rate of $119/hour). Total twelve-month cost: $1,734 to $2,152.
+A small storage unit for twelve months: $70 per month base rate plus $15 insurance plus taxes equals roughly $1,020 to $1,200 per year. Add two moving sessions — one to load the unit, one to unload it later — at $357 to $476 each (three to four hours at SOS Moving's Monday through Thursday cash rate of $119/hour). Total twelve-month cost: $1,734 to $2,152.
 
 A consolidation service integrated into your move: professional organizer session at $300 to $600, donation hauling included in the moving service, and the move itself without the separate storage loading and unloading sessions. Total cost: $300 to $600 above the base moving cost, with no ongoing monthly payments.
 

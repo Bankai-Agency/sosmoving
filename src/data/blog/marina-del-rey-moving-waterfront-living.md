@@ -50,7 +50,7 @@ The financial upside of Marina del Rey is that many of the things people spend m
 
 Where you're coming from determines the complexity and cost of your Marina del Rey move.
 
-Local moves from neighboring communities like [Venice](/venice-movers), [Playa Vista](/la-movers), or [Culver City](/culver-city-movers) are straightforward — short drive times, familiar traffic patterns, and the option to make multiple trips if needed. A two-bedroom local move typically takes three to five hours with a crew of two to three movers. At SOS Moving, that runs $119 per hour on weekdays with two movers, or $159 with three — including all protective materials, blankets, and shrink wrap at no extra cost.
+Local moves from neighboring communities like [Venice](/venice-movers), [Playa Vista](/la-movers), or [Culver City](/culver-city-movers) are straightforward — short drive times, familiar traffic patterns, and the option to make multiple trips if needed. A two-bedroom local move typically takes three to five hours with a crew of two to three movers. At SOS Moving, that runs $119 per hour Monday through Thursday with two movers, or $159 with three — including all protective materials, blankets, and shrink wrap at no extra cost.
 
 Moves from the Valley — [Sherman Oaks](/sherman-oaks-movers), [Studio City](/studio-city-movers), [Encino](/la-movers) — add significant drive time, especially during peak hours. The 405 freeway between the Valley and the Westside is among the most congested corridors in North America. A move that covers fifteen miles can take ninety minutes of drive time each way during rush hour. For Valley-to-Marina moves, we strongly recommend starting before 8 AM or scheduling midweek when traffic is lighter.
 

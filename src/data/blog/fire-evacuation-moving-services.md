@@ -1,7 +1,7 @@
 ---
 slug: "fire-evacuation-moving-services"
 title: "Fire Evacuation Moving Services LA"
-metaDescription: "LA fire evacuation moving: 2-hour notice reality, emergency rates, priority items, insurance claims. Professional crisis movers ready 24/7. Call now!"
+metaDescription: "LA fire evacuation moving: 2-hour notice reality, emergency rates, priority items, insurance claims. Same-day crisis movers, 8AM – 6PM daily. Call now!"
 featuredImage: "/images/blog/6960bb787080a291c58be5c9_fire-evacuation-moving-services.png"
 publishDate: "January 8, 2026"
 lastUpdated: "January 8, 2026"

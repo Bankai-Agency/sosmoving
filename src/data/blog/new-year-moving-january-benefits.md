@@ -22,7 +22,7 @@ At SOS Moving, our January calendar looks completely different from our summer s
 
 Moving rates in Los Angeles follow a predictable seasonal curve. Summer — June through August — is peak season, with prices running fifteen to twenty-five percent higher than the annual average. December stays elevated because of holiday logistics and end-of-year lease transitions. Then January arrives, and the entire market drops.
 
-The savings come from basic supply and demand. Fewer people want to move in January, which means moving companies have open slots they need to fill. At SOS Moving, our weekday rates start at $119 per hour for two movers year-round, but the real savings in January come from availability. You're far more likely to get your preferred date, your preferred start time, and a crew that isn't rushing to squeeze your move between two other jobs.
+The savings come from basic supply and demand. Fewer people want to move in January, which means moving companies have open slots they need to fill. At SOS Moving, our rates start at $119 per hour for two movers Monday through Thursday, year-round, but the real savings in January come from availability. You're far more likely to get your preferred date, your preferred start time, and a crew that isn't rushing to squeeze your move between two other jobs.
 
 Truck rental companies follow the same pattern. A 26-foot U-Haul that costs $150 per day in July drops to $60 to $80 in January. If you're doing a hybrid move — renting a truck but hiring labor — that pricing gap alone saves you $70 to $90 per day. Packing supplies also go on sale in January as retailers clear out inventory that didn't sell during the fall moving rush.
 

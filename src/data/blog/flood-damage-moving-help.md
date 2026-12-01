@@ -206,7 +206,7 @@ The water recedes, leaving destroyed belongings, dangerous mold potential, and 7
 
 **Requirements:**
 
-- 24/7 availability- Water damage experience- Proper equipment- Insurance knowledge- Restoration partnerships- Health protocols
+- Same-day availability- Water damage experience- Proper equipment- Insurance knowledge- Restoration partnerships- Health protocols
 
 **Not all movers equipped**
 

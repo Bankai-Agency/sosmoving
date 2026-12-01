@@ -14,7 +14,7 @@ author:
   photo: ""
 ---
 
-The first moving estimate seems reasonable at $800. The second comes in at $2,400. The third quotes $1,200. Same house, same distance, wildly different prices. This confusion drives people crazy and sometimes into the arms of scammers offering impossibly low estimates. Understanding how professional movers calculate estimates, what questions to ask, and which red flags to avoid protects you from both overpaying and underpaying (which leads to mid-move price hikes). SOS Moving provides transparent estimates based on actual costs: $119-145/hour for two movers weekdays, slightly more weekends, with everything included.
+The first moving estimate seems reasonable at $800. The second comes in at $2,400. The third quotes $1,200. Same house, same distance, wildly different prices. This confusion drives people crazy and sometimes into the arms of scammers offering impossibly low estimates. Understanding how professional movers calculate estimates, what questions to ask, and which red flags to avoid protects you from both overpaying and underpaying (which leads to mid-move price hikes). SOS Moving provides transparent estimates based on actual costs: $119-145/hour for two movers, depending on the day of the week and payment method, with everything included.
 
 ## Types of Moving Estimates
 
@@ -128,9 +128,9 @@ The first moving estimate seems reasonable at $800. The second comes in at $2,40
 
 - Transparent pricing always- No hidden fees ever- Everything included upfront- Written estimates provided- Honest time assessments
 
-**Real examples:**1-bedroom apartment, 2nd floor, [West LA](/west-los-angeles-movers) to [Culver City](/culver-city-movers): 4 hours × $129 = $516 total (weekday, card payment)
+**Real examples:**1-bedroom apartment, 2nd floor, [West LA](/west-los-angeles-movers) to [Culver City](/culver-city-movers): 4 hours × $129 = $516 total (Monday–Thursday, card payment)
 
-3-bedroom house, [Valley](/san-fernando-valley-movers) to [Beach](/manhattan-beach-movers): 8 hours × $169 (3 movers) = $1,352 total (weekday, card)
+3-bedroom house, [Valley](/san-fernando-valley-movers) to [Beach](/manhattan-beach-movers): 8 hours × $169 (3 movers) = $1,352 total (Monday–Thursday, card)
 
 ## Making Estimate Decisions
 

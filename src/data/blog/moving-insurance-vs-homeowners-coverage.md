@@ -36,7 +36,7 @@ $0.60 per pound per item. That is the default, called released value protection.
 
 Full value protection is the second tier, and this is where real coverage begins. Under this option, your moving company must repair, replace, or reimburse you at current market value for any item lost or damaged during the move. It typically costs 1 to 3 percent of your total declared shipment value, with deductibles ranging from $250 to $500. For a household declared at $50,000, expect to pay $500 to $1,500 for genuine protection.
 
-I help customers choose between these options before every move at SOS Moving. Our weekday rates start at $119 per hour for a two-person crew and $135 per hour on weekends as of early 2026, and those rates already include premium moving blankets, unlimited shrink wrap, furniture wrapping, and the careful handling that prevents most damage from happening in the first place.
+I help customers choose between these options before every move at SOS Moving. Our rates start at $119 per hour for a two-person crew Monday through Thursday and $135 per hour Friday through Sunday as of early 2026, and those rates already include premium moving blankets, unlimited shrink wrap, furniture wrapping, and the careful handling that prevents most damage from happening in the first place.
 
 ## The Gap That Costs People Thousands
 
@@ -116,7 +116,7 @@ The released value rate ($0.60/lb) is set by regulation and cannot change. Full 
 
 **What insurance does SOS Moving include with every move?**
 
-Every SOS Moving job includes released value protection at no extra charge, full commercial general liability insurance, and workers' compensation for every crew member. Full value protection is available as an upgrade. We also include premium moving blankets, shrink wrap, and professional furniture wrapping with every move — the prevention that keeps most claims from ever being filed. Weekday rates start at $119/hr and weekend rates at $135/hr as of early 2026.
+Every SOS Moving job includes released value protection at no extra charge, full commercial general liability insurance, and workers' compensation for every crew member. Full value protection is available as an upgrade. We also include premium moving blankets, shrink wrap, and professional furniture wrapping with every move — the prevention that keeps most claims from ever being filed. Rates start at $119/hr Monday through Thursday and $135/hr Friday through Sunday as of early 2026.
 
 ## Get Started with Full Transparency
 

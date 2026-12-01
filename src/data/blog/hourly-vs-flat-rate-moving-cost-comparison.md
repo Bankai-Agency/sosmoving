@@ -20,13 +20,13 @@ I set pricing at SOS Moving and I see both models from the inside. We use hourly
 
 ## How Hourly Pricing Works
 
-Hourly pricing is straightforward in theory: you pay a set rate per hour from the moment the crew starts working until they finish. At SOS Moving, weekday rates are $119 per hour for two movers, $159 for three movers, and $199 for four movers. Weekend rates run $135, $175, and $215 respectively. Additional movers are $40 per hour each.
+Hourly pricing is straightforward in theory: you pay a set rate per hour from the moment the crew starts working until they finish. At SOS Moving, Monday through Thursday cash rates are $119 per hour for two movers, $159 for three movers, and $199 for four movers. Friday through Sunday rates run $135, $175, and $215 respectively. Additional movers are $40 per hour each.
 
 The clock typically starts when the crew begins loading at your origin address and stops when the last item is placed at your destination. Travel time from the moving company's base to your home is usually not billed, but the drive between your old and new addresses is on the clock — and for moves over ten miles, California's CPUC regulations require a double drive time charge, meaning the return trip to base is billed as well.
 
 The minimum booking at SOS Moving is three hours, or four hours if your location is more than thirty miles from our base at 5530 Jillson St in LA. This minimum exists because the fixed costs of deploying a truck and crew — fuel, vehicle wear, crew mobilization — don't disappear on short jobs. A one-hour move still requires the same truck, the same insurance, and the same crew that a five-hour move does.
 
-The appeal of hourly pricing is that you pay only for the time you use. A small studio move that takes two and a half hours — billed at the three-hour minimum — costs $357 on a weekday with two movers. That same move on a flat rate might be quoted at $500 because the moving company builds in a buffer for unexpected delays. When a move is genuinely small and efficient, hourly pricing wins.
+The appeal of hourly pricing is that you pay only for the time you use. A small studio move that takes two and a half hours — billed at the three-hour minimum — costs $357 Monday through Thursday with two movers. That same move on a flat rate might be quoted at $500 because the moving company builds in a buffer for unexpected delays. When a move is genuinely small and efficient, hourly pricing wins.
 
 The risk of hourly pricing is that time is partially outside your control. Traffic between locations, elevator wait times in apartment buildings, parking complications, narrow staircases that slow the crew, and furniture that requires extensive disassembly all add minutes that become dollars. A move you estimated at four hours can stretch to six if the freight elevator is shared with another resident or if your new building's loading dock requires a reservation you didn't make.
 
@@ -44,7 +44,7 @@ The risk of flat rate pricing is overpaying for simple moves. Moving companies b
 
 Hourly pricing saves money in specific scenarios that share common characteristics: the move is local, the volume is manageable, and the logistics are straightforward.
 
-Studio and one-bedroom apartment moves within Los Angeles are almost always cheaper on hourly billing. A two-person crew handling a furnished one-bedroom typically finishes in three to four hours. At $119 per hour, that's $357 to $476 on a weekday. A flat rate for the same move would likely be quoted at $600 to $800 because the company factors in potential complications that may never materialize.
+Studio and one-bedroom apartment moves within Los Angeles are almost always cheaper on hourly billing. A two-person crew handling a furnished one-bedroom typically finishes in three to four hours. At $119 per hour, that's $357 to $476 Monday through Thursday. A flat rate for the same move would likely be quoted at $600 to $800 because the company factors in potential complications that may never materialize.
 
 Moves between locations that are close together — same neighborhood, same building, across the street — favor hourly because drive time is minimal. A move from one apartment in [Koreatown](/la-movers) to another unit three blocks away might involve only ten minutes of drive time. On hourly billing, that's negligible. On a flat rate, the quote still reflects the full mobilization cost.
 
@@ -75,7 +75,7 @@ Get multiple quotes. Three quotes minimum from licensed companies gives you a re
 
 Be thorough with your inventory. The more accurately a moving company understands what you're moving, the more accurate their quote — whether hourly or flat. Walk through every room, open every closet, and don't forget the balcony, storage unit, garage, and that pile in the laundry room. Surprises on moving day always cost money, regardless of pricing model.
 
-Schedule strategically. Weekday moves save $16 per hour over weekends at SOS Moving — $119 versus $135 for two movers. Over a five-hour move, that's $80 saved just by choosing Tuesday instead of Saturday. Mid-month moves are also less competitive than end-of-month, when lease transitions create peak demand.
+Schedule strategically. Monday–Thursday moves save $16 per hour over Friday–Sunday at SOS Moving — $119 versus $135 for two movers. Over a five-hour move, that's $80 saved just by choosing Tuesday instead of Saturday. Mid-month moves are also less competitive than end-of-month, when lease transitions create peak demand.
 
 Prepare your space. Disassemble what you can. Pack everything before the crew arrives. Clear pathways from rooms to the front door. Reserve the elevator. Secure your parking spot. On hourly billing, every minute of preparation saves a minute on the clock. On flat rate, good preparation doesn't reduce the quote but it does reduce the risk that the company needs to revise the price upward after arriving to discover a more complex job than expected.
 

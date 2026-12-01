@@ -75,7 +75,7 @@ The cleanup and sorting phase: $1,300 to $4,500 for a professional organizer wor
 
 Junk removal and hauling: $300 to $1,500 depending on volume. The discard and donation items removed during sorting need to go somewhere. Professional junk hauling services charge based on truck volume — a half truck runs $300 to $500, a full truck runs $600 to $800. Severe situations may require multiple truckloads.
 
-The actual move: standard moving rates apply once the home is sorted. At SOS Moving, weekday rates start at $119 per hour for two movers or $159 for three. A hoarding home that's been professionally sorted typically moves like a standard two-to-three-bedroom apartment — four to seven hours with a two-to-three-person crew. Total moving cost: $476 to $1,113 for local moves.
+The actual move: standard moving rates apply once the home is sorted. At SOS Moving, Monday through Thursday rates start at $119 per hour for two movers or $159 for three. A hoarding home that's been professionally sorted typically moves like a standard two-to-three-bedroom apartment — four to seven hours with a two-to-three-person crew. Total moving cost: $476 to $1,113 for local moves.
 
 Total project cost for a moderate hoarding move: $2,100 to $6,100. For a severe situation: $4,000 to $12,000 or more. These numbers sound significant, but the alternative — attempting to move an unsorted hoarding home without professional help — typically costs more in crew overtime, multiple truck trips, and the emotional toll on everyone involved.
 

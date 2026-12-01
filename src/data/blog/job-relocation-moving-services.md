@@ -50,7 +50,7 @@ The gap between what your package covers and what you actually spend is where sm
 
 Get multiple moving quotes even if your employer assigns an RMC. If you have a lump sum or direct reimbursement package, shopping for quotes gives you leverage. Three quotes establish a fair market range for your specific move. At SOS Moving, we provide detailed line-item quotes that make reimbursement submission straightforward — every charge is categorized and documented.
 
-Time your move strategically. Weekday moves cost less than weekends — at SOS Moving, the difference is $119 versus $135 per hour for two movers. Over a five-hour move, that's $80 saved. If your relocation package has a cap, every dollar saved on the move is a dollar available for other transition expenses. Mid-month moves are also less expensive than end-of-month when demand spikes from lease transitions.
+Time your move strategically. Monday–Thursday moves cost less than Friday–Sunday moves — at SOS Moving, the cash rate for two movers is $119 versus $135 per hour. Over a five-hour move, that's $80 saved. If your relocation package has a cap, every dollar saved on the move is a dollar available for other transition expenses. Mid-month moves are also less expensive than end-of-month when demand spikes from lease transitions.
 
 Understand the tax treatment of your benefit before spending. Lump sum payments are taxed as income. Some employers offer a "gross-up" that covers the tax impact — if your company grosses up, a $10,000 lump sum actually costs you nothing in taxes because the company pays an additional amount to cover the tax liability. If there's no gross-up, budget for the tax hit and plan your spending against the post-tax amount, not the headline number.
 

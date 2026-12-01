@@ -1,7 +1,7 @@
 ---
 slug: "earthquake-recovery-moving"
 title: "Earthquake Recovery Moving LA"
-metaDescription: "LA earthquake recovery moving: 72-hour response, structural assessments, emergency relocation, FEMA coordination. Professional disaster recovery support available 24/7!"
+metaDescription: "LA earthquake recovery moving: 72-hour response, structural assessments, emergency relocation, FEMA coordination. Professional same-day disaster recovery support."
 featuredImage: "/images/blog/6980d0e58adbe25d566d856e_earthquake-recovery-moving.png"
 publishDate: "February 3, 2026"
 lastUpdated: "February 3, 2026"
@@ -70,7 +70,7 @@ When the earth stops shaking, the real work begins. Los Angeles sits on multiple
 
 **Professional services provide:**
 
-- 24/7 emergency response- Safety-trained crews- Proper equipment- Insurance coordination- Temporary storage
+- Fast same-day response- Safety-trained crews- Proper equipment- Insurance coordination- Temporary storage
 
 ## Insurance Coordination
 
@@ -164,7 +164,7 @@ When the earth stops shaking, the real work begins. Los Angeles sits on multiple
 
 **Professional services:**
 
-- Weekend/after-hours work- Minimal business disruption- Technology handling- Inventory management
+- Weekend work- Minimal business disruption- Technology handling- Inventory management
 
 ## Preparation Recommendations
 
@@ -196,7 +196,7 @@ When the earth stops shaking, the real work begins. Los Angeles sits on multiple
 
 **Earthquake recovery movers should have:**
 
-- Emergency response training- Safety equipment- Insurance expertise- FEMA coordination experience- Trauma sensitivity- 24/7 availability
+- Emergency response training- Safety equipment- Insurance expertise- FEMA coordination experience- Trauma sensitivity- Same-day availability
 
 **Not all movers qualified**
 

@@ -34,7 +34,7 @@ Professional movers handle plants differently than furniture because living thin
 
 **Best seasons for moving plants in LA:**October-November and March-April offer mild temperatures. Avoid June-September when heat stress peaks. Winter moves risk cold damage during early morning loads. Spring moves coincide with growth season, aiding recovery.
 
-**Day of week matters:**Weekend moves mean plants spend extra time in trucks. Wednesday-Thursday moves ensure quickest transport. Monday moves risk weekend storage if delays occur. [SOS Moving's weekday rates](/moving-costs-los-angeles-pricing-guide) save money while protecting plants.
+**Day of week matters:**Weekend moves mean plants spend extra time in trucks. Wednesday-Thursday moves ensure quickest transport. Monday moves risk weekend storage if delays occur. [SOS Moving's Monday–Thursday rates](/moving-costs-los-angeles-pricing-guide) save money while protecting plants.
 
 ## Preparing Plants: 2-Week Timeline
 

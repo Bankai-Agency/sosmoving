@@ -36,7 +36,7 @@ The hourly rate difference between TaskRabbit and professional movers is real bu
 
 TaskRabbit movers in Los Angeles charge $35 to $70 per hour per person. Two Taskers for a five-hour move cost $350 to $700 in labor. Add the truck rental — $50 to $150 for a local one-way rental depending on size — plus fuel, moving blankets if you buy them ($15 to $20 each, and you need at least six), tape, shrink wrap, and a dolly rental. Total cost: $500 to $950 for a fully equipped DIY-plus-TaskRabbit move.
 
-At SOS Moving, the same five-hour move with two professional movers costs $595 on a weekday ($119/hour) or $675 on a weekend ($135/hour). That price includes the truck, fuel, unlimited moving blankets, unlimited shrink wrap, heavy-duty tape, [wardrobe boxes](/blog/wardrobe-boxes-are-they-worth-the-investment), furniture wrapping, disassembly, reassembly, and TV unmounting. The gas fee is $30 and the $50 deposit applies toward the total. All-in cost: $625 to $705.
+At SOS Moving, the same five-hour move with two professional movers costs $595 Monday through Thursday ($119/hour) or $675 Friday through Sunday ($135/hour). That price includes the truck, fuel, unlimited moving blankets, unlimited shrink wrap, heavy-duty tape, [wardrobe boxes](/blog/wardrobe-boxes-are-they-worth-the-investment), furniture wrapping, disassembly, reassembly, and TV unmounting. The gas fee is $30 and the $50 deposit applies toward the total. All-in cost: $625 to $705.
 
 The gap between $500 to $950 (TaskRabbit plus truck plus supplies) and $625 to $705 (SOS Moving all-inclusive) is surprisingly narrow — and in many scenarios, the professional option is actually cheaper. The TaskRabbit approach only saves money when the labor rate is at the low end ($35 to $40 per hour per Tasker), you already own moving supplies, and the move is simple enough that inexperienced workers don't add time through slower pace or technique limitations.
 
@@ -110,7 +110,7 @@ For a quick weekend task moving a few items between nearby locations, TaskRabbit
 
 **How do I find reliable Taskers for moving?** Filter by moving-specific experience, read recent reviews carefully, and communicate clearly about the job scope — including stairs, heavy items, and required equipment. Book Taskers with 50+ completed tasks and 4.8+ ratings for the most reliable experience.
 
-**What does SOS Moving include that TaskRabbit doesn't?** Everything beyond labor: truck, fuel, moving blankets, unlimited shrink wrap, tape, wardrobe boxes, furniture wrapping, disassembly and reassembly, TV unmounting, cargo liability insurance, and workers' compensation coverage for the crew. At $119/hour weekday for two movers, the all-inclusive rate removes every variable from the equation.
+**What does SOS Moving include that TaskRabbit doesn't?** Everything beyond labor: truck, fuel, moving blankets, unlimited shrink wrap, tape, wardrobe boxes, furniture wrapping, disassembly and reassembly, TV unmounting, cargo liability insurance, and workers' compensation coverage for the crew. At $119/hour Monday through Thursday for two movers, the all-inclusive rate removes every variable from the equation.
 
 ## Get Started with a Fully Equipped Move
 

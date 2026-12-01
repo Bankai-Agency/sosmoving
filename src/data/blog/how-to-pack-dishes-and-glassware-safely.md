@@ -60,7 +60,7 @@ The top layer needs another two inches of crumpled paper before you close the bo
 
 Seal the box with tape across the center seam and both edges. Write "FRAGILE — KITCHEN" on the top and at least two sides. Mark which end is up. Movers and helpful friends who carry boxes from the truck can't read labels that only appear on the top when the box is already upside down.
 ![](../../assets/cdn/645ab1d97922878b6f5bef7f/6998855f260ddf300069f57d_how-to-pack-dishes-and-glassware-safely.png)
-**Don't want to risk your grandmother's china?** SOS Moving's professional packing team wraps every dish, glass, and fragile item with the same care we'd give our own. Full packing service starts at $119/hour weekdays. Call [909-443-0004](tel:9094430004) or [get your free estimate](/free-estimate).
+**Don't want to risk your grandmother's china?** SOS Moving's professional packing team wraps every dish, glass, and fragile item with the same care we'd give our own. Full packing service starts at $119/hour for two movers, Monday through Thursday, cash. Call [909-443-0004](tel:9094430004) or [get your free estimate](/free-estimate).
 
 ## Common Mistakes That Cause Breakage
 

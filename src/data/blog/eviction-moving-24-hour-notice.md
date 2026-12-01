@@ -36,7 +36,7 @@ The sheriff posts that notice on your door: "VACATE WITHIN 24 HOURS." Tomorrow a
 
 - Photograph the notice- Video entire apartment- Save for potential legal action- Document any damages
 
-**Call emergency movers:**Not tomorrow. Not later. NOW.SOS Moving: 909-443-0004We handle eviction emergencies 24/7.
+**Call emergency movers:**Not tomorrow. Not later. NOW.SOS Moving: 909-443-0004We take same-day eviction moves, 8AM – 6PM, seven days a week.
 
 **Arrange destination:**
 

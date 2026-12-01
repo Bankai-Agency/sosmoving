@@ -24,7 +24,7 @@ The price of moving from Denver to Los Angeles depends on household size, time o
 
 Those numbers cover loading, transport, and unloading. What they often don't include is the stuff that quietly inflates your budget — storage fees if your LA apartment isn't ready yet, temporary housing during the gap between leases, and the cost of replacing furniture that doesn't fit a smaller California floor plan. Denver homes tend to have basements and garages that create extra storage space you won't find in most LA apartments.
 
-Several factors push costs higher. Moving during summer adds a fifteen to twenty-five percent premium. End-of-month moves cost more because demand spikes. If you have heavy specialty items like a piano or gun safe, add $150 to $200 per item. At SOS Moving, weekday rates start at $119 per hour for two movers, and weekend rates begin at $135 per hour — though for interstate moves, we typically provide a flat-rate quote based on inventory and distance.
+Several factors push costs higher. Moving during summer adds a fifteen to twenty-five percent premium. End-of-month moves cost more because demand spikes. If you have heavy specialty items like a piano or gun safe, add $150 to $200 per item. At SOS Moving, local rates start at $119 per hour for two movers Monday through Thursday, and at $135 per hour Friday through Sunday — though for interstate moves, we typically provide a flat-rate quote based on inventory and distance.
 
 ## Choosing the Best Route
 

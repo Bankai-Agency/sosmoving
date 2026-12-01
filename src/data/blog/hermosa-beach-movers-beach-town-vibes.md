@@ -71,7 +71,7 @@ The commute from Hermosa to most LA employment centers is manageable but require
 
 Where you're coming from shapes the logistics and cost of your Hermosa Beach move.
 
-Local moves from adjacent South Bay communities — Manhattan Beach, Redondo Beach, [Torrance](/torrance-movers) — are straightforward short-haul jobs. Drive times between locations are ten to twenty minutes, and familiarity with South Bay streets means minimal surprises for the crew. A one-bedroom local move typically takes three to four hours with two movers at SOS Moving's weekday rate of $119 per hour, totaling $357 to $476 plus the $30 gas fee.
+Local moves from adjacent South Bay communities — Manhattan Beach, Redondo Beach, [Torrance](/torrance-movers) — are straightforward short-haul jobs. Drive times between locations are ten to twenty minutes, and familiarity with South Bay streets means minimal surprises for the crew. A one-bedroom local move typically takes three to four hours with two movers at SOS Moving's Monday through Thursday cash rate of $119 per hour, totaling $357 to $476 plus the $30 gas fee.
 
 Moves from other parts of LA — [Hollywood](/movers-hollywood), [Silver Lake](/la-movers), [Downtown](/movers-downtown-los-angeles), the Valley — add drive time that affects the hourly total. The 405 freeway between central LA and the South Bay is consistently congested during peak hours. A move from Sherman Oaks to Hermosa Beach that covers twenty-five miles can take ninety minutes of drive time during afternoon rush. Scheduling the drive between locations for midday — between 10 AM and 2 PM — avoids the worst traffic windows.
 
