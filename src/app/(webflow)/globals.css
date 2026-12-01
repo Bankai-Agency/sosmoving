@@ -355,8 +355,10 @@ body.sos-lightbox-lock #chatbase-message-bubbles {
 /* City slider on the city × service pages, last slide: every service area
    (tz/17). Markup comes from scripts/tz17-links.mjs; the link keeps
    .locations-slide-item for size, radius and slider spacing. Dark on the
-   white section, so it reads as an action and not as one more city. */
-.locations-slide-item.tz17-all-areas {
+   white section, so it reads as an action and not as one more city.
+   The long-distance template uses .locations-slide-item-2 for the same
+   slider - without it in the selector the card lost its whole look. */
+:is(.locations-slide-item, .locations-slide-item-2).tz17-all-areas {
   flex-direction: column;
   justify-content: space-between;
   align-items: flex-start;
@@ -367,10 +369,10 @@ body.sos-lightbox-lock #chatbase-message-bubbles {
     var(--black);
   color: var(--white);
 }
-.locations-slide-item.tz17-all-areas:hover {
+:is(.locations-slide-item, .locations-slide-item-2).tz17-all-areas:hover {
   color: var(--white);
 }
-.locations-slide-item.tz17-all-areas:focus-visible {
+:is(.locations-slide-item, .locations-slide-item-2).tz17-all-areas:focus-visible {
   outline: 2px solid var(--accent-color);
   outline-offset: 3px;
 }
@@ -494,3 +496,66 @@ body.sos-lightbox-lock #chatbase-message-bubbles {
 .services-page-wrapper .why-s-wrapper.is-services-wrapper > .why-s-block:nth-child(8) { z-index: 5; }
 .services-page-wrapper .why-s-wrapper.is-services-wrapper > .why-s-block:nth-child(9) { z-index: 4; }
 .services-page-wrapper .why-s-wrapper.is-services-wrapper > .why-s-block:nth-child(10) { z-index: 3; }
+
+/* ── Long-distance "Top Rated ..." block (.service-content-section-2) ──
+   Desktop: the text column (33.7rem) and the two photo strips (38.7rem)
+   were wider together than the 68rem the container gives them, so the
+   paragraphs ran 3.9rem over the left strip at every width up to 1440.
+   Both give a little: text 31rem, strips 34.5rem (+1rem right padding). */
+@media (min-width: 992px) {
+  .service-content-section-2 .service-content-text-wrap-2 {
+    max-width: 31rem;
+  }
+  .service-content-section-2 .about-c-images-wrap.is-long-distance-images-wrap {
+    width: 35.5rem;
+  }
+}
+
+/* Tablet keeps its 25rem text column; the strips give 3.9rem there too
+   (the same overlap, 23-29px, between 768 and 991). */
+@media (min-width: 768px) and (max-width: 991px) {
+  .service-content-section-2 .about-c-images-wrap.is-long-distance-images-wrap {
+    width: 32.5rem;
+  }
+}
+
+/* ── Screens wider than the 72rem container ──
+   Past 1440px the container stops growing but three things kept following
+   the viewport edge instead of it. */
+@media (min-width: 1441px) {
+  /* Photo strips: stay at the container's right edge, the glow behind
+     them dissolves instead of ending in a hard line. */
+  .service-content-section-2 .services-hero-bg-2.is-size-max {
+    right: calc((100vw - 72rem) / 2);
+  }
+  .service-content-section-2 .service-hero-image-2 {
+    -webkit-mask-image: linear-gradient(270deg, transparent, #000 4rem);
+    mask-image: linear-gradient(270deg, transparent, #000 4rem);
+  }
+  /* Hero photo: the same half of the container it fills at 1440, not half
+     of the screen (at 2560 it was a 1280x536 band cut at the waist). */
+  /* The mask goes on the block, not on the <img>: a masked image becomes
+     a stacking context and would paint over the dark overlay that
+     precedes it in the markup. */
+  .services-hero-section.with-rating > .services-hero-bg {
+    right: calc((100vw - 72rem) / 2);
+    width: 36rem;
+    -webkit-mask-image: linear-gradient(270deg, transparent, #000 6rem);
+    mask-image: linear-gradient(270deg, transparent, #000 6rem);
+  }
+  /* Review cards: run on to the edge of the screen like they do at 1440,
+     instead of being cut at the container. The left side stays clipped so
+     cards do not slide under the rating card. */
+  .section-reviews .reviews-slider-wrapper {
+    min-width: 0;
+    overflow: visible;
+    clip-path: inset(-1rem -100vw -1rem 0);
+  }
+}
+
+/* The dark overlays sit exactly on their photo; at fractional zoom a
+   one-pixel row of the photo showed along the edge as a hairline. */
+.services-hero-bg .services-hero-bg-overlay,
+.services-hero-bg-2 .services-hero-bg-overlay-2 {
+  inset: -1px;
+}

@@ -65,7 +65,6 @@
         const $pagePathField = $('#page_path');
         if ($pagePathField.length) {
             $pagePathField.val(window.location.href);
-            console.log("Путь страницы записан в поле:", window.location.href);
         }
 
     // --- ПРИОРИТЕТ 3: Инициализация datepicker и select2 для полей формы ---
@@ -78,7 +77,6 @@
         function s(e, t) { s.__super__.constructor.call(this, e, t); }
         return (t.Extend(s, e), s.prototype.query = function (e, t) {
             var s = function (e, s) {
-                console.log("ОТВЕТ ОТ GOOGLE API:", s); // Оставляем для отладки
                 var a = { results: [] };
                 if (s != google.maps.places.PlacesServiceStatus.OK && t(a), e.length)
                     for (var i = 0; i < e.length; i++) a.results.push({ id: e[i].place_id.toString(), text: e[i].description.toString() });
@@ -226,7 +224,6 @@
     var payload = { data: formData };
     payload.data.provider_id = 50;
     var jsonPayload = JSON.stringify(payload);
-    console.log("[SOS Form] Отправка:", JSON.parse(jsonPayload));
     
     // =====================================================================
     // 7. Функции-хелперы
@@ -262,7 +259,6 @@
         timeout: 30000, // 30 секунд — API иногда отвечает медленно
         
         success: function (responseText, textStatus, xhr) {
-            console.log("[SOS Form] Response:", responseText);
             
             var response;
             try {
@@ -274,7 +270,6 @@
             
             if (response.status === true || response.status === "true") {
                 // ✅ Успех
-                console.log("[SOS Form] ✅ Лид принят CRM");
                 resetButton();
                 if (redirectUrl) {
                     window.location = redirectUrl;

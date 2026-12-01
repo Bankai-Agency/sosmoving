@@ -226,6 +226,22 @@ if (document.getElementById("exit-popup")) {
 
 // ========================================
 
+// ── Slick: drop focus from a slide before it is hidden ──
+// Slick marks every slide outside the viewport aria-hidden on each change.
+// A link the visitor clicked or tabbed into keeps focus, and Chrome then
+// refuses the attribute and logs "Blocked aria-hidden on an element
+// because its descendant retained focus". beforeChange bubbles from the
+// slider, so one listener covers every slider on the page.
+(function () {
+  if (!window.jQuery) return;
+  jQuery(document).on('beforeChange', '.slick-slider', function () {
+    var a = document.activeElement;
+    if (a && a !== document.body && this.contains(a) && typeof a.blur === 'function') a.blur();
+  });
+})();
+
+// ========================================
+
 // ── Touchbar + Navbar scroll animation (GSAP) ──
 (function() {
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') {
@@ -235,12 +251,14 @@ if (document.getElementById("exit-popup")) {
 
   gsap.registerPlugin(ScrollTrigger);
 
-  // Hide touchbar below viewport initially
-  gsap.set(".touchbar", { y: '100%' });
+  // Hide touchbar below viewport initially. Ad landings and a few
+  // templates have no touchbar at all - GSAP warns on a missing target.
+  var touchbarEl = document.querySelector(".touchbar");
+  if (touchbarEl) gsap.set(touchbarEl, { y: '100%' });
 
   // Touchbar: как в оригинале — выезжает после прохождения hero
   var heroEl = document.querySelector(".hero-section");
-  if (heroEl) {
+  if (heroEl && touchbarEl) {
     gsap.timeline({
       scrollTrigger: {
         trigger: ".hero-section",

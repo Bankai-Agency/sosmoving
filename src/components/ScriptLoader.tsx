@@ -17,6 +17,30 @@ function loadScript(src: string): Promise<void> {
   });
 }
 
+/** Google Maps with loading=async: resolves from the API's own callback. */
+function loadMaps(src: string): Promise<void> {
+  return new Promise((resolve, reject) => {
+    const w = window as unknown as { google?: { maps?: { places?: unknown } }; __sosMapsReady?: () => void };
+    if (w.google?.maps?.places) {
+      resolve();
+      return;
+    }
+    const timer = window.setTimeout(() => reject(new Error('Maps callback timed out')), 15000);
+    w.__sosMapsReady = () => {
+      window.clearTimeout(timer);
+      resolve();
+    };
+    const script = document.createElement('script');
+    script.src = `${src}&callback=__sosMapsReady`;
+    script.async = true;
+    script.onerror = () => {
+      window.clearTimeout(timer);
+      reject(new Error(`Failed to load: ${src}`));
+    };
+    document.body.appendChild(script);
+  });
+}
+
 function loadStyle(href: string): void {
   if (document.querySelector(`link[href="${href}"]`)) return;
   const link = document.createElement('link');
@@ -133,8 +157,11 @@ export default function ScriptLoader() {
         // <head>. Cannot be self-hosted (Google TOS) — non-fatal on purpose:
         // if a blocker kills it, only the address dropdown degrades, the
         // rest of the chain (forms → MoveBoard) must keep working.
-        await loadScript(
-          'https://maps.googleapis.com/maps/api/js?key=AIzaSyBpG6g21XCE6Kd9cDh6Fb433XaoQVGZP_s&libraries=places',
+        // loading=async is what Google asks for (it warns in the console
+        // otherwise); the API is then ready only when its callback fires,
+        // so the chain waits for the callback, not for the script's onload.
+        await loadMaps(
+          'https://maps.googleapis.com/maps/api/js?key=AIzaSyBpG6g21XCE6Kd9cDh6Fb433XaoQVGZP_s&libraries=places&loading=async',
         ).catch((e) => console.warn('[ScriptLoader] Maps blocked/unavailable:', e));
 
         // ── Step 7: Main custom script (self-hosted) ──
@@ -147,8 +174,6 @@ export default function ScriptLoader() {
 
         // ── Step 8: Custom scripts (exit popup, touchbar, form validation) ──
         await loadScript('/custom-scripts.js');
-
-        console.log('[ScriptLoader] All scripts loaded successfully');
       } catch (error) {
         console.error('[ScriptLoader] Error loading scripts:', error);
       }
