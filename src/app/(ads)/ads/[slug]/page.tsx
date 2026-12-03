@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { preload } from 'react-dom';
 import { readdirSync, existsSync } from 'fs';
 import { join } from 'path';
 import type { Metadata } from 'next';
@@ -6,7 +7,7 @@ import { renderPage } from '@/lib/render-page';
 import { parsePageSections } from '@/lib/page-sections';
 import { metaForPath } from '@/lib/seo-meta';
 import { getAllCitySlugs } from '@/lib/data/cities';
-import { SharedHtmlBlock } from '@/components/shared/SharedHtmlBlock';
+import { SharedHtmlBlock, type NavbarPhone } from '@/components/shared/SharedHtmlBlock';
 
 /**
  * Ad landing copies: /ads/<slug> -> public/pages/ads__<slug>.html.
@@ -33,27 +34,42 @@ export async function generateStaticParams() {
  * registry, not from the slug.
  */
 function originalPath(slug: string): string {
-  const override = SERVICE_COPY_SOURCES[slug];
-  if (override) return override;
+  if (OWN_LANDINGS[slug]) return `/ads/${slug}`;
   const entry = getAllCitySlugs().find((c) => c.slug === slug);
   return entry?.parentSlug ? `/${entry.parentSlug}/${slug}` : `/${slug}`;
 }
 
 /**
- * Copies taken from a service page rather than a city page: their slug is not
- * a city, so the canonical has to be named here. Client request of 01.12.2026
- * (Anton), shaped by Женя: one ad-only copy of the long-distance page with
- * Seattle, WA and Portland, OR in place of Los Angeles.
+ * Landings that are pages of their own, not copies of a city page: there is
+ * no original to point the canonical at, so it names the landing itself
+ * (the page is noindex anyway), and the header can carry the landing's own
+ * phone. /ads/long-distance-movers-seattle-portland is the client's
+ * "Seattle LD" page (handoff of 03.12.2026): (206) 759-7101 is a dedicated
+ * CallRail number for that campaign, it must not turn into the site's 909.
  */
-const SERVICE_COPY_SOURCES: Record<string, string> = {
-  'long-distance-movers-seattle-portland': '/services/long-distance-movers',
+type OwnLanding = {
+  phone?: NavbarPhone;
+  /** The first-screen photo, preloaded the way the handoff's <head> did it. */
+  hero?: { src: string; srcSet: string; sizes: string };
+};
+
+const OWN_LANDINGS: Record<string, OwnLanding> = {
+  'long-distance-movers-seattle-portland': {
+    phone: { tel: '+12067597101', label: '(206) 759-7101' },
+    hero: {
+      src: '/images/seattle-ld/hero-1280.webp',
+      srcSet: '/images/seattle-ld/hero-768.webp 768w, /images/seattle-ld/hero-1280.webp 1280w',
+      sizes: '(max-width: 767px) 100vw, 50vw',
+    },
+  },
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const noindex = { index: false, follow: false, nocache: true };
   // Canonical points at the original: metaForPath() builds it from the path it
-  // is given, so a copy would otherwise self-canonicalise.
+  // is given, so a copy would otherwise self-canonicalise. A landing of its
+  // own (OWN_LANDINGS) has no original and keeps itself.
   return metaForPath(`/ads/${slug}`, {
     robots: { ...noindex, googleBot: noindex },
     alternates: { canonical: originalPath(slug) },
@@ -72,9 +88,18 @@ export default async function AdLandingPage({ params }: { params: Promise<{ slug
   const pageSlug = `ads__${slug}`;
   if (!existsSync(join(process.cwd(), 'public/pages', `${pageSlug}.html`))) notFound();
   const ownFooter = parsePageSections(pageSlug).some((s) => s.tag === 'footer');
+  const hero = OWN_LANDINGS[slug]?.hero;
+  if (hero) {
+    preload(hero.src, { as: 'image', fetchPriority: 'high', imageSrcSet: hero.srcSet, imageSizes: hero.sizes });
+  }
   return (
     <>
-      <SharedHtmlBlock name="navbar" variant="ads" quoteHref={ownFooter ? '#quote' : undefined} />
+      <SharedHtmlBlock
+        name="navbar"
+        variant="ads"
+        quoteHref={ownFooter ? '#quote' : undefined}
+        phone={OWN_LANDINGS[slug]?.phone}
+      />
       {renderPage(pageSlug)}
       {!ownFooter && <SharedHtmlBlock name="footer" footerAreas={false} />}
     </>

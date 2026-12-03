@@ -22,9 +22,21 @@ function read(name: string): string {
  */
 const ADS_NAVBAR_REMOVE = '.navbar-dropdowns, .navbar-socials-box, .navbar-menu-button, .callback-widget';
 
-function adsNavbar(html: string, quoteHref?: string): string {
+export type NavbarPhone = { tel: string; label: string };
+
+function adsNavbar(html: string, quoteHref?: string, phone?: NavbarPhone): string {
   const $ = cheerio.load(html, null, false);
   $(ADS_NAVBAR_REMOVE).remove();
+  // A landing with its own tracked number (a dedicated CallRail line) shows
+  // it in the header too: both phone links, the desktop one and the phone
+  // one, get the number and its label.
+  if (phone) {
+    const links = $('a.navbar-phone-link');
+    links.attr('href', `tel:${phone.tel}`);
+    links.each((_i, el) => {
+      $(el).children('div').last().text(phone.label);
+    });
+  }
   // The v2 landing keeps the visitor on its own quote form: the header
   // button scrolls to it instead of leaving for /free-estimate.
   if (quoteHref) $('a.is-navbar-button').attr('href', quoteHref);
@@ -47,6 +59,7 @@ export function SharedHtmlBlock({
   footerAreas = true,
   variant = 'site',
   quoteHref,
+  phone,
 }: {
   name: 'navbar' | 'footer' | 'exit-popup';
   footerAreas?: boolean;
@@ -54,10 +67,12 @@ export function SharedHtmlBlock({
   variant?: 'site' | 'ads';
   /** ads navbar only: where the header's quote button points (default: the shared markup's /free-estimate). */
   quoteHref?: string;
+  /** ads navbar only: the landing's own phone number instead of the site's. */
+  phone?: NavbarPhone;
 }) {
   let html = read(name);
   if (!html) return null;
   if (name === 'footer') html = html.replace('<!--footer-areas-->', footerAreas ? read('footer-areas') : '');
-  if (name === 'navbar' && variant === 'ads') html = adsNavbar(html, quoteHref);
+  if (name === 'navbar' && variant === 'ads') html = adsNavbar(html, quoteHref, phone);
   return <div data-shared-block={name} dangerouslySetInnerHTML={{ __html: html }} />;
 }

@@ -369,6 +369,11 @@
             let slidersArr = [];
             $(".is-have-slider").each(function (e) {
                 let t = $(this);
+                // A page can bring its own carousel (native scroll, its own
+                // arrows): /ads/long-distance-movers-seattle-portland marks
+                // its sliders data-own-carousel. Slick would clone the
+                // slides and rebuild the markup under that code.
+                if (t.find(".slider[data-own-carousel]").length) return;
                 slidersArr[e] = {
                     slider: t.find(".slider"),
                     slides: t.find(".slide"),
