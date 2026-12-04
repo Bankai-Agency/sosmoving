@@ -7,7 +7,7 @@
    Kept as delivered. Two additions, both marked below:
      - the FAQ click also stops propagation, so the site's own accordion
        (sos-main.js, delegated on body) does not handle the same click;
-     - the native date field cannot take a past date (same as ads-v2.js).
+     - the native date field cannot take a past date (as on /ads/la-movers).
    The carousels are the page's own: the sliders carry data-own-carousel
    and sos-main.js does not start slick on them.
    ============================================================ */
