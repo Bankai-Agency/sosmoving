@@ -74,6 +74,19 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // Images whose file names never take new content: the admin saves
+        // uploads as <sha256-12>.<ext> (image-store.ts), the Webflow export
+        // named them by asset id, reviews by hash. Up to now every file was
+        // served max-age=0 and revalidated on each page view. A new image
+        // here must get a new name - replacing one under the same name would
+        // stay stale in returning browsers for up to 30 days. Folders with
+        // plain names (cities, seattle-ld) keep the default on purpose.
+        source: "/images/:dir(blog|pages|general|og|services|team|reviews)/:file*",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=2592000" },
+        ],
+      },
+      {
         // Pinned third-party library versions (vendored) — content never
         // changes for a given filename.
         source: "/vendor/:file*",
