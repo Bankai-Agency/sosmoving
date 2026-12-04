@@ -87,9 +87,10 @@ document.addEventListener('click',function(e){
  var rate=6, cf=document.getElementById('sea-cf'), n={stairs:0,heavy:0};
  var out=document.getElementById('sea-cf-out'), tot=document.getElementById('sea-total'), br=document.getElementById('sea-break'), note=null;
  var fmt=function(v){return '$'+Math.round(v).toLocaleString('en-US')};
- var shown=3600, raf=0, still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- function show(v){cancelAnimationFrame(raf); if(still){tot.textContent=fmt(v);shown=v;return;}
-  var a=shown,t0=performance.now(); (function st(t){var k=Math.min(1,(t-t0)/220); shown=a+(v-a)*(1-Math.pow(1-k,3)); tot.textContent=fmt(shown); if(k<1)raf=requestAnimationFrame(st);})(t0);}
+ var tt=document.getElementById('sea-top-total'), td=document.getElementById('sea-top-d');
+ var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches, tickOn=false;
+ function tick(el){if(still||!tickOn)return;el.classList.remove('sea-tick');void el.offsetWidth;el.classList.add('sea-tick');}
+ function show(v){var t=fmt(v),ch=tot.textContent!==t;tot.textContent=t;tt.textContent=t;if(ch){tick(tot);tick(tt);}}
  function calc(){
   var v=+cf.value, bill=Math.max(500,v), base=bill*rate, ex=0, lines=[];
   cf.style.setProperty('--p',((v-cf.min)/(cf.max-cf.min)*100)+'%');
@@ -103,14 +104,19 @@ document.addEventListener('click',function(e){
   });
   if(ex)lines.push('Extras: '+fmt(ex));
   br.textContent=lines.join('\n'); show(base+ex); document.getElementById('sea-mini').textContent=fmt(base+ex);
+  td.textContent=bill.toLocaleString('en-US')+' cu ft × $'+rate+(ex?' + extras '+fmt(ex):'');
  }
  root.querySelectorAll('.sea-zone').forEach(function(z){z.addEventListener('click',function(){
   root.querySelectorAll('.sea-zone').forEach(function(o){o.classList.remove('is-on');o.setAttribute('aria-checked','false')});
-  z.classList.add('is-on');z.setAttribute('aria-checked','true');rate=+z.dataset.rate;calc();});});
+  z.classList.add('is-on');z.setAttribute('aria-checked','true');rate=+z.dataset.rate;tickOn=true;calc();tickOn=false;});});
  cf.addEventListener('input',calc);
  root.querySelectorAll('.sea-cnt button').forEach(function(b){b.addEventListener('click',function(){
-  var k=b.dataset.k;n[k]=Math.max(0,Math.min(9,n[k]+(+b.dataset.d)));document.getElementById('sea-n-'+k).textContent=n[k];calc();});});
- root.querySelectorAll('.sea-chip input').forEach(function(c){c.addEventListener('change',calc)});
+  var k=b.dataset.k;n[k]=Math.max(0,Math.min(9,n[k]+(+b.dataset.d)));document.getElementById('sea-n-'+k).textContent=n[k];tickOn=true;calc();tickOn=false;});});
+ root.querySelectorAll('.sea-chip input').forEach(function(c){c.addEventListener('change',function(){tickOn=true;calc();tickOn=false;})});
+ var nav=document.querySelector('.navbar');
+ function navTop(){var on=nav&&!nav.classList.contains('sea-nav-off')&&/fixed|sticky/.test(getComputedStyle(nav).position);document.documentElement.style.setProperty('--sea-top',on?nav.offsetHeight+'px':'0px');}
+ if(nav&&window.MutationObserver){new MutationObserver(navTop).observe(nav,{attributes:true,attributeFilter:['class']});}
+ navTop(); window.addEventListener('resize',navTop,{passive:true});
  calc();
 })();
 
