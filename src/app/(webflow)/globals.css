@@ -534,12 +534,17 @@ body.sos-lightbox-lock #chatbase-message-bubbles {
   }
   /* Hero photo: the same half of the container it fills at 1440, not half
      of the screen (at 2560 it was a 1280x536 band cut at the waist). Its
-     right edge lines up with the header button and the form card. No fade
-     on that edge: the only shading is the site's own overlay (left, top,
-     bottom), as on every width up to 1440. */
+     right edge lines up with the header button and the form card. Up to
+     1440 that edge is the screen's; here it is not, so a narrow 3rem shade
+     keeps it from ending in a hard cut (the 6rem one of e0d5612f read as a
+     shadow over the photo). The mask goes on the block, not on the <img>:
+     a masked image becomes a stacking context and would paint over the
+     dark overlay that precedes it in the markup. */
   .services-hero-section.with-rating > .services-hero-bg {
     right: calc((100vw - 72rem) / 2 + 1rem);
     width: 36rem;
+    -webkit-mask-image: linear-gradient(270deg, transparent, #000 3rem);
+    mask-image: linear-gradient(270deg, transparent, #000 3rem);
   }
   /* Review cards: run on to the edge of the screen like they do at 1440,
      instead of being cut at the container. The left side stays clipped so
