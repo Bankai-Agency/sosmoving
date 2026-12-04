@@ -58,8 +58,12 @@ const OWN_LANDINGS: Record<string, OwnLanding> = {
     phone: { tel: '+12067597101', label: '(206) 759-7101' },
     hero: {
       src: '/images/seattle-ld/hero-1280.webp',
-      srcSet: '/images/seattle-ld/hero-768.webp 768w, /images/seattle-ld/hero-1280.webp 1280w',
-      sizes: '(max-width: 767px) 100vw, 50vw',
+      // Must match the <img> in the page file exactly, or the browser
+      // fetches the photo twice. 720px past 1440: the hero block stops
+      // growing there (globals.css).
+      srcSet:
+        '/images/seattle-ld/hero-768.webp 768w, /images/seattle-ld/hero-960.webp 960w, /images/seattle-ld/hero-1280.webp 1280w, /images/seattle-ld/hero-1536.webp 1536w',
+      sizes: '(max-width: 767px) 100vw, (max-width: 1440px) 50vw, 720px',
     },
   },
 };
