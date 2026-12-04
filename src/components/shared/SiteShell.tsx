@@ -100,8 +100,8 @@ export function SiteShell({
               "(function(){try{var q=location.search;var off=/[?&]sosnative=0(?:&|$)/.test(q);var on=/[?&]sosnative=1(?:&|$)/.test(q);if(off)localStorage.setItem('sosnative','0');if(on)localStorage.removeItem('sosnative');if(off||(!on&&localStorage.getItem('sosnative')==='0'))document.documentElement.classList.remove('sos-native');}catch(e){}})();",
           }}
         />
-        <link href="/webflow.css" rel="stylesheet" type="text/css" />
-        <link href="/sos-native.css" rel="stylesheet" type="text/css" />
+        <link href={`/webflow.css?v=${process.env.WEBFLOW_CSS_V}`} rel="stylesheet" type="text/css" />
+        <link href={`/sos-native.css?v=${process.env.SOS_NATIVE_CSS_V}`} rel="stylesheet" type="text/css" />
 
         {/* Manrope (self-hosted, /fonts/) — preload the two weights used
             above the fold so text renders without a swap flash. */}

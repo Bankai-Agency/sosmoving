@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 import { readFileSync } from "fs";
 import { join } from "path";
+import { createHash } from "crypto";
+
+// Content version of the render-blocking stylesheets, baked into their
+// <link> as ?v=… (SiteShell, preview layout). A versioned URL is cached for
+// a year; the plain URL keeps max-age=0, so nothing that links it without a
+// version can go stale. A changed file gets a new ?v= on the next build.
+function assetVersion(file: string): string {
+  return createHash("sha256").update(readFileSync(join(__dirname, "public", file))).digest("hex").slice(0, 10);
+}
 
 // 301s for URLs the scraped pages used to link before the hrefs were fixed
 // (blog posts without the /blog/ prefix, nested city pages by their flat
@@ -26,6 +35,10 @@ function brokenLinkRedirects() {
 }
 
 const nextConfig: NextConfig = {
+  env: {
+    WEBFLOW_CSS_V: assetVersion("webflow.css"),
+    SOS_NATIVE_CSS_V: assetVersion("sos-native.css"),
+  },
   // Next's own "/x/ → /x" redirect is matched before every rule below, so an
   // old "/x/" took two hops (slash, then the CSV rule). Without it the CSV
   // rules, which accept the path with or without the slash, win first, and
@@ -69,6 +82,25 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/fonts/:file*",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=2592000" },
+        ],
+      },
+      {
+        // The two head stylesheets, only when the URL carries the content
+        // version (?v=, see assetVersion). Before this webflow.css (157 KB)
+        // was revalidated on every page view.
+        source: "/:file(webflow\\.css|sos-native\\.css)",
+        has: [{ type: "query", key: "v" }],
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+        ],
+      },
+      {
+        // Review videos of the ad landings, named after the source clip
+        // (re-encoded or remuxed with fast start, 04.12.2026). A new clip
+        // gets a new name.
+        source: "/videos/reviews/:file*",
         headers: [
           { key: "Cache-Control", value: "public, max-age=2592000" },
         ],

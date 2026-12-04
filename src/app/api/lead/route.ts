@@ -59,6 +59,7 @@ const FIELD_LABELS: Record<string, string> = {
   move_size: 'Move Size',
   company_name: 'Company',
   checkbox: 'Privacy Policy',
+  calc_summary: 'Price calculator',
   page_path: 'Page URL',
 };
 

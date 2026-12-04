@@ -220,7 +220,11 @@ export default function ScriptLoader() {
         // ── Step 8: Custom scripts (exit popup, touchbar, form validation) ──
         await loadScript('/custom-scripts.js');
 
-        // Maps: after the page has finished loading, when the browser is idle.
+        // Maps: after the page has finished loading, when the browser is idle -
+        // and only on pages that have an address field the autocomplete can
+        // serve. The v2/v3 ad landings and Seattle LD use plain ZIP inputs,
+        // so 390 KB of Maps would load there for nothing.
+        const needsMaps = !!document.querySelector('.is-address-autocomplate');
         const warmMaps = () => {
           const go = () => {
             loadMaps(MAPS_SRC).catch((e) => console.warn('[ScriptLoader] Maps blocked/unavailable:', e));
@@ -231,8 +235,10 @@ export default function ScriptLoader() {
             setTimeout(go, 1500);
           }
         };
-        if (document.readyState === 'complete') warmMaps();
-        else window.addEventListener('load', warmMaps, { once: true });
+        if (needsMaps) {
+          if (document.readyState === 'complete') warmMaps();
+          else window.addEventListener('load', warmMaps, { once: true });
+        }
       } catch (error) {
         console.error('[ScriptLoader] Error loading scripts:', error);
       }

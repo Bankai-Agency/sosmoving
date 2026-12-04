@@ -32,9 +32,8 @@ export default function PreviewRootLayout({
             and Lato webfont. next/link is no good here (stylesheet, not nav)
             and moving to next/font would fork a separate font pipeline just
             for preview. Suppressing the lint that flags both. */}
-        {/* eslint-disable-next-line @next/next/no-css-tags */}
-        <link href="/webflow.css" rel="stylesheet" type="text/css" />
-        <link href="/sos-native.css" rel="stylesheet" type="text/css" />
+        <link href={`/webflow.css?v=${process.env.WEBFLOW_CSS_V}`} rel="stylesheet" type="text/css" />
+        <link href={`/sos-native.css?v=${process.env.SOS_NATIVE_CSS_V}`} rel="stylesheet" type="text/css" />
         <link href="https://fonts.googleapis.com" rel="preconnect" />
         <link href="https://fonts.gstatic.com" rel="preconnect" crossOrigin="anonymous" />
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}
