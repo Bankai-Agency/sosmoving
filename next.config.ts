@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { readFileSync } from "fs";
+import { readdirSync, readFileSync } from "fs";
 import { join } from "path";
 import { createHash } from "crypto";
 
@@ -9,6 +9,26 @@ import { createHash } from "crypto";
 // version can go stale. A changed file gets a new ?v= on the next build.
 function assetVersion(file: string): string {
   return createHash("sha256").update(readFileSync(join(__dirname, "public", file))).digest("hex").slice(0, 10);
+}
+
+// The same versions for the assets of the ad landings, as one JSON map
+// ("/images/la-movers/hero-768.avif" -> "1a2b3c4d5e"). It is computed here
+// and handed to src/lib/asset-version.ts through `env`, because that module
+// is imported by server functions: when it read the files itself, its
+// computed path made the tracer pack all of public/ (460+ MB) into every
+// function and Vercel refused the deployment (250 MB limit).
+function landingAssetVersions(): string {
+  const versions: Record<string, string> = {};
+  const add = (dir: string, test: RegExp) => {
+    for (const entry of readdirSync(join(__dirname, "public", dir), { withFileTypes: true })) {
+      if (!entry.isFile() || !test.test(entry.name)) continue;
+      const file = dir ? `${dir}/${entry.name}` : entry.name;
+      versions[`/${file}`] = assetVersion(file);
+    }
+  };
+  for (const dir of ["images/landing", "images/la-movers", "images/seattle-ld"]) add(dir, /^[A-Za-z0-9._-]+$/);
+  add("", /^ads-[a-z]+\.js$/);
+  return JSON.stringify(versions);
 }
 
 // 301s for URLs the scraped pages used to link before the hrefs were fixed
@@ -38,6 +58,7 @@ const nextConfig: NextConfig = {
   env: {
     WEBFLOW_CSS_V: assetVersion("webflow.css"),
     SOS_NATIVE_CSS_V: assetVersion("sos-native.css"),
+    LANDING_ASSET_V: landingAssetVersions(),
   },
   // Next's own "/x/ → /x" redirect is matched before every rule below, so an
   // old "/x/" took two hops (slash, then the CSV rule). Without it the CSV
