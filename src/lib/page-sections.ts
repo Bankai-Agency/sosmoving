@@ -9,6 +9,7 @@
 import { readFileSync, existsSync } from 'fs';
 import { join } from 'path';
 import * as cheerio from 'cheerio';
+import { versionAssetUrls } from './asset-version';
 import type { ParsedSection } from '@/components/sections/types';
 
 const PAGES_DIR = join(process.cwd(), 'public/pages');
@@ -21,7 +22,10 @@ export function parsePageSections(slug: string): ParsedSection[] {
   const filePath = join(PAGES_DIR, `${slug}.html`);
   if (!existsSync(filePath)) return [];
 
-  const html = readFileSync(filePath, 'utf-8');
+  // Landing assets (/images/landing|la-movers|seattle-ld, /ads-*.js) get
+  // ?v=<content hash> here, at build: next.config.ts caches such URLs for a
+  // year, and a changed file gets a new URL by itself.
+  const html = versionAssetUrls(readFileSync(filePath, 'utf-8'));
   // Wrap in a fake body so cheerio treats the fragment as siblings of body
   const $ = cheerio.load(`<body>${html}</body>`, { decodeEntities: false });
 

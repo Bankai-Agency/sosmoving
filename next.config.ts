@@ -97,6 +97,31 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // The two SVG icons every page links: a day in the browser instead of
+        // a revalidation on each page view.
+        source: "/:file(favicon\\.svg|apple-touch-icon\\.svg)",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=86400" },
+        ],
+      },
+      {
+        // Landing images and scripts referenced with ?v=<content hash>
+        // (src/lib/asset-version.ts adds it at build). Without the version
+        // these URLs keep the default policy.
+        source: "/images/:dir(landing|la-movers|seattle-ld)/:file*",
+        has: [{ type: "query", key: "v" }],
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+        ],
+      },
+      {
+        source: "/:file(ads-[a-z]+\\.js)",
+        has: [{ type: "query", key: "v" }],
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+        ],
+      },
+      {
         // Review videos of the ad landings, named after the source clip
         // (re-encoded or remuxed with fast start, 04.12.2026). A new clip
         // gets a new name.
