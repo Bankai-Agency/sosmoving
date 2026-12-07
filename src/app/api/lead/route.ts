@@ -38,6 +38,20 @@ function rateLimited(ip: string): boolean {
   return list.length > RATE_MAX;
 }
 
+// Submissions that tripped the spam trap are mailed, not dropped (see
+// POST). Cap them per instance, best effort like the limiter above.
+const TRAP_MAIL_WINDOW_MS = 3_600_000;
+const TRAP_MAIL_MAX = 20;
+let trapMails: number[] = [];
+
+function trapMailCapped(): boolean {
+  const now = Date.now();
+  trapMails = trapMails.filter((t) => now - t < TRAP_MAIL_WINDOW_MS);
+  if (trapMails.length >= TRAP_MAIL_MAX) return true;
+  trapMails.push(now);
+  return false;
+}
+
 function esc(v: string): string {
   return v
     .replace(/&/g, '&amp;')
@@ -159,6 +173,18 @@ function sortFields(entries: [string, string][]): [string, string][] {
   return [...entries].sort((a, b) => rank(a[0]) - rank(b[0]));
 }
 
+// Webflow auto-names forms from the page heading, markup included
+// ("Form in <strong>…</strong> Page.") — strip tags for subject/body.
+function cleanFormName(value: unknown): string {
+  return (
+    (typeof value === 'string' ? value.slice(0, 200) : 'Unknown form')
+      .replace(/<[^>]*>/g, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 120) || 'Unknown form'
+  );
+}
+
 export async function POST(request: Request) {
   const ip =
     request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? 'unknown';
@@ -177,15 +203,7 @@ export async function POST(request: Request) {
   }
 
   const body = raw as Record<string, unknown>;
-  // Webflow auto-names forms from the page heading, markup included
-  // ("Form in <strong>…</strong> Page.") — strip tags for subject/body.
-  const formName = (
-    typeof body.formName === 'string' ? body.formName.slice(0, 200) : 'Unknown form'
-  )
-    .replace(/<[^>]*>/g, '')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .slice(0, 120) || 'Unknown form';
+  const formName = cleanFormName(body.formName);
   const page = typeof body.page === 'string' ? body.page.slice(0, 300) : '';
   const fieldsRaw =
     typeof body.fields === 'object' && body.fields !== null
@@ -203,18 +221,39 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: 'Empty lead' }, { status: 400 });
   }
 
-  // Bot tripped the invisible trap (custom-scripts.js) — log for
-  // false-positive monitoring, skip e-mail/CRM entirely.
-  if (formName === 'HONEYPOT' || fields.contact_preference) {
-    console.warn('[api/lead] HONEYPOT hit:', ip, page, fields.trap ?? fields.contact_preference ?? '');
-    return NextResponse.json({ ok: true, skipped: 'honeypot' });
+  // The invisible trap field (custom-scripts.js) came back filled. Mostly
+  // bots, but browser autofill and form-filler extensions fill hidden
+  // fields for real visitors as well, and the browser has already shown
+  // that visitor the thank-you page without sending anything to MoveBoard.
+  // So the submission is not dropped: it is mailed to the office marked as
+  // possible spam and stays out of the CRM webhook.
+  const trapped = formName === 'HONEYPOT' || Boolean(fields.contact_preference);
+  let trapValue = '';
+  let leadName = formName;
+  if (trapped) {
+    trapValue = (fields.trap ?? fields.contact_preference ?? '').slice(0, 200);
+    delete fields.trap;
+    delete fields.contact_preference;
+    if (formName === 'HONEYPOT') leadName = cleanFormName(body.sourceForm);
+    console.warn('[api/lead] HONEYPOT hit:', ip, page, trapValue);
+    // A copy of custom-scripts.js cached from before this change sends the
+    // trap value alone: nothing to mail.
+    if (Object.keys(fields).length === 0) {
+      return NextResponse.json({ ok: true, skipped: 'honeypot' });
+    }
+    // A bot wave must not flood the office inbox or burn the mail quota
+    // that ordinary backups and CRM FAILED notices depend on.
+    if (trapMailCapped()) {
+      console.warn('[api/lead] HONEYPOT mail cap reached, not mailed:', page);
+      return NextResponse.json({ ok: true, skipped: 'honeypot-cap' });
+    }
   }
 
   const results: Record<string, string> = {};
 
   // 1. CRM webhook (if configured)
   const webhook = process.env.CRM_WEBHOOK_URL;
-  if (webhook) {
+  if (webhook && !trapped) {
     try {
       const res = await fetch(webhook, {
         method: 'POST',
@@ -256,6 +295,13 @@ export async function POST(request: Request) {
       .join('');
     const html =
       `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;color:#111827;max-width:560px">` +
+      (trapped
+        ? `<p style="margin:0 0 16px;padding:12px 14px;background:#fef3c7;border-radius:6px;color:#78350f">` +
+          `The&nbsp;hidden anti-bot field of&nbsp;this form was filled in, so the&nbsp;site did not send ` +
+          `the&nbsp;request to&nbsp;MoveBoard. Bots do that, but browser autofill can do it for&nbsp;a&nbsp;real ` +
+          `visitor too. If&nbsp;this looks like a&nbsp;real customer, add the&nbsp;lead to&nbsp;MoveBoard manually.` +
+          `<br><span style="font-size:13px">Hidden field value: ${esc(trapValue)}</span></p>`
+        : '') +
       (page ? `<p style="margin:0 0 16px;color:#6b7280">Page: ${esc(page)}</p>` : '') +
       `<table style="border-collapse:collapse">${rows}</table>` +
       (attrRows
@@ -273,7 +319,9 @@ export async function POST(request: Request) {
         body: JSON.stringify({
           from,
           to,
-          subject: `New lead${attribution.channel ? ` [${attribution.channel}]` : ''}: ${formName}${page ? ` (${page})` : ''}`,
+          // Same "New lead …: MARK: form" shape as the CRM FAILED mails
+          // sos-main.js produces, so mailbox rules keep matching.
+          subject: `New lead${attribution.channel ? ` [${attribution.channel}]` : ''}: ${trapped ? 'SPAM CHECK, NOT IN CRM: ' : ''}${leadName}${page ? ` (${page})` : ''}`,
           html,
         }),
       });
@@ -290,6 +338,6 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: false, reason: 'not configured' }, { status: 202 });
   }
 
-  console.log('[api/lead]', formName, page, attribution.channel ?? '-', results);
-  return NextResponse.json({ ok: true, results });
+  console.log('[api/lead]', trapped ? `HONEYPOT ${leadName}` : formName, page, attribution.channel ?? '-', results);
+  return NextResponse.json(trapped ? { ok: true, flagged: 'honeypot', results } : { ok: true, results });
 }

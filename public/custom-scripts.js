@@ -672,9 +672,12 @@ if (document.getElementById("exit-popup")) {
 // ── Honeypot ──
 // An invisible text field is injected into every Webflow form. Humans
 // never see it; dumb bots fill everything. A submission with the trap
-// filled is silently "accepted" (redirect to the usual thank-you page)
-// but never reaches MoveBoard or the e-mail backup — only a HONEYPOT
-// log entry in /api/lead so we can monitor for false positives.
+// filled is "accepted" (redirect to the usual thank-you page) and never
+// reaches MoveBoard. It is NOT dropped though: browser autofill and
+// form-filler extensions fill hidden fields for real visitors too, and
+// such a visitor used to vanish without a trace behind a thank-you page.
+// The whole form goes to /api/lead as HONEYPOT, which mails it to the
+// office marked as possible spam, so a person can still be called back.
 (function() {
   var NAME = 'contact_preference';
 
@@ -686,6 +689,12 @@ if (document.getElementById("exit-popup")) {
     input.tabIndex = -1;
     input.autocomplete = 'off';
     input.setAttribute('aria-hidden', 'true');
+    // Ask the common password managers to leave the field alone
+    // (LastPass, 1Password, Bitwarden, Dashlane).
+    input.setAttribute('data-lpignore', 'true');
+    input.setAttribute('data-1p-ignore', 'true');
+    input.setAttribute('data-bwignore', 'true');
+    input.setAttribute('data-form-type', 'other');
     input.style.cssText =
       'position:absolute!important;left:-9999px!important;top:auto!important;' +
       'width:1px;height:1px;opacity:0;pointer-events:none;';
@@ -701,16 +710,40 @@ if (document.getElementById("exit-popup")) {
     event.preventDefault();
     event.stopImmediatePropagation(); // sos-main/webflow handlers never run
 
+    // A second click before the redirect must not mail the form twice.
+    if (form.getAttribute('data-trap-sent')) return;
+    form.setAttribute('data-trap-sent', '1');
+
     try {
-      var blob = new Blob(
-        [JSON.stringify({
-          formName: 'HONEYPOT',
-          page: window.location.pathname,
-          fields: { trap: String(trap.value).slice(0, 200) }
-        })],
-        { type: 'application/json' }
-      );
-      navigator.sendBeacon && navigator.sendBeacon('/api/lead', blob);
+      // The trap value goes first: the server keeps a limited number of
+      // fields and this one must not be the one that is cut.
+      var fields = { trap: String(trap.value).slice(0, 200) };
+      new FormData(form).forEach(function(value, key) {
+        if (key === NAME || key === 'trap') return;
+        if (typeof value === 'string' && value.trim() !== '') fields[key] = value;
+      });
+      var body = JSON.stringify({
+        formName: 'HONEYPOT',
+        sourceForm: (form.getAttribute('data-name') || form.getAttribute('name') || form.id || 'form').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim(),
+        page: window.location.pathname,
+        fields: fields,
+        attribution: typeof window.sosAttribution === 'function' ? window.sosAttribution() : null
+      });
+      var blob = new Blob([body], { type: 'application/json' });
+      // This post is the only copy of the form, so a beacon that is
+      // refused or throws falls back to fetch.
+      var queued = false;
+      try {
+        queued = !!(navigator.sendBeacon && navigator.sendBeacon('/api/lead', blob));
+      } catch (e) { /* fall through to fetch */ }
+      if (!queued) {
+        fetch('/api/lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: body,
+          keepalive: true
+        }).catch(function() {});
+      }
     } catch (e) { /* ignore */ }
 
     window.location.href = form.getAttribute('data-redirect') || '/confirmation-page';
