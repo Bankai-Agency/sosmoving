@@ -4,7 +4,9 @@
    ("Seattle LD", approved by Anton), moved into one file and loaded by the
    page itself (<script defer> at the end of
    public/pages/ads__long-distance-movers-seattle-portland.html).
-   Kept as delivered. Two additions, both marked below:
+   Kept as delivered. Three additions, all marked below:
+     - the video overlay takes its poster from the card's data-poster (the
+       first frame of the clip), falling back to the card picture;
      - the FAQ click also stops propagation, so the site's own accordion
        (sos-main.js, delegated on body) does not handle the same click;
      - the native date field cannot take a past date (as on /ads/la-movers).
@@ -13,7 +15,8 @@
    ============================================================ */
 
 // ── 1. video reviews overlay (#cro-vbox) ──
-(function(){var b=document.getElementById("cro-vbox"),v=b.querySelector("video");function c(){v.pause();v.removeAttribute("src");v.load();b.classList.remove("on")}document.addEventListener("click",function(e){var a=e.target.closest("[data-video]");if(a){e.preventDefault();e.stopPropagation();var pi=a.querySelector("img");if(pi)v.poster=pi.currentSrc||pi.src;v.preload="metadata";v.src=a.getAttribute("data-video");b.classList.add("on");var cb=b.querySelector("button");if(cb)cb.focus();var p=v.play();if(p&&p.catch)p.catch(function(){});return}if(e.target===b||e.target.closest("#cro-vbox button"))c()},true);document.addEventListener("keydown",function(e){if(e.key==="Escape")c()})})();
+// (addition: data-poster)
+(function(){var b=document.getElementById("cro-vbox"),v=b.querySelector("video");function c(){v.pause();v.removeAttribute("src");v.load();b.classList.remove("on")}document.addEventListener("click",function(e){var a=e.target.closest("[data-video]");if(a){e.preventDefault();e.stopPropagation();var pi=a.querySelector("img"),po=a.getAttribute("data-poster");if(po||pi)v.poster=po||pi.currentSrc||pi.src;v.preload="metadata";v.src=a.getAttribute("data-video");b.classList.add("on");var cb=b.querySelector("button");if(cb)cb.focus();var p=v.play();if(p&&p.catch)p.catch(function(){});return}if(e.target===b||e.target.closest("#cro-vbox button"))c()},true);document.addEventListener("keydown",function(e){if(e.key==="Escape")c()})})();
 
 // ── 2. FAQ ──
 // (addition: e.stopPropagation())

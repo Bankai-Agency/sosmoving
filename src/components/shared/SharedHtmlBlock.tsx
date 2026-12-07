@@ -27,6 +27,12 @@ export type NavbarPhone = { tel: string; label: string };
 function adsNavbar(html: string, quoteHref?: string, phone?: NavbarPhone): string {
   const $ = cheerio.load(html, null, false);
   $(ADS_NAVBAR_REMOVE).remove();
+  // The logo link holds only a picture with an empty alt: give it a name.
+  $('a.navbar-logo').attr('aria-label', 'SOS Moving');
+  // ...and the picture gets its height (304x120 file shown 152 wide), so the
+  // header does not shift while it loads. height:auto keeps the attribute a
+  // hint for the proportions only - the link is narrower on phones.
+  $('a.navbar-logo img.logo-img').attr('height', '60').attr('style', 'height:auto');
   // A landing with its own tracked number (a dedicated CallRail line) shows
   // it in the header too: both phone links, the desktop one and the phone
   // one, get the number and its label.

@@ -49,24 +49,30 @@ function originalPath(slug: string): string {
  */
 type OwnLanding = {
   phone?: NavbarPhone;
-  /** The first-screen photo, preloaded the way the handoff's <head> did it. */
-  hero?: { src: string; srcSet: string; sizes: string };
 };
 
 const OWN_LANDINGS: Record<string, OwnLanding> = {
   'long-distance-movers-seattle-portland': {
     phone: { tel: '+12067597101', label: '(206) 759-7101' },
-    hero: {
-      src: '/images/seattle-ld/hero-1280.webp',
-      // Must match the <img> in the page file exactly, or the browser
-      // fetches the photo twice. 720px past 1440: the hero block stops
-      // growing there (globals.css).
-      srcSet:
-        '/images/seattle-ld/hero-768.webp 768w, /images/seattle-ld/hero-960.webp 960w, /images/seattle-ld/hero-1280.webp 1280w, /images/seattle-ld/hero-1536.webp 1536w',
-      sizes: '(max-width: 767px) 100vw, (max-width: 1440px) 50vw, 720px',
-    },
   },
 };
+
+/**
+ * The first-screen photo of a full-page landing, read from the page itself:
+ * src, srcset and sizes of its <img class="service-hero-image">, already
+ * carrying the content version (page-sections.ts). Preloading with the very
+ * same strings is what keeps the browser from fetching the photo twice.
+ */
+function heroImage(pageSlug: string): { src: string; srcSet?: string; sizes?: string } | null {
+  for (const s of parsePageSections(pageSlug)) {
+    const tag = s.innerHtml.match(/<img\b[^>]*class="service-hero-image"[^>]*>/)?.[0];
+    if (!tag) continue;
+    const attr = (name: string) => tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1];
+    const src = attr('src');
+    return src ? { src, srcSet: attr('srcset'), sizes: attr('sizes') } : null;
+  }
+  return null;
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
@@ -92,7 +98,8 @@ export default async function AdLandingPage({ params }: { params: Promise<{ slug
   const pageSlug = `ads__${slug}`;
   if (!existsSync(join(process.cwd(), 'public/pages', `${pageSlug}.html`))) notFound();
   const ownFooter = parsePageSections(pageSlug).some((s) => s.tag === 'footer');
-  const hero = OWN_LANDINGS[slug]?.hero;
+  // Full-page landings only: the 43 plain copies keep their head as it was.
+  const hero = ownFooter ? heroImage(pageSlug) : null;
   if (hero) {
     preload(hero.src, { as: 'image', fetchPriority: 'high', imageSrcSet: hero.srcSet, imageSizes: hero.sizes });
   }
