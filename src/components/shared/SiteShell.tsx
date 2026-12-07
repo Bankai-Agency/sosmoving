@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import { preload } from "react-dom";
 import ScriptLoader from "@/components/ScriptLoader";
 import { SharedHtmlBlock } from "@/components/shared/SharedHtmlBlock";
 
@@ -63,6 +64,17 @@ export function SiteShell({
   variant?: "site" | "ads";
 }>) {
   const ads = variant === "ads";
+  // Head preloads go through the API, not through <link> tags in the JSX:
+  // React hoists a preload it finds in the tree AND keeps the tag, so each
+  // of these used to appear twice in the HTML.
+  //  - jQuery: fetched in parallel with HTML parsing instead of after
+  //    hydration (must match the href in ScriptLoader.tsx);
+  //  - Manrope Regular and Bold (self-hosted): the two weights above the
+  //    fold, at high priority so text renders without a swap flash.
+  preload("/vendor/jquery-3.5.1.min.js", { as: "script" });
+  for (const font of ["/fonts/Manrope-Regular.woff2", "/fonts/Manrope-Bold.woff2"]) {
+    preload(font, { as: "font", type: "font/woff2", crossOrigin: "anonymous", fetchPriority: "high" });
+  }
   return (
     <html
       lang="en"
@@ -74,21 +86,6 @@ export function SiteShell({
       data-wf-site="645ab1d97922876b775bef4f"
     >
       <head>
-        {/* Preload critical same-origin scripts so browser fetches them
-            in parallel with HTML parsing, instead of waiting for ScriptLoader
-            to kick in after React hydration. Cuts ~500-800ms off time-to-jQuery
-            on slow mobile networks. Must match exact hrefs in ScriptLoader.tsx.
-            The Webflow chunks are no longer preloaded: the fallback mode
-            fetches them itself, the default never needs them. */}
-        <link rel="preload" as="script" href="/vendor/jquery-3.5.1.min.js" />
-
-        {/* Vidzflow video (hero background on / and /about-us/video-reviews).
-            Iframe is server-swapped to a facade in page-sections.ts and lazy-
-            mounted by custom-scripts.js after FCP. Preconnect cuts ~220ms off
-            the handshake when the iframe finally loads. */}
-        <link rel="dns-prefetch" href="https://app.vidzflow.com" />
-        <link rel="dns-prefetch" href="https://r2.vidzflow.com" />
-
         {/* Kill switch for the native interactions. ?sosnative=0 puts this
             browser back on the Webflow runtime (ScriptLoader loads the chunks
             and the page bundle instead of sos-native.js) until ?sosnative=1
@@ -102,23 +99,6 @@ export function SiteShell({
         />
         <link href={`/webflow.css?v=${process.env.WEBFLOW_CSS_V}`} rel="stylesheet" type="text/css" />
         <link href={`/sos-native.css?v=${process.env.SOS_NATIVE_CSS_V}`} rel="stylesheet" type="text/css" />
-
-        {/* Manrope (self-hosted, /fonts/) — preload the two weights used
-            above the fold so text renders without a swap flash. */}
-        <link
-          rel="preload"
-          as="font"
-          type="font/woff2"
-          href="/fonts/Manrope-Regular.woff2"
-          crossOrigin="anonymous"
-        />
-        <link
-          rel="preload"
-          as="font"
-          type="font/woff2"
-          href="/fonts/Manrope-Bold.woff2"
-          crossOrigin="anonymous"
-        />
       </head>
       <body>
         <noscript>

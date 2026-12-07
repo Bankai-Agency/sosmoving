@@ -98,20 +98,39 @@ export default function ScriptLoader() {
         // way: sos-main.js (forms -> CRM), slick, select2, inputmask and
         // the datepicker sit on them.
         const native = document.documentElement.classList.contains('sos-native');
+
+        // A landing with its own carousels (the sliders carry
+        // data-own-carousel: /ads/la-movers v3, Seattle LD) also has native
+        // date and plain ZIP fields, its own header logic and no scroll
+        // animations. There each library is loaded only if the page has
+        // markup for it; sos-main.js and custom-scripts.js guard every call.
+        // Every other page gets the full set, exactly as before.
+        const has = (sel: string) => !!document.querySelector(sel);
+        const lean = has('.slider[data-own-carousel]');
+        const need = {
+          gsap: !lean || has('.steps-line-fill, .step-item, .touchbar, .about-c-images-center'),
+          slick: !lean || has('.is-have-slider .slider:not([data-own-carousel])'),
+          masonry: !lean || has('.reviews-collection-grid'),
+          datepicker: !lean || has('.is-date'),
+          select2: !lean || has('.is-select, .is-address-autocomplate'),
+        };
+
         if (native) {
-          preloadScripts([
-            '/sos-native.js',
-            '/vendor/gsap.min.js',
-            '/vendor/ScrollTrigger.min.js',
-            '/vendor/ScrollToPlugin.min.js',
-            '/vendor/slick.min.js',
-            '/vendor/masonry.pkgd.min.js',
-            '/vendor/jquery.inputmask.min.js',
-            '/vendor/datepicker.min.js',
-            '/vendor/select2.min.js',
-            '/sos-main.js',
-            '/custom-scripts.js',
-          ]);
+          preloadScripts(
+            [
+              '/sos-native.js',
+              need.gsap && '/vendor/gsap.min.js',
+              need.gsap && '/vendor/ScrollTrigger.min.js',
+              need.gsap && '/vendor/ScrollToPlugin.min.js',
+              need.slick && '/vendor/slick.min.js',
+              need.masonry && '/vendor/masonry.pkgd.min.js',
+              '/vendor/jquery.inputmask.min.js',
+              need.datepicker && '/vendor/datepicker.min.js',
+              need.select2 && '/vendor/select2.min.js',
+              '/sos-main.js',
+              '/custom-scripts.js',
+            ].filter((s): s is string => !!s),
+          );
           await loadScript('/sos-native.js');
         } else {
           // ── Step 0: Load page config (wf-page ID + correct bundle) ──
@@ -166,11 +185,13 @@ export default function ScriptLoader() {
         }
 
         // ── Step 4: GSAP + plugins ──
-        await loadScript('/vendor/gsap.min.js');
-        await Promise.all([
-          loadScript('/vendor/ScrollTrigger.min.js'),
-          loadScript('/vendor/ScrollToPlugin.min.js'),
-        ]);
+        if (need.gsap) {
+          await loadScript('/vendor/gsap.min.js');
+          await Promise.all([
+            loadScript('/vendor/ScrollTrigger.min.js'),
+            loadScript('/vendor/ScrollToPlugin.min.js'),
+          ]);
+        }
 
         // Register GSAP plugins
         if (window.gsap && window.ScrollTrigger && window.ScrollToPlugin) {
@@ -178,10 +199,12 @@ export default function ScriptLoader() {
         }
 
         // ── Step 5: Extra CSS ──
-        loadStyle('/vendor/slick.css');
-        loadStyle('/vendor/slick-theme.css');
-        loadStyle('/vendor/datepicker.min.css');
-        loadStyle('/vendor/select2.min.css');
+        if (need.slick) {
+          loadStyle('/vendor/slick.css');
+          loadStyle('/vendor/slick-theme.css');
+        }
+        if (need.datepicker) loadStyle('/vendor/datepicker.min.css');
+        if (need.select2) loadStyle('/vendor/select2.min.css');
         loadStyle('/sos-main.css');
 
         // ── Step 6: jQuery plugins (parallel, jQuery already loaded) ──
@@ -191,13 +214,17 @@ export default function ScriptLoader() {
         // non-existent window.top.body and threw on every menu open on iPhones
         // (Clarity's top mobile error), and on other browsers it raced our lock
         // and left body overflow:hidden after the menu closed.
-        await Promise.all([
-          loadScript('/vendor/slick.min.js'),
-          loadScript('/vendor/masonry.pkgd.min.js'),
-          loadScript('/vendor/jquery.inputmask.min.js'),
-          loadScript('/vendor/datepicker.min.js'),
-          loadScript('/vendor/select2.min.js'),
-        ]);
+        await Promise.all(
+          [
+            need.slick && '/vendor/slick.min.js',
+            need.masonry && '/vendor/masonry.pkgd.min.js',
+            '/vendor/jquery.inputmask.min.js',
+            need.datepicker && '/vendor/datepicker.min.js',
+            need.select2 && '/vendor/select2.min.js',
+          ]
+            .filter((s): s is string => !!s)
+            .map((s) => loadScript(s)),
+        );
 
         // ── Step 6.5: Google Maps Places is NOT part of the chain any more.
         // It is 390 KB that only the ZIP/address dropdown of the quote form

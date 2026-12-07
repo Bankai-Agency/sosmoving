@@ -62,18 +62,20 @@
     // --- Код, который зависит от Webflow и jQuery ---
     const Webflow = window.Webflow || [];
     Webflow.push(function () {
-        const $pagePathField = $('#page_path');
-        if ($pagePathField.length) {
-            $pagePathField.val(window.location.href);
-        }
+        // By name, not by id: a page can hold two quote forms, and an id
+        // only ever reaches the first of them.
+        $('input[name="page_path"]').val(window.location.href);
 
     // --- ПРИОРИТЕТ 3: Инициализация datepicker и select2 для полей формы ---
     let d = new Date(), strDate = d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
-    $(".is-date").datepicker({ zIndex: 1e3, autoHide: true, startDate: strDate, format: "yyyy-mm-dd" });
-    $(".is-select").select2({ minimumResultsForSearch: -1, dropdownCssClass: "select-dropdown" });
+    // The plugins below are optional: ScriptLoader skips the ones a page has
+    // no markup for (the v3 ad landings use native date and plain ZIP
+    // fields, their own carousels and no GSAP), so every call is guarded.
+    $.fn.datepicker && $(".is-date").datepicker({ zIndex: 1e3, autoHide: true, startDate: strDate, format: "yyyy-mm-dd" });
+    $.fn.select2 && $(".is-select").select2({ minimumResultsForSearch: -1, dropdownCssClass: "select-dropdown" });
 
     // --- ПРИОРИТЕТ 4: Код для Google Autocomplete (поля адресов) ---
-    $.fn.select2.amd.define("select2/data/googleAutocompleteAdapter", ["select2/data/array", "select2/utils"], function (e, t) {
+    $.fn.select2 && $.fn.select2.amd.define("select2/data/googleAutocompleteAdapter", ["select2/data/array", "select2/utils"], function (e, t) {
         function s(e, t) { s.__super__.constructor.call(this, e, t); }
         return (t.Extend(s, e), s.prototype.query = function (e, t) {
             var s = function (e, s) {
@@ -100,8 +102,9 @@
             else { var a = { results: [] }; a.results.push({ id: " ", text: "Powered by Google", disabled: true }), t(a); }
         }, s);
     });
-    var googleAutocompleteAdapter = $.fn.select2.amd.require("select2/data/googleAutocompleteAdapter");
+    var googleAutocompleteAdapter = $.fn.select2 ? $.fn.select2.amd.require("select2/data/googleAutocompleteAdapter") : null;
         function initSelect2AddressFields() {
+                if (!$.fn.select2) return;
                 $(".is-address-autocomplate.w-input:visible").each(function () {
                     // check not already initialized (защита от двойной инициализации)
                     if (!$(this).data("select2")) {
@@ -374,6 +377,7 @@
                 // its sliders data-own-carousel. Slick would clone the
                 // slides and rebuild the markup under that code.
                 if (t.find(".slider[data-own-carousel]").length) return;
+                if (!$.fn.slick) return;
                 slidersArr[e] = {
                     slider: t.find(".slider"),
                     slides: t.find(".slide"),
@@ -450,7 +454,7 @@
             });
         }
 
-        $(".reviews-collection-grid").masonry({ itemSelector: ".reviews-collection-item" });
+        $.fn.masonry && $(".reviews-collection-grid").masonry({ itemSelector: ".reviews-collection-item" });
 
         // Остальной код из Webflow.push
         $(".services-section + .why-sos-section").length && $(".services-section").addClass("is-mb-0");
@@ -464,7 +468,8 @@
             a.indexOf(". ") > -1 && (a = a.split(". ")[1]), $(this).attr("id", String.fromCharCode(s)), t.append('<li class="article-toc-item"><a href="#' + String.fromCharCode(s) + '" class="article-toc-link">' + a + "</a></li>");
         });
 
-        // GSAP анимации
+        // GSAP анимации (последний блок Webflow.push: без GSAP выходим)
+        if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
         gsap.registerPlugin(ScrollTrigger);
 
         // --- АНИМАЦИЯ ОТДЕЛЬНЫХ ЛИНИЙ ---

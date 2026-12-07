@@ -245,7 +245,11 @@ if (document.getElementById("exit-popup")) {
 // ── Touchbar + Navbar scroll animation (GSAP) ──
 (function() {
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') {
-    console.warn('[custom-scripts] GSAP not available, skipping touchbar animation');
+    // Expected on the landings that bring their own carousels and header
+    // logic (ScriptLoader does not load GSAP there); a warning anywhere else.
+    if (!document.querySelector('.slider[data-own-carousel]')) {
+      console.warn('[custom-scripts] GSAP not available, skipping touchbar animation');
+    }
     return;
   }
 
