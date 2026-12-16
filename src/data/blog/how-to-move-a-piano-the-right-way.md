@@ -233,7 +233,7 @@ You must be extra cautious while moving an upright piano downstairs. Weightlifti
 Taking the piano upstairs is a lot more tiring than bringing it down the stairs. The same lifting method is to be followed as with moving it downstairs.
 
 Make sure to place cardboard pads on the steps, remove the dolly, use straps and lift the piano to carry it upstairs.
-![Placing the Piano in the New Place](../../assets/cdn/645ab1d97922878b6f5bef7f/645ab1d9792287248b5bf1f7_warning.png)
+![Placing the Piano in the New Place](/images/general/6978a2f775e50c87cc3f46a0_loading-movers.avif)
 ## What Not to Do When Moving a Piano?
 
 ### Don’t Forget Pianos Are Heavy
