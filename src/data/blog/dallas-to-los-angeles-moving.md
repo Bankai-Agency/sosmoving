@@ -2,7 +2,7 @@
 slug: "dallas-to-los-angeles-moving"
 title: "Dallas to Los Angeles Moving Guide"
 metaDescription: "Moving from Dallas to LA? Real costs, route options, lifestyle changes, and what Texas transplants should plan for. Call SOS Moving at 909-443-0004."
-featuredImage: "/images/blog/69cf92bfaccde3571ef55b3b_dallas-to-los-angeles-moving.jpg"
+featuredImage: "/images/blog/69cf92bfaccde3571ef55b3b_dallas-to-los-angeles-moving-mg431728546.jpg"
 publishDate: "April 3, 2026"
 lastUpdated: "April 3, 2026"
 category: "long-distance"

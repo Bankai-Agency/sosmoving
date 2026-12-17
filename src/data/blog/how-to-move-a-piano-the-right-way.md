@@ -2,7 +2,7 @@
 slug: "how-to-move-a-piano-the-right-way"
 title: "How to Move a Piano the Right Way? - SOS Moving & Storage"
 metaDescription: "Table of Contents Make Sure You Want to Do it Yourself Before Moving a Piano Moving the Piano to Another Place Placing the Piano in the New Place Get your Piano Tuned Moving the Piano How to Move a Piano on Carpet? How to Move a Piano on Hardwood Floors? How to Move a Piano […]"
-featuredImage: "/images/blog/645ab1d979228775565bf1fa_how-to-move-a-piano-the-right-way.jpg"
+featuredImage: "/images/blog/645ab1d979228775565bf1fa_how-to-move-a-piano-the-right-way-mg21930800.jpg"
 publishDate: "January 24, 2023"
 lastUpdated: "January 24, 2023"
 category: "general"

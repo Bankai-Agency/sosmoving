@@ -2,7 +2,7 @@
 slug: "certificate-of-insurance-complete-guide"
 title: "Certificate of Insurance (COI) for Moving | SOS Moving"
 metaDescription: "A moving COI proves your mover's insurance on an ACORD 25 form. What your building's request must say, how to get one, what it costs and why it gets rejected."
-featuredImage: "/images/blog/645ab1d97922875ec95bf1fd_all-you-need-to-know-about-a-moving-certificate-of-insurance.jpg"
+featuredImage: "/images/blog/645ab1d97922875ec95bf1fd_all-you-need-to-know-about-a-moving-certificate-of-insurance-mg17057004.jpg"
 publishDate: "November 7, 2022"
 lastUpdated: "December 1, 2026"
 category: "general"

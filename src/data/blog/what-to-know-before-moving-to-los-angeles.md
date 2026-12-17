@@ -2,7 +2,7 @@
 slug: "what-to-know-before-moving-to-los-angeles"
 title: "What to Know Before Moving to Los Angeles - SOS Moving & Storage"
 metaDescription: "Things you should know before moving to LA. Your neighborhood is your life. Expensive city. Lots of traffic. Parking is a science. Best weather in the US!"
-featuredImage: "/images/blog/645ab1d9792287c1825bf205_what-to-know-before-moving-to-los-angeles.jpg"
+featuredImage: "/images/blog/645ab1d9792287c1825bf205_what-to-know-before-moving-to-los-angeles-mg3872055.jpg"
 publishDate: "October 3, 2022"
 lastUpdated: "October 3, 2022"
 category: "los-angeles"

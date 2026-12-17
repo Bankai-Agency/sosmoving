@@ -2,7 +2,7 @@
 slug: "how-to-get-rid-of-items-you-actually-dont-need"
 title: "How to Get Rid of Stuff You Actually Don't Need - SOS Moving & Storage"
 metaDescription: "The idea of decluttering your home is to get rid of not essential items and to simplify your life. It is a good way to clear your head and make room for new things."
-featuredImage: "/images/blog/645ab1d979228743df5bf113_how-to-declutter.jpg"
+featuredImage: "/images/blog/645ab1d979228743df5bf113_how-to-declutter-mg27155234.jpg"
 publishDate: "January 6, 2023"
 lastUpdated: "January 6, 2023"
 category: "general"

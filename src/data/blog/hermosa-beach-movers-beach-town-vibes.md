@@ -2,7 +2,7 @@
 slug: "hermosa-beach-movers-beach-town-vibes"
 title: "Moving to Hermosa Beach 2026: Costs, Permits & Living Guide"
 metaDescription: "Moving to Hermosa Beach: cost of living, moving-day parking permits, neighborhoods and what beach-town life is like block by block."
-featuredImage: "/images/blog/69cd45e34c235ceafeeac9e4_hermosa-beach-movers-beach-town-vibes.jpg"
+featuredImage: "/images/blog/69cd45e34c235ceafeeac9e4_hermosa-beach-movers-beach-town-vibes-us5c-qr0UZySQ.jpg"
 publishDate: "April 1, 2026"
 lastUpdated: "April 1, 2026"
 category: "los-angeles"

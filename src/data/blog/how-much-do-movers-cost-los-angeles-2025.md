@@ -2,7 +2,7 @@
 slug: "how-much-do-movers-cost-los-angeles-2025"
 title: "How Much Do Movers Cost in Los Angeles 2025"
 metaDescription: "LA moving costs 2025: $119-225/hour for 2-4 movers. See real pricing breakdowns, hidden fees exposed, save money tips. Get accurate estimates!"
-featuredImage: "/images/blog/692d69f53dc9101e1605d380_how-much-do-movers-cost-los-angeles-2025-img.jpg"
+featuredImage: "/images/blog/692d69f53dc9101e1605d380_how-much-do-movers-cost-los-angeles-2025-img-mg434481910.jpg"
 publishDate: "November 23, 2025"
 lastUpdated: "November 23, 2025"
 category: "general"

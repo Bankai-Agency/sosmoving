@@ -2,7 +2,7 @@
 slug: "complete-guide-to-charity-and-free-donation-pickups"
 title: "Complete Guide to Charity & Free Donation Pickups - SOS Moving & Storage"
 metaDescription: "Find the suitable non-profits. Prepare your donations correctly. Read more about donation process on SOS Moving & Storage blog."
-featuredImage: "/images/blog/645ab1d979228751be5bf1f5_complete-guide-to-charity-and-free-donation-pickups.jpg"
+featuredImage: "/images/blog/645ab1d979228751be5bf1f5_complete-guide-to-charity-and-free-donation-pickups-mg21535399.jpg"
 publishDate: "November 14, 2022"
 lastUpdated: "November 14, 2022"
 category: "move-sustainably"

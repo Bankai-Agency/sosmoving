@@ -2,7 +2,7 @@
 slug: "moving-costs-calculator-accurate-estimates"
 title: "How to Calculate Moving Costs: LA Formula + Examples"
 metaDescription: "Calculate a local LA move yourself: crew rate × billed hours, plus the minimum, gas, double drive time and add-ons. Three worked examples and a checklist."
-featuredImage: "/images/blog/692d69f53dc9101e1605d380_how-much-do-movers-cost-los-angeles-2025-img.jpg"
+featuredImage: "/images/blog/692d69f53dc9101e1605d380_how-much-do-movers-cost-los-angeles-2025-img-mg434481910.jpg"
 publishDate: "December 6, 2025"
 lastUpdated: "October 29, 2026"
 category: "general"

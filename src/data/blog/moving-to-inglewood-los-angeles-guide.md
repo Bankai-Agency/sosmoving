@@ -2,7 +2,7 @@
 slug: "moving-to-inglewood-los-angeles-guide"
 title: "Moving to Inglewood CA: Complete Neighborhood Guide"
 metaDescription: "Moving to Inglewood? Discover the changing face of LA's next hot neighborhood. New stadium, rising prices, and local insights here!"
-featuredImage: "/images/blog/68ecfeb7d1044c30b2622558_moving-to-inglewood-los-angeles-guide-img.jpg"
+featuredImage: "/images/blog/68ecfeb7d1044c30b2622558_moving-to-inglewood-los-angeles-guide-img-usAp1gRQoMXG0.jpg"
 publishDate: "October 12, 2025"
 lastUpdated: "October 12, 2025"
 category: "los-angeles"

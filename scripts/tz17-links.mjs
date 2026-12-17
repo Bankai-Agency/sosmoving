@@ -209,14 +209,14 @@ const geoCity = new Map(pagesAll.map((p) => [p.geo_key, { url: p.city_page, coun
 // free-licence photos (Unsplash, Pexels, CC0 — sources in tz/17-city-service-pages.md), cut to
 // the 7:8 card. A city without a photo falls back to its hero.
 const CITY_PHOTO = {
-  '/la-movers': '/images/general/645ab1d97922870a915bef8e_la-img.webp',
-  '/orange-county-movers': '/images/general/645ab1d97922871b295bef92_oc-img.webp',
-  '/los-angeles-movers/burbank-movers': '/images/general/6475781d3cebe5e9b23f35e0_Burbank.webp',
-  '/los-angeles-movers/glendale-movers': '/images/general/645ab1d97922870a535bf017_locations-la-glend-bg.webp',
-  '/los-angeles-movers/pasadena-movers': '/images/general/645ab1d979228706f15bf066_locations-la-pasadena-bg.webp',
-  '/los-angeles-movers/santa-monica-movers': '/images/general/645ab1d979228746325bf053_santa-movers-bg.webp',
+  '/la-movers': '/images/general/645ab1d97922870a915bef8e_la-img-mg31322263.webp',
+  '/orange-county-movers': '/images/general/645ab1d97922871b295bef92_oc-img-mg27457106.webp',
+  '/los-angeles-movers/burbank-movers': '/images/general/6475781d3cebe5e9b23f35e0_Burbank-px19314807.webp',
+  '/los-angeles-movers/glendale-movers': '/images/general/645ab1d97922870a535bf017_locations-la-glend-bg-mg47050419.webp',
+  '/los-angeles-movers/pasadena-movers': '/images/general/645ab1d979228706f15bf066_locations-la-pasadena-bg-mg24387854.webp',
+  '/los-angeles-movers/santa-monica-movers': '/images/general/645ab1d979228746325bf053_santa-movers-bg-mg135362463.webp',
   '/los-angeles-movers/west-hollywood-movers': '/images/general/64757841d104ff4644137b0c_West-Hollywood.webp',
-  '/los-angeles-movers/calabasas-movers': '/images/general/6475785e591b8cffd5342bec_Calabasas.webp',
+  '/los-angeles-movers/calabasas-movers': '/images/general/6475785e591b8cffd5342bec_Calabasas-wmLCCN2013632611.webp',
   '/long-beach-movers': '/images/cities/long-beach-rainbow-harbor.webp',
   '/newport-beach-movers': '/images/cities/newport-beach-corona-del-mar.webp',
   '/santa-ana-movers': '/images/cities/santa-ana-downtown.webp',
@@ -372,7 +372,7 @@ const PLATFORM = {
   yelp: 'https://www.yelp.com/biz/sos-moving-los-angeles-4',
   google: 'https://www.google.com/maps/place/SOS+Moving/@34.001102,-118.160027,17z/data=!4m8!3m7!1s0x80c2c73054a25063:0xd9931e90628a9b15!8m2!3d34.001102!4d-118.160027!9m1!1b1!16s%2Fg%2F11j8_ff8nd',
 };
-const AVATAR_PLACEHOLDER = '/images/general/68b874c78fd1088d88247bce_la-img.avif';
+const AVATAR_PLACEHOLDER = '/images/general/68b874c78fd1088d88247bce_la-img-mg31322263.avif';
 // Platform logos come from the site-wide review cards (the common block).
 const LOGO = {};
 {
@@ -590,7 +590,7 @@ else {
   const card = findAll(html, (c) => c.includes('why-s-block') && c.includes('is-services-page'))
     .filter((el) => html.slice(el.openEnd, el.closeStart).includes('href="/services/white-glove-movers"')).pop();
   if (!card) throw new Error('services.html: white glove card not found');
-  const IMG = '/images/blog/645ab1d979228775565bf1fa_how-to-move-a-piano-the-right-way.jpg';
+  const IMG = '/images/blog/645ab1d979228775565bf1fa_how-to-move-a-piano-the-right-way-mg21930800.jpg';
   const piano = html.slice(card.start, card.end)
     .replace(/(<h3\b[^>]*>)[^<]*(<\/h3>)/, (_, a, b) => `${a}Piano Movers${b}`)
     .replace(/(<div class="why-s-subtitle[^"]*">)[^<]*(<\/div>)/, (_, a, b) => `${a}Uprights and grands moved on a regular hourly move by a crew of four, with a $200 piano add-on.${b}`)

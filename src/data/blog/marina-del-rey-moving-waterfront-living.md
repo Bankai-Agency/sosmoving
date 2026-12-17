@@ -2,7 +2,7 @@
 slug: "marina-del-rey-moving-waterfront-living"
 title: "Marina del Rey Moving Guide"
 metaDescription: "Moving to Marina del Rey? Waterfront logistics, parking rules, dock access, and what movers need to know. Call SOS Moving at 909-443-0004."
-featuredImage: "/images/blog/699c97afc0c49092d0f18fd0_marina-del-rey-moving-waterfront-living.png"
+featuredImage: "/images/blog/699c97afc0c49092d0f18fd0_marina-del-rey-moving-waterfront-living-px8782733.jpg"
 publishDate: "February 23, 2026"
 lastUpdated: "February 23, 2026"
 category: "los-angeles"

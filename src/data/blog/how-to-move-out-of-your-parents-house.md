@@ -2,7 +2,7 @@
 slug: "how-to-move-out-of-your-parents-house"
 title: "How to Move Out of Your Parents’ House? - SOS Moving & Storage"
 metaDescription: "Read the tips and follow the steps to prepare yourself to properly move out of your parents house. Learn more in SOS Moving blog!"
-featuredImage: "/images/blog/645ab1d9792287f0265bf130_how-to-move-out-of-your-parents-house.jpg"
+featuredImage: "/images/blog/645ab1d9792287f0265bf130_how-to-move-out-of-your-parents-house-mg30703804.jpg"
 publishDate: "December 19, 2022"
 lastUpdated: "December 19, 2022"
 category: "general"

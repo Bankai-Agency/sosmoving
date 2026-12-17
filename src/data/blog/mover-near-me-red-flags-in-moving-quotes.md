@@ -2,7 +2,7 @@
 slug: "mover-near-me-red-flags-in-moving-quotes"
 title: "Mover Near Me Red Flags in Quotes"
 metaDescription: "Red flags in moving quotes: too cheap, cash only, no license. Learn what legitimate LA movers include vs scam warning signs. Protect yourself!"
-featuredImage: "/images/blog/69344ede83e244a8750203d4_mover-near-me-red-flags-in-moving-quotes-img.jpg"
+featuredImage: "/images/blog/69344ede83e244a8750203d4_mover-near-me-red-flags-in-moving-quotes-img-mg151417113.jpg"
 publishDate: "December 4, 2025"
 lastUpdated: "December 4, 2025"
 category: "general"

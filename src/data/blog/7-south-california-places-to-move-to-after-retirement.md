@@ -2,7 +2,7 @@
 slug: "7-south-california-places-to-move-to-after-retirement"
 title: "7 South California places to move to after retirement"
 metaDescription: "In case you are interested in some California places to move to after retirement, we have prepared a guide with seven of them!"
-featuredImage: "/images/blog/645ab1d9792287c1825bf205_what-to-know-before-moving-to-los-angeles.jpg"
+featuredImage: "/images/blog/645ab1d9792287c1825bf205_what-to-know-before-moving-to-los-angeles-mg3872055.jpg"
 publishDate: "October 2, 2021"
 lastUpdated: "October 2, 2021"
 category: "local-moving-tips"
