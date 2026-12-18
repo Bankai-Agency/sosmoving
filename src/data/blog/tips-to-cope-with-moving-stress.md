@@ -2,7 +2,7 @@
 slug: "tips-to-cope-with-moving-stress"
 title: "Tips to Cope With Moving Stress - SOS Moving & Storage"
 metaDescription: "Feeling the moving stress? You're not alone. Our expert guide provides actionable tips on how to cope and stay organized. Read more and relax!"
-featuredImage: "/images/blog/645ab1d9792287b6f75bf3fc_woman-typing-on-laptop-while-ethnic-boyfriend-unpacking-4247752.jpg"
+featuredImage: "/images/blog/645ab1d9792287b6f75bf3fc_woman-typing-on-laptop-while-ethnic-boyfriend-unpacking-4247752-mg1441091.jpg"
 publishDate: "November 18, 2020"
 lastUpdated: "November 18, 2020"
 category: "general"

@@ -2,7 +2,7 @@
 slug: "how-to-safely-move-furniture-long-distance-from-ca-to-ny"
 title: "How to safely move furniture long distance from CA to NY"
 metaDescription: "In case you wish to move furniture long distance from CA to NY, make sure to read our guide for more information about this one."
-featuredImage: "/images/blog/645ab1d97922877ed95bf2ef_F-2-1.jpg"
+featuredImage: "/images/blog/645ab1d97922877ed95bf2ef_F-2-1-mg47624471.jpg"
 publishDate: "June 26, 2021"
 lastUpdated: "June 26, 2021"
 category: "long-distance"

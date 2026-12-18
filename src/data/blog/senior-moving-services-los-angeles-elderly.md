@@ -2,7 +2,7 @@
 slug: "senior-moving-services-los-angeles-elderly"
 title: "Senior Moving Services Los Angeles"
 metaDescription: "Specialized senior moving in LA. Downsizing assistance, patience, and extra care for elderly relocations. Family-trusted since 2020!"
-featuredImage: "/images/blog/691b12829a673bb27b9fad52_senior-moving-services-los-angeles-elderly-img.jpg"
+featuredImage: "/images/blog/691b12829a673bb27b9fad52_senior-moving-services-los-angeles-elderly-img-mg25630723.jpg"
 publishDate: "November 13, 2025"
 lastUpdated: "November 13, 2025"
 category: "moving-professionals"

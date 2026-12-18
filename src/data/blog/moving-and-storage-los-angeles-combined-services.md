@@ -2,7 +2,7 @@
 slug: "moving-and-storage-los-angeles-combined-services"
 title: "Moving and Storage Los Angeles"
 metaDescription: "Combined moving and storage in LA. Short-term, long-term, climate-controlled options. One company, complete solution. Free quotes!"
-featuredImage: "/images/blog/6921854fa13129a7e874e27a_moving-and-storage-los-angeles-combined-services-img.jpg"
+featuredImage: "/images/blog/6921854fa13129a7e874e27a_moving-and-storage-los-angeles-combined-services-img-mg10426579.jpg"
 publishDate: "November 18, 2025"
 lastUpdated: "November 18, 2025"
 category: "packing-tips"

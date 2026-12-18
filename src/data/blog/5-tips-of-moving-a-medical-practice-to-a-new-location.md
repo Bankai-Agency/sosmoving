@@ -2,7 +2,7 @@
 slug: "5-tips-of-moving-a-medical-practice-to-a-new-location"
 title: "5 Tips of Moving a Medical Practice to a New Location - SOS Moving & Storage"
 metaDescription: "Start planning earlier. Choose the right location. Hire the right movers. Relocation announcement. Update marketing materials. Pack up and move. Read more."
-featuredImage: "/images/blog/645ab1d979228717235bf212_5-tips-of-moving-a-medical-practice-to-a-new-location.jpg"
+featuredImage: "/images/blog/645ab1d979228717235bf212_5-tips-of-moving-a-medical-practice-to-a-new-location-mg19462435.jpg"
 publishDate: "May 16, 2022"
 lastUpdated: "May 16, 2022"
 category: "moving-professionals"

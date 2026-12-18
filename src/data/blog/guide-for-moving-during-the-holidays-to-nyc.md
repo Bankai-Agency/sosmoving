@@ -2,7 +2,7 @@
 slug: "guide-for-moving-during-the-holidays-to-nyc"
 title: "Guide for Moving During the Holidays to NYC - SOS Moving & Storage"
 metaDescription: "If you are moving during the holidays to NYC - you're in for a ride. So, let us help you with some tips and tricks for your upcoming move."
-featuredImage: "/images/blog/645ab1d979228735935bf43a_father-christmas-1149928_1280-1.jpg"
+featuredImage: "/images/blog/645ab1d979228735935bf43a_father-christmas-1149928_1280-1-mg7721550.jpg"
 publishDate: "December 23, 2020"
 lastUpdated: "December 23, 2020"
 category: "long-distance"

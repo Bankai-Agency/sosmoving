@@ -2,7 +2,7 @@
 slug: "how-to-overcome-the-challenges-of-a-local-la-move"
 title: "How to overcome the challenges of a local LA move?"
 metaDescription: "If you wish to overcome the challenges of a local LA move, you should read our guide for all the information about this one."
-featuredImage: "/images/blog/645ab1d9792287306f5bf26d_F-3.jpg"
+featuredImage: "/images/blog/645ab1d9792287306f5bf26d_F-3-mg29452240.jpg"
 publishDate: "September 7, 2021"
 lastUpdated: "September 7, 2021"
 category: "local-moving-tips"

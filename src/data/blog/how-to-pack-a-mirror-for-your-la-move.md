@@ -2,7 +2,7 @@
 slug: "how-to-pack-a-mirror-for-your-la-move"
 title: "How to pack a mirror for your LA move"
 metaDescription: "There are some ways you can pack a mirror for your LA move. If you are interested to learn more about this, make sure to read our guide."
-featuredImage: "/images/blog/645ab1d9792287f70b5bf356_Featured-3-1.jpg"
+featuredImage: "/images/blog/645ab1d9792287f70b5bf356_Featured-3-1-mg1233698.jpg"
 publishDate: "April 28, 2021"
 lastUpdated: "April 28, 2021"
 category: "los-angeles"

@@ -2,7 +2,7 @@
 slug: "tips-for-preventing-mold-in-storage-units"
 title: "Tips for Preventing Mold in Storage Units - SOS Moving & Storage"
 metaDescription: "SOS Moving and Storage Los Angeles will help you with tips and tricks on preventing mold in storage units. Keep your belongings safe with us!"
-featuredImage: "/images/blog/645ab1d979228773875bf41d_man-couple-love-people-4568736-1.jpg"
+featuredImage: "/images/blog/645ab1d979228773875bf41d_man-couple-love-people-4568736-1-mg13757284.jpg"
 publishDate: "January 7, 2021"
 lastUpdated: "January 7, 2021"
 category: "general"

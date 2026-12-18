@@ -2,7 +2,7 @@
 slug: "how-to-pack-fragile-items-for-moving-expert-tips-sos-moving"
 title: "How to Pack Fragile Items for Moving"
 metaDescription: "Don't risk broken dishes or heirlooms. Learn how to pack fragile items like a pro with our easy step-by-step guide. Keep your things safe!"
-featuredImage: "/images/blog/68bb0e1e8ffd9ebc5f4c70f6_how-to-pack-fragile-items-for-moving-expert-tips-sos-moving-img.jpg"
+featuredImage: "/images/blog/68bb0e1e8ffd9ebc5f4c70f6_how-to-pack-fragile-items-for-moving-expert-tips-sos-moving-img-mg12504630.jpg"
 publishDate: "September 4, 2025"
 lastUpdated: "September 4, 2025"
 category: "packing-tips"

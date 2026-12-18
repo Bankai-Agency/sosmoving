@@ -2,7 +2,7 @@
 slug: "how-to-have-an-eco-friendly-move-7-sustainable-tips"
 title: "How to Have an Eco-Friendly Move: 7 Green Tips"
 metaDescription: "Planning a sustainable move? Our guide covers 7 eco-friendly moving tips, from green packing supplies to reducing waste. Move responsibly!"
-featuredImage: "/images/blog/68befc043b7169754182d6d1_how-to-have-an-eco-friendly-move-img.jpg"
+featuredImage: "/images/blog/68befc043b7169754182d6d1_how-to-have-an-eco-friendly-move-img-mg4333757.jpg"
 publishDate: "September 8, 2025"
 lastUpdated: "September 8, 2025"
 category: "move-sustainably"

@@ -2,7 +2,7 @@
 slug: "how-to-pack-and-move-a-fish-tank"
 title: "How to Pack and Move a Fish Tank? - SOS Moving & Storage"
 metaDescription: "If you are interested in how to pack and move a fish tank, this short guide explains the steps you need to take to do it safely."
-featuredImage: "/images/blog/645ab1d9792287569d5bf39c_aquarium-390745_1280-1.jpg"
+featuredImage: "/images/blog/645ab1d9792287569d5bf39c_aquarium-390745_1280-1-mg968515.jpg"
 publishDate: "March 24, 2021"
 lastUpdated: "March 24, 2021"
 category: "general"

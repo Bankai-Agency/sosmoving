@@ -2,7 +2,7 @@
 slug: "how-long-in-advance-to-book-movers"
 title: "How Long in Advance to Book Movers? - SOS Moving & Storage"
 metaDescription: "Are you moving locally, interstate or long-distance? During summer or off-season? Read about the factors to consider and how long in advance you should book"
-featuredImage: "/images/blog/645ab1d9792287b32f5bf21c_how-long-in-advance-to-book-movers.jpg"
+featuredImage: "/images/blog/645ab1d9792287b32f5bf21c_how-long-in-advance-to-book-movers-mg18092234.jpg"
 publishDate: "May 2, 2022"
 lastUpdated: "May 2, 2022"
 category: "general"

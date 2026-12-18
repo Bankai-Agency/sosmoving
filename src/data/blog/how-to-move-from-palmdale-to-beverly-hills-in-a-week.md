@@ -2,7 +2,7 @@
 slug: "how-to-move-from-palmdale-to-beverly-hills-in-a-week"
 title: "How to move from Palmdale to Beverly Hills in a week?"
 metaDescription: "Do you have to relocate fast to Beverly Hills from Palmdale? Here is how to move from Palmdale to Beverly Hills in a week!"
-featuredImage: "/images/blog/645ab1d979228790765bf2a2_beverly-2008767_1280.jpg"
+featuredImage: "/images/blog/645ab1d979228790765bf2a2_beverly-2008767_1280-mg51430718.jpg"
 publishDate: "August 11, 2021"
 lastUpdated: "August 11, 2021"
 category: "los-angeles"

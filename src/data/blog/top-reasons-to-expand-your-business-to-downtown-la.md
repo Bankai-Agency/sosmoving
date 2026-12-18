@@ -2,7 +2,7 @@
 slug: "top-reasons-to-expand-your-business-to-downtown-la"
 title: "Top reasons to expand your business to downtown LA"
 metaDescription: "In case you wish to expand your business to downtown LA, then you have come to the perfect place to learn how to do it exactly."
-featuredImage: "/images/blog/645ab1d9792287306f5bf26d_F-3.jpg"
+featuredImage: "/images/blog/645ab1d9792287306f5bf26d_F-3-mg29452240.jpg"
 publishDate: "August 25, 2021"
 lastUpdated: "August 25, 2021"
 category: "after-the-move"

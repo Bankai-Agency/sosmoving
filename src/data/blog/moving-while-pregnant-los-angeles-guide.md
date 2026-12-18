@@ -2,7 +2,7 @@
 slug: "moving-while-pregnant-los-angeles-guide"
 title: "Moving While Pregnant in Los Angeles: Safety Guide"
 metaDescription: "Pregnant and need to move in LA? Safety tips, timing advice, and professional help options. Protect yourself and baby during relocation."
-featuredImage: "/images/blog/68ff6124517edf9a8537fc39_moving-while-pregnant-los-angeles-guide-img.jpg"
+featuredImage: "/images/blog/68ff6124517edf9a8537fc39_moving-while-pregnant-los-angeles-guide-img-mg428490298.jpg"
 publishDate: "October 18, 2025"
 lastUpdated: "October 18, 2025"
 category: "moving-day-preparation"

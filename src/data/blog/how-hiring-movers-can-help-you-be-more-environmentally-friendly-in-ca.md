@@ -2,7 +2,7 @@
 slug: "how-hiring-movers-can-help-you-be-more-environmentally-friendly-in-ca"
 title: "How Hiring Movers Can Help You Be More Environmentally-Friendly in CA? - SOS Moving & Storage"
 metaDescription: "Do you want to be eco-friendly when moving? Then, find out how hiring movers can help you be more environmentally-friendly in CA."
-featuredImage: "/images/blog/645ab1d9792287617a5bf364_FEatured-2-2.jpg"
+featuredImage: "/images/blog/645ab1d9792287617a5bf364_FEatured-2-2-mg908034.jpg"
 publishDate: "April 24, 2021"
 lastUpdated: "April 24, 2021"
 category: "move-sustainably"

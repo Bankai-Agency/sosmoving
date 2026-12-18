@@ -2,7 +2,7 @@
 slug: "how-to-pack-halloween-costumes-for-palmdale-relocation"
 title: "How to pack Halloween costumes for Palmdale relocation"
 metaDescription: "If you are not sure about how to pack Halloween costumes for Palmdale relocation, you have come to the right place to learn more about it!"
-featuredImage: "/images/blog/645ab1d9792287114a5bf23e_F.jpg"
+featuredImage: "/images/blog/645ab1d9792287114a5bf23e_F-mg1260404.jpg"
 publishDate: "October 6, 2021"
 lastUpdated: "October 6, 2021"
 category: "los-angeles"

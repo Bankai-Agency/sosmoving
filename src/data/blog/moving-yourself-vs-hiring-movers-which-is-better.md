@@ -2,7 +2,7 @@
 slug: "moving-yourself-vs-hiring-movers-which-is-better"
 title: "Moving Yourself vs Hiring Movers - Which is Better? - SOS Moving & Storage"
 metaDescription: "When you plan a move, one of the most crucial questions relates to hiring a moving company vs. do it yourself, following the scope of work, your budget, and expectations from a moving day. As a rule, when you sit to do some counting, you easily find out that hiring a professional moving company isn’t […]"
-featuredImage: "/images/blog/645ab1d9792287a5e45bf229_2-movers-with-a-ruler.jpg"
+featuredImage: "/images/blog/645ab1d9792287a5e45bf229_2-movers-with-a-ruler-mg17790457.jpg"
 publishDate: "March 28, 2022"
 lastUpdated: "March 28, 2022"
 category: "general"

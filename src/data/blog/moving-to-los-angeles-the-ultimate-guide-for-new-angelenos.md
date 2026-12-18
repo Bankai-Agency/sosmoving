@@ -2,7 +2,7 @@
 slug: "moving-to-los-angeles-the-ultimate-guide-for-new-angelenos"
 title: "Moving to Los Angeles: Complete Relocation Guide"
 metaDescription: "Moving to LA? Our local guide covers neighborhoods, costs, traffic tips, and what to expect. Make your Los Angeles move stress-free!"
-featuredImage: "/images/blog/68c2edcadfccd0c191b20e2a_moving-to-los-angeles-the-ultimate-guide-for-new-angelenos-img.jpg"
+featuredImage: "/images/blog/68c2edcadfccd0c191b20e2a_moving-to-los-angeles-the-ultimate-guide-for-new-angelenos-img-mg16618806.jpg"
 publishDate: "September 11, 2025"
 lastUpdated: "September 11, 2025"
 category: "los-angeles"

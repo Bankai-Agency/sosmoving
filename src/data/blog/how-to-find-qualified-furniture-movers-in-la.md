@@ -2,7 +2,7 @@
 slug: "how-to-find-qualified-furniture-movers-in-la"
 title: "How to find qualified furniture movers in LA"
 metaDescription: "In case you are interested in finding qualified furniture movers in LA, you have come to the perfect place to learn how to do it."
-featuredImage: "/images/blog/645ab1d9792287617a5bf364_FEatured-2-2.jpg"
+featuredImage: "/images/blog/645ab1d9792287617a5bf364_FEatured-2-2-mg908034.jpg"
 publishDate: "April 20, 2021"
 lastUpdated: "April 20, 2021"
 category: "after-the-move"

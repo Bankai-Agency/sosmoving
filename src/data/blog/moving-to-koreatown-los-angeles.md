@@ -2,7 +2,7 @@
 slug: "moving-to-koreatown-los-angeles"
 title: "Moving to Koreatown Los Angeles: Complete Guide"
 metaDescription: "Moving to Koreatown LA? Discover K-town's vibrant culture, affordable housing, and 24/7 lifestyle. Your complete relocation guide here!"
-featuredImage: "/images/blog/68ecfcd15cca0c98a18c9b0e_moving-to-koreatown-los-angeles-img.jpg"
+featuredImage: "/images/blog/68ecfcd15cca0c98a18c9b0e_moving-to-koreatown-los-angeles-img-mg26824057.jpg"
 publishDate: "October 10, 2025"
 lastUpdated: "October 10, 2025"
 category: "los-angeles"

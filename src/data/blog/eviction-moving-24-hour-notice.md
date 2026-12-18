@@ -2,7 +2,7 @@
 slug: "eviction-moving-24-hour-notice"
 title: "Eviction Moving 24 Hour Notice LA"
 metaDescription: "Facing 24-hour eviction in LA? Sheriff arrives tomorrow 8am. Emergency movers available NOW. Pack essentials first, storage arranged. Call 909-443-0004!"
-featuredImage: "/images/blog/695267043a61a746b71f2b0c_eviction-moving-24-hour-notice.jpg"
+featuredImage: "/images/blog/695267043a61a746b71f2b0c_eviction-moving-24-hour-notice-mg27645130.jpg"
 publishDate: "December 13, 2025"
 lastUpdated: "December 13, 2025"
 category: "local-moving-tips"

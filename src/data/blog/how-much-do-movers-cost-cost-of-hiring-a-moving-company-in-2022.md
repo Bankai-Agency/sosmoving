@@ -2,7 +2,7 @@
 slug: "how-much-do-movers-cost-cost-of-hiring-a-moving-company-in-2022"
 title: "Office Moving Cost in Los Angeles: What Movers Charge"
 metaDescription: "What an office relocation costs: published ranges by office size, how commercial movers bill by the hour, worked examples on LA rates and the weekend premium."
-featuredImage: "/images/blog/645ab1d9792287467f5bf21b_how-much-do-movers-cost-in-2022.jpg"
+featuredImage: "/images/blog/645ab1d9792287467f5bf21b_how-much-do-movers-cost-in-2022-mg2689955.jpg"
 publishDate: "April 18, 2022"
 lastUpdated: "December 1, 2026"
 category: "general"

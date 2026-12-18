@@ -2,7 +2,7 @@
 slug: "guide-for-rating-your-la-movers"
 title: "Guide for rating your LA movers"
 metaDescription: "There are some things you might want to learn when it comes to rating your LA movers. What better place to do that than in our guide?"
-featuredImage: "/images/blog/645ab1d97922872a2b5bf338_F-4.jpg"
+featuredImage: "/images/blog/645ab1d97922872a2b5bf338_F-4-mg13819208.jpg"
 publishDate: "May 16, 2021"
 lastUpdated: "May 16, 2021"
 category: "los-angeles"

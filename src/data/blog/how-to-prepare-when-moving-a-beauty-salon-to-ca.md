@@ -2,7 +2,7 @@
 slug: "how-to-prepare-when-moving-a-beauty-salon-to-ca"
 title: "How to Prepare When Moving a Beauty Salon to CA? - SOS Moving & Storage"
 metaDescription: "If you want to learn how to prepare when moving a beauty salon to CA make sure you check out this simple step-by-step guide!"
-featuredImage: "/images/blog/645ab1d9792287cd175bf2c2_beauty-salon-4043096_640.jpg"
+featuredImage: "/images/blog/645ab1d9792287cd175bf2c2_beauty-salon-4043096_640-mg1281018.jpg"
 publishDate: "July 21, 2021"
 lastUpdated: "July 21, 2021"
 category: "long-distance"

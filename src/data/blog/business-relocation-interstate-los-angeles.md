@@ -2,7 +2,7 @@
 slug: "business-relocation-interstate-los-angeles"
 title: "Business Relocation from Los Angeles: Interstate Moving Guide"
 metaDescription: "Relocating your business from LA? Complete guide for commercial interstate moves. Minimize downtime, protect equipment. Professional service."
-featuredImage: "/images/blog/68ff5fafbda78e382383232c_business-relocation-interstate-los-angeles-img.jpg"
+featuredImage: "/images/blog/68ff5fafbda78e382383232c_business-relocation-interstate-los-angeles-img-mg272525277.jpg"
 publishDate: "October 14, 2025"
 lastUpdated: "October 14, 2025"
 category: "moving-professionals"

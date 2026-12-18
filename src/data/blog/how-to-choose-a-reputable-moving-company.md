@@ -2,7 +2,7 @@
 slug: "how-to-choose-a-reputable-moving-company"
 title: "How to Choose a Reputable Moving Company? - SOS Moving & Storage"
 metaDescription: "Start planning early. Figure out what services you need. Find potential movers. Lookout for the red flags. Request & compare estimates."
-featuredImage: "/images/blog/645ab1d97922870a565bf237_how-to-choose-reputable-moving-company.jpg"
+featuredImage: "/images/blog/645ab1d97922870a565bf237_how-to-choose-reputable-moving-company-mg12928043.jpg"
 publishDate: "March 7, 2022"
 lastUpdated: "March 7, 2022"
 category: "general"

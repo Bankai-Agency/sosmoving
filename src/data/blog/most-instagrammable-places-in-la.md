@@ -2,7 +2,7 @@
 slug: "most-instagrammable-places-in-la"
 title: "Most instagrammable places in LA"
 metaDescription: "In case you are interested in some of the most instagrammable places in LA, you have come to the perfect place to learn more about them!"
-featuredImage: "/images/blog/645ab1d9792287af5e5bf252_F-2.jpg"
+featuredImage: "/images/blog/645ab1d9792287af5e5bf252_F-2-mg29452240.jpg"
 publishDate: "September 25, 2021"
 lastUpdated: "September 25, 2021"
 category: "general"

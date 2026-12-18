@@ -2,7 +2,7 @@
 slug: "moving-to-west-hollywood-complete-guide"
 title: "Moving to West Hollywood: Complete 2025 Guide"
 metaDescription: "Everything about moving to West Hollywood! Neighborhoods, costs, parking, nightlife, and LGBTQ+ culture. Your complete WeHo relocation guide."
-featuredImage: "/images/blog/68d2dccc0cd42b219a690f5d_moving-to-west-hollywood-complete-guide-img.jpg"
+featuredImage: "/images/blog/68d2dccc0cd42b219a690f5d_moving-to-west-hollywood-complete-guide-img-mg403538887.jpg"
 publishDate: "September 18, 2025"
 lastUpdated: "September 18, 2025"
 category: "los-angeles"

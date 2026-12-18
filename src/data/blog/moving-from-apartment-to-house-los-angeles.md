@@ -2,7 +2,7 @@
 slug: "moving-from-apartment-to-house-los-angeles"
 title: "Moving from Apartment to House in LA: Complete Guide"
 metaDescription: "Making the jump from apartment to house in Los Angeles? Space planning, cost differences, and moving tips for your upgrade. Free quote!"
-featuredImage: "/images/blog/68ff605d2c4ec2cb939e5ad6_moving-from-apartment-to-house-los-angeles-img.jpg"
+featuredImage: "/images/blog/68ff605d2c4ec2cb939e5ad6_moving-from-apartment-to-house-los-angeles-img-mg10025437.jpg"
 publishDate: "October 16, 2025"
 lastUpdated: "October 16, 2025"
 category: "local-moving-tips"

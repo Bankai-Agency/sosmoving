@@ -2,7 +2,7 @@
 slug: "hot-tub-movers-los-angeles-spa"
 title: "Hot Tub Movers Los Angeles"
 metaDescription: "Professional hot tub moving in LA. Cranes, disconnection, safe transport. Spas and jacuzzis relocated without damage. Licensed specialists!"
-featuredImage: "/images/blog/69060d3307c1b8e6e714d06a_hot-tub-movers-los-angeles-spa-img.jpg"
+featuredImage: "/images/blog/69060d3307c1b8e6e714d06a_hot-tub-movers-los-angeles-spa-img-mg420992984.jpg"
 publishDate: "October 29, 2025"
 lastUpdated: "October 29, 2025"
 category: "moving-professionals"

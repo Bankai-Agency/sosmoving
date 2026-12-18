@@ -2,7 +2,7 @@
 slug: "how-to-store-items-during-a-home-renovation"
 title: "How to Store Items During a Home Renovation? - SOS Moving & Storage"
 metaDescription: "Are you wondering how to store items during a home renovation? SOS Moving and Storage LA is here to help you out. Take a look at our guide."
-featuredImage: "/images/blog/645ab1d97922873dfe5bf420_man-couple-love-people-4568736.jpg"
+featuredImage: "/images/blog/645ab1d97922873dfe5bf420_man-couple-love-people-4568736-mg26922825.jpg"
 publishDate: "January 13, 2021"
 lastUpdated: "January 13, 2021"
 category: "general"

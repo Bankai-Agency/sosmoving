@@ -2,7 +2,7 @@
 slug: "moving-cross-country-while-pregnant"
 title: "Moving Cross Country While Pregnant - SOS Moving & Storage"
 metaDescription: "The turbulent period of 40 weeks is filled with numerous psycho-physical changes - here are our tips for moving cross country while pregnant!"
-featuredImage: "/images/blog/645ab1d97922873dfe5bf420_man-couple-love-people-4568736.jpg"
+featuredImage: "/images/blog/645ab1d97922873dfe5bf420_man-couple-love-people-4568736-mg26922825.jpg"
 publishDate: "December 15, 2020"
 lastUpdated: "December 15, 2020"
 category: "long-distance"

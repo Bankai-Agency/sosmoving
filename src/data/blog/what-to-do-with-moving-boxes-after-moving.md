@@ -2,7 +2,7 @@
 slug: "what-to-do-with-moving-boxes-after-moving"
 title: "What to Do with Moving Boxes After Moving"
 metaDescription: "Don't let moving boxes take over! Learn 15 creative ways to reuse, recycle, or donate boxes after moving. Eco-friendly solutions inside!"
-featuredImage: "/images/blog/68d2d9d0b13b0428fe54ab07_what-to-do-with-moving-boxes-after-moving-img.jpg"
+featuredImage: "/images/blog/68d2d9d0b13b0428fe54ab07_what-to-do-with-moving-boxes-after-moving-img-mg23667777.jpg"
 publishDate: "September 22, 2025"
 lastUpdated: "September 22, 2025"
 category: "move-sustainably"

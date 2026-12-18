@@ -2,7 +2,7 @@
 slug: "how-to-keep-your-pets-safe-and-entertained-while-packing-for-a-move"
 title: "How to keep your pets safe and entertained while packing for a move?"
 metaDescription: "In case you are interested to keep your pets safe and entertained while packing for a move, you have come to the right place to learn more."
-featuredImage: "/images/blog/645ab1d9792287acae5bf262_F-1.jpg"
+featuredImage: "/images/blog/645ab1d9792287acae5bf262_F-1-mg10419887.jpg"
 publishDate: "September 19, 2021"
 lastUpdated: "September 19, 2021"
 category: "general"

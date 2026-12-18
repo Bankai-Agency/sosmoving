@@ -2,7 +2,7 @@
 slug: "how-early-should-you-hire-movers-in-la"
 title: "How early should you hire movers in LA?"
 metaDescription: "In case you are interested to hire movers in LA, you have come to the perfect place to learn how early should you do it at least."
-featuredImage: "/images/blog/645ab1d979228725ef5bf3e6_Featured-3.jpg"
+featuredImage: "/images/blog/645ab1d979228725ef5bf3e6_Featured-3-mg10685565.jpg"
 publishDate: "February 3, 2021"
 lastUpdated: "February 3, 2021"
 category: "los-angeles"

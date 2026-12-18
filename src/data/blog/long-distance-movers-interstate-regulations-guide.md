@@ -2,7 +2,7 @@
 slug: "long-distance-movers-interstate-regulations-guide"
 title: "Interstate Moving Paperwork 2026: Estimates, 110% Rule, Bill of Lading"
 metaDescription: "Interstate moving paperwork explained: binding and non-binding estimates, the 110% rule, the bill of lading and what to check before you sign."
-featuredImage: "/images/blog/692194de0e6c6c565e9d7926_long-distance-movers-interstate-regulations-guide-img.jpg"
+featuredImage: "/images/blog/692194de0e6c6c565e9d7926_long-distance-movers-interstate-regulations-guide-img-mg21540466.jpg"
 publishDate: "November 22, 2025"
 lastUpdated: "November 22, 2025"
 category: "general"

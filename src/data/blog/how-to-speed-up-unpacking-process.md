@@ -2,7 +2,7 @@
 slug: "how-to-speed-up-unpacking-process"
 title: "How to speed-up unpacking process"
 metaDescription: "In case you wish to speed-up unpacking process, you have come to the right place to learn what you need to do in order to do so."
-featuredImage: "/images/blog/645ab1d9792287a6d95bf3d9_Featured-1-1.jpg"
+featuredImage: "/images/blog/645ab1d9792287a6d95bf3d9_Featured-1-1-mg1438209.jpg"
 publishDate: "February 19, 2021"
 lastUpdated: "February 19, 2021"
 category: "general"

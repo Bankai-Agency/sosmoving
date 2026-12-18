@@ -2,7 +2,7 @@
 slug: "student-moving-services-los-angeles-guide"
 title: "Student Moving Services Los Angeles"
 metaDescription: "Affordable student moving in LA. UCLA, USC, and all colleges. Small moves welcome, flexible scheduling. Student discounts available!"
-featuredImage: "/images/blog/68ecfb068d845dc96058eb5b_student-moving-services-los-angeles-guide-img.jpg"
+featuredImage: "/images/blog/68ecfb068d845dc96058eb5b_student-moving-services-los-angeles-guide-img-mg423475583.jpg"
 publishDate: "October 9, 2025"
 lastUpdated: "October 9, 2025"
 category: "local-moving-tips"

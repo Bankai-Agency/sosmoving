@@ -2,7 +2,7 @@
 slug: "include-your-kids-in-the-unpacking-process"
 title: "Include your kids in the unpacking process"
 metaDescription: "In case you wish to include your kids in the unpacking process, you have come to the perfect place to learn how to do it properly."
-featuredImage: "/images/blog/645ab1d97922873c375bf3a0_Featured-1-1.jpg"
+featuredImage: "/images/blog/645ab1d97922873c375bf3a0_Featured-1-1-mg38306826.jpg"
 publishDate: "March 17, 2021"
 lastUpdated: "March 17, 2021"
 category: "after-the-move"

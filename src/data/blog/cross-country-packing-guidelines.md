@@ -2,7 +2,7 @@
 slug: "cross-country-packing-guidelines"
 title: "Cross-Country Packing Guidelines - SOS Moving & Storage"
 metaDescription: "We are here today to give you some guidelines on how to become a pro at cross country packing. Take a look and learn how to do it."
-featuredImage: "/images/blog/645ab1d9792287b6f75bf3fc_woman-typing-on-laptop-while-ethnic-boyfriend-unpacking-4247752.jpg"
+featuredImage: "/images/blog/645ab1d9792287b6f75bf3fc_woman-typing-on-laptop-while-ethnic-boyfriend-unpacking-4247752-mg1441091.jpg"
 publishDate: "January 26, 2021"
 lastUpdated: "January 26, 2021"
 category: "long-distance"

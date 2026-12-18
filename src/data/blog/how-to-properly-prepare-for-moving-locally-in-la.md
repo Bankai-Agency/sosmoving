@@ -2,7 +2,7 @@
 slug: "how-to-properly-prepare-for-moving-locally-in-la"
 title: "How to properly prepare for moving locally in LA?"
 metaDescription: "In case you wish to properly prepare for moving locally in LA, make sure to read our guide. You will definitely find it useful."
-featuredImage: "/images/blog/645ab1d9792287d1935bf26b_F.jpg"
+featuredImage: "/images/blog/645ab1d9792287d1935bf26b_F-mg7553581.jpg"
 publishDate: "September 14, 2021"
 lastUpdated: "September 14, 2021"
 category: "general"

@@ -2,7 +2,7 @@
 slug: "helping-your-pets-adapt-after-moving-to-la"
 title: "Helping Your Pets Adapt After Moving to LA - SOS Moving & Storage"
 metaDescription: "LA is a big city and you really need some time to get used to it. The same goes for pets. Here's how pets can adapt easier after moving to LA."
-featuredImage: "/images/blog/645ab1d979228748b65bf3b2_pet-main-1.jpg"
+featuredImage: "/images/blog/645ab1d979228748b65bf3b2_pet-main-1-mg20879762.jpg"
 publishDate: "March 7, 2021"
 lastUpdated: "March 7, 2021"
 category: "after-the-move"

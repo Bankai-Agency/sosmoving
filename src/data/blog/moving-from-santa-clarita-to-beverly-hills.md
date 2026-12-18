@@ -2,7 +2,7 @@
 slug: "moving-from-santa-clarita-to-beverly-hills"
 title: "Moving From Santa Clarita to Beverly Hills? - SOS Moving & Storage"
 metaDescription: "Moving from Santa Clarita to Beverly Hills? It's a good idea to get as much information as you can. Here are some facts about your move."
-featuredImage: "/images/blog/645ab1d9792287d8085bf2a7_sos-main.jpg"
+featuredImage: "/images/blog/645ab1d9792287d8085bf2a7_sos-main-mg10025376.jpg"
 publishDate: "August 1, 2021"
 lastUpdated: "August 1, 2021"
 category: "los-angeles"

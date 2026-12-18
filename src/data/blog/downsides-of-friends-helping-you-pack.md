@@ -2,7 +2,7 @@
 slug: "downsides-of-friends-helping-you-pack"
 title: "Downsides of Friends Helping You Pack - SOS Moving & Storage"
 metaDescription: "Let's see all the downsides of friends helping you pack - and what can you do to get all the help you need. Contact SOS Moving and Storage Los Angeles!"
-featuredImage: "/images/blog/645ab1d9792287b6f75bf3fc_woman-typing-on-laptop-while-ethnic-boyfriend-unpacking-4247752.jpg"
+featuredImage: "/images/blog/645ab1d9792287b6f75bf3fc_woman-typing-on-laptop-while-ethnic-boyfriend-unpacking-4247752-mg1441091.jpg"
 publishDate: "December 5, 2020"
 lastUpdated: "December 5, 2020"
 category: "general"

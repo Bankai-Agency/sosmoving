@@ -2,7 +2,7 @@
 slug: "student-moving-services-los-angeles-college"
 title: "Student Moving Los Angeles"
 metaDescription: "Student moving services in LA. Dorm rooms, college apartments, summer storage. Student discounts available. Parents trust us!"
-featuredImage: "/images/blog/691b14328daa0c1b421b47ef_student-moving-services-los-angeles-college-img.jpg"
+featuredImage: "/images/blog/691b14328daa0c1b421b47ef_student-moving-services-los-angeles-college-img-mg422700254.jpg"
 publishDate: "November 15, 2025"
 lastUpdated: "November 15, 2025"
 category: "moving-professionals"

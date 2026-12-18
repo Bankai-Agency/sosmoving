@@ -2,7 +2,7 @@
 slug: "military-moving-services-los-angeles-pcs"
 title: "Military Moving Los Angeles"
 metaDescription: "Military-friendly moving in LA. PCS orders, temporary storage, military discounts. Serving all branches, understanding military needs!"
-featuredImage: "/images/blog/69060dad6bca5b1b80aad90b_military-moving-services-los-angeles-pcs-img.jpg"
+featuredImage: "/images/blog/69060dad6bca5b1b80aad90b_military-moving-services-los-angeles-pcs-img-mg38110022.jpg"
 publishDate: "October 30, 2025"
 lastUpdated: "October 30, 2025"
 category: "moving-professionals"

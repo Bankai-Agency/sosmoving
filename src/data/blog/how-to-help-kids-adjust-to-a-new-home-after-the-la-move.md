@@ -2,7 +2,7 @@
 slug: "how-to-help-kids-adjust-to-a-new-home-after-the-la-move"
 title: "How to Help Kids Adjust to a New Home After the LA Move? - SOS Moving & Storage"
 metaDescription: "Relocating with childrencan be stressful. But, fear not, we will show you how to help kids adjust to a new home after the LA move."
-featuredImage: "/images/blog/645ab1d97922873dfe5bf420_man-couple-love-people-4568736.jpg"
+featuredImage: "/images/blog/645ab1d97922873dfe5bf420_man-couple-love-people-4568736-mg26922825.jpg"
 publishDate: "November 10, 2020"
 lastUpdated: "November 10, 2020"
 category: "after-the-move"

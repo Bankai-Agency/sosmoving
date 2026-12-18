@@ -2,7 +2,7 @@
 slug: "best-cities-to-live-in-california-2025-complete-guide"
 title: "Best Cities to Live in California 2025"
 metaDescription: "Discover California's best cities to live in 2025. Compare cost of living, job markets, schools, and lifestyle. Find your perfect CA home!"
-featuredImage: "/images/blog/68c429da4eeb3258148c4620_best-cities-to-live-in-california-2025-complete-guide-img.jpg"
+featuredImage: "/images/blog/68c429da4eeb3258148c4620_best-cities-to-live-in-california-2025-complete-guide-img-mg29452203.jpg"
 publishDate: "September 12, 2025"
 lastUpdated: "September 12, 2025"
 category: "packing-tips"

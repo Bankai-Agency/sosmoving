@@ -2,7 +2,7 @@
 slug: "things-that-make-your-california-move-expensive"
 title: "Things that make your California move expensive"
 metaDescription: "There are some things that make your California move expensive. If you are interested to learn more, feel free to read our short guide."
-featuredImage: "/images/blog/645ab1d97922875bcf5bf34d_Feature-1.jpg"
+featuredImage: "/images/blog/645ab1d97922875bcf5bf34d_Feature-1-mg6667154.jpg"
 publishDate: "May 5, 2021"
 lastUpdated: "May 5, 2021"
 category: "long-distance"

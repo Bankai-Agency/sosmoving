@@ -2,7 +2,7 @@
 slug: "estate-moving-services-los-angeles-cleanout"
 title: "Estate Moving Services Los Angeles"
 metaDescription: "Professional estate moving in LA. Sensitive handling of estate cleanouts, family distributions, probate moves. Compassionate service."
-featuredImage: "/images/blog/691b14c846ca7286a08d7a9a_estate-moving-services-los-angeles-cleanout-img.jpg"
+featuredImage: "/images/blog/691b14c846ca7286a08d7a9a_estate-moving-services-los-angeles-cleanout-img-mg375536326.jpg"
 publishDate: "November 16, 2025"
 lastUpdated: "November 16, 2025"
 category: "moving-professionals"

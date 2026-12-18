@@ -2,7 +2,7 @@
 slug: "piano-moving-cost-why-its-expensive"
 title: "Piano Moving Cost LA - Why It's $200-500 Expensive"
 metaDescription: "Piano moving costs $200-500 in LA. Understand why: specialized equipment, 4+ movers, insurance risks, expertise required. See cost breakdown!"
-featuredImage: "/images/blog/6945330bac2306a80a71d62f_piano-moving-cost-why-its-expensive-img.jpg"
+featuredImage: "/images/blog/6945330bac2306a80a71d62f_piano-moving-cost-why-its-expensive-img-mg978110.jpg"
 publishDate: "December 7, 2025"
 lastUpdated: "December 7, 2025"
 category: "moving-professionals"

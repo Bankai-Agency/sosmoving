@@ -2,7 +2,7 @@
 slug: "moving-after-divorce-los-angeles-guide"
 title: "Moving After Divorce in Los Angeles: Practical Guide"
 metaDescription: "Starting fresh after divorce in LA? Practical moving tips, legal considerations, and neighborhood recommendations for your new beginning."
-featuredImage: "/images/blog/68e3e1c899f485f330246ae9_moving-after-divorce-los-angeles-guide-img.jpg"
+featuredImage: "/images/blog/68e3e1c899f485f330246ae9_moving-after-divorce-los-angeles-guide-img-mg21843898.jpg"
 publishDate: "October 6, 2025"
 lastUpdated: "October 6, 2025"
 category: "general"

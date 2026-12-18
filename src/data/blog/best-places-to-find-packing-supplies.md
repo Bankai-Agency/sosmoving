@@ -2,7 +2,7 @@
 slug: "best-places-to-find-packing-supplies"
 title: "Best places to find packing supplies"
 metaDescription: "Do not know where to buy packing supplies for your relocation? Learn about the best places to find packing supplies here!"
-featuredImage: "/images/blog/645ab1d979228776f65bf407_picspree-714520-scaled-1-2048x1402.jpg"
+featuredImage: "/images/blog/645ab1d979228776f65bf407_picspree-714520-scaled-1-2048x1402-mg3951149.jpg"
 publishDate: "January 8, 2021"
 lastUpdated: "January 8, 2021"
 category: "general"

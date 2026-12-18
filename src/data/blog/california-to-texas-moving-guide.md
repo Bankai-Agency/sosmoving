@@ -2,7 +2,7 @@
 slug: "california-to-texas-moving-guide"
 title: "California to Texas Moving Guide 2025"
 metaDescription: "Moving from CA to TX? Complete guide with costs, timeline, and tips. LA to Austin specialists. Get your free quote today!"
-featuredImage: "/images/blog/68dab82769b8a948ed76378b_california-to-texas-moving-complete-guide-img.jpg"
+featuredImage: "/images/blog/68dab82769b8a948ed76378b_california-to-texas-moving-complete-guide-img-mg172731106.jpg"
 publishDate: "September 27, 2025"
 lastUpdated: "September 27, 2025"
 category: "long-distance"

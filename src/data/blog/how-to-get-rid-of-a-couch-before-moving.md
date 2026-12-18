@@ -2,7 +2,7 @@
 slug: "how-to-get-rid-of-a-couch-before-moving"
 title: "How to Get Rid of a Couch Before Moving LA"
 metaDescription: "Need to get rid of a couch before moving in LA? Free pickup, donation options, $50-150 removal services. Legal disposal methods that work today!"
-featuredImage: "/images/blog/694533bef3f6ab98ec1265a6_how-to-get-rid-of-a-couch-before-moving-img.jpg"
+featuredImage: "/images/blog/694533bef3f6ab98ec1265a6_how-to-get-rid-of-a-couch-before-moving-img-mg1757551.jpg"
 publishDate: "December 8, 2025"
 lastUpdated: "December 8, 2025"
 category: "local-moving-tips"

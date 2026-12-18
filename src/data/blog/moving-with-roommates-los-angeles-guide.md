@@ -2,7 +2,7 @@
 slug: "moving-with-roommates-los-angeles-guide"
 title: "Moving with Roommates in Los Angeles: Complete Guide"
 metaDescription: "Moving with roommates in LA? Avoid conflicts, split costs fairly, coordinate logistics. Tips for smooth shared moves. Get group quotes!"
-featuredImage: "/images/blog/68ff60bf1fc2800046424fec_moving-with-roommates-los-angeles-guide-img.jpg"
+featuredImage: "/images/blog/68ff60bf1fc2800046424fec_moving-with-roommates-los-angeles-guide-img-mg1493481.jpg"
 publishDate: "October 17, 2025"
 lastUpdated: "October 17, 2025"
 category: "local-moving-tips"

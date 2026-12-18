@@ -2,7 +2,7 @@
 slug: "beverly-hills-moving-luxury-relocation"
 title: "DIY Moving vs Hiring Movers: The Real Cost Calculator"
 metaDescription: "DIY move or professional movers? Truck rental, fuel, gear and time compared, with the break-even point and the costs people forget."
-featuredImage: "/images/blog/692d6d9f3a8b98e2457785cc_moving-truck-rental-vs-professional-movers-cost-img.jpg"
+featuredImage: "/images/blog/692d6d9f3a8b98e2457785cc_moving-truck-rental-vs-professional-movers-cost-img-mg5766575.jpg"
 publishDate: "December 22, 2025"
 lastUpdated: "December 22, 2025"
 category: "local-moving-tips"

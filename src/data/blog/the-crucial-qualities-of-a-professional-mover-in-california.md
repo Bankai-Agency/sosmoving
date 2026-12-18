@@ -2,7 +2,7 @@
 slug: "the-crucial-qualities-of-a-professional-mover-in-california"
 title: "The crucial qualities of a professional mover in California"
 metaDescription: "There are some qualities of a professional mover in California you should know about. Read our guide for more information about this."
-featuredImage: "/images/blog/645ab1d9792287a3e35bf2ac_F.jpg"
+featuredImage: "/images/blog/645ab1d9792287a3e35bf2ac_F-mg418611970.jpg"
 publishDate: "July 17, 2021"
 lastUpdated: "July 17, 2021"
 category: "long-distance"

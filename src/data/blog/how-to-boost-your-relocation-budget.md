@@ -2,7 +2,7 @@
 slug: "how-to-boost-your-relocation-budget"
 title: "How to Boost Your Relocation Budget? - SOS Moving & Storage"
 metaDescription: "Moving is a lot of things, but cheap is not one of them. That is why you need to boost your relocation budget. Here is how you can do that!"
-featuredImage: "/images/blog/645ab1d97922874c1f5bf46c_feature-2.jpg"
+featuredImage: "/images/blog/645ab1d97922874c1f5bf46c_feature-2-mg3737847.jpg"
 publishDate: "October 20, 2020"
 lastUpdated: "October 20, 2020"
 category: "general"

@@ -2,7 +2,7 @@
 slug: "how-to-simplify-packing-for-your-last-minute-glendale-move"
 title: "How to simplify packing for your last-minute Glendale move"
 metaDescription: "There are some things that will help you simplify packing for your last-minute Glendale move. Make sure to read our guide to find out."
-featuredImage: "/images/blog/645ab1d9792287684e5bf331_F-1-1.jpg"
+featuredImage: "/images/blog/645ab1d9792287684e5bf331_F-1-1-mg25596069.jpg"
 publishDate: "May 22, 2021"
 lastUpdated: "May 22, 2021"
 category: "los-angeles"

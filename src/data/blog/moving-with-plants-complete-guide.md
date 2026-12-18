@@ -2,7 +2,7 @@
 slug: "moving-with-plants-complete-guide"
 title: "Moving with Plants: Complete Guide for LA Moves"
 metaDescription: "How to move houseplants safely in Los Angeles. Packing tips, transport rules, and professional advice for keeping plants alive during moves."
-featuredImage: "/images/blog/68e3df5a10c459395c62035d_moving-with-plants-complete-guide-img.jpg"
+featuredImage: "/images/blog/68e3df5a10c459395c62035d_moving-with-plants-complete-guide-img-mg12404587.jpg"
 publishDate: "October 3, 2025"
 lastUpdated: "October 3, 2025"
 category: "packing-tips"

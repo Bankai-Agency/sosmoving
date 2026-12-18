@@ -2,7 +2,7 @@
 slug: "how-to-help-seniors-cope-with-relocation"
 title: "How to help seniors cope with relocation"
 metaDescription: "If you are interested to learn how to help seniors cope with relocation, you have come to the perfect place to learn everything about this."
-featuredImage: "/images/blog/645ab1d9792287689b5bf3e7_Featured-2.jpg"
+featuredImage: "/images/blog/645ab1d9792287689b5bf3e7_Featured-2-mg9805641.jpg"
 publishDate: "February 16, 2021"
 lastUpdated: "February 16, 2021"
 category: "general"

@@ -2,7 +2,7 @@
 slug: "13-red-flags-to-watch-out-for-when-hiring-a-moving-company"
 title: "Moving Company Red Flags: 13 Signs to Walk Away"
 metaDescription: "Moving company red flags to spot before you book: sight-unseen quotes, big deposits, cash-only demands, blank forms, plus the California rules on your side."
-featuredImage: "/images/blog/645ab1d979228763c25bf22a_red-flags-to-watch-out-when-hiring-moving-company.jpg"
+featuredImage: "/images/blog/645ab1d979228763c25bf22a_red-flags-to-watch-out-when-hiring-moving-company-mg13073536.jpg"
 publishDate: "March 21, 2022"
 lastUpdated: "October 29, 2026"
 category: "general"

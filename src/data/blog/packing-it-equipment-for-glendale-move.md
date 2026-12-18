@@ -2,7 +2,7 @@
 slug: "packing-it-equipment-for-glendale-move"
 title: "Packing IT Equipment for Glendale Move"
 metaDescription: "In case you are packing IT equipment for Glendale move, you have come to the right place to learn everything there is about this one."
-featuredImage: "/images/blog/645ab1d979228738925bf32e_F-2-1.jpg"
+featuredImage: "/images/blog/645ab1d979228738925bf32e_F-2-1-mg17290592.jpg"
 publishDate: "May 26, 2021"
 lastUpdated: "May 26, 2021"
 category: "los-angeles"

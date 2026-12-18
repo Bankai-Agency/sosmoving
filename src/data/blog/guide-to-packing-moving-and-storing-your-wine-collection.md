@@ -2,7 +2,7 @@
 slug: "guide-to-packing-moving-and-storing-your-wine-collection"
 title: "Guide to Packing, Moving & Storing Your Wine Collection - SOS Moving & Storage"
 metaDescription: "Check out the simple steps to minimize the risk of damage when packing and moving your wine collection. Read more to know about proper storing conditions."
-featuredImage: "/images/blog/645ab1d9792287082a5bef9c_blog-post-3.jpg"
+featuredImage: "/images/blog/645ab1d9792287082a5bef9c_blog-post-3-mg26613978.jpg"
 publishDate: "January 26, 2023"
 lastUpdated: "January 26, 2023"
 category: "general"

@@ -2,7 +2,7 @@
 slug: "7-tips-for-decorating-your-new-lancaster-home"
 title: "7 tips for decorating your new Lancaster home"
 metaDescription: "In case you are interested in decorating your new Lancaster home, there are some things you can do to make this really easy and exciting."
-featuredImage: "/images/blog/645ab1d9792287a3755bf29a_F.jpg"
+featuredImage: "/images/blog/645ab1d9792287a3755bf29a_F-mg28006174.jpg"
 publishDate: "August 18, 2021"
 lastUpdated: "August 18, 2021"
 category: "after-the-move"

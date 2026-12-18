@@ -2,7 +2,7 @@
 slug: "packing-garage-before-the-move-from-glendale-ca"
 title: "Packing Garage Before the Move From Glendale CA"
 metaDescription: "In case you are packing garage before the move from Glendale CA, you will need to read our guide to do it properly and without problems."
-featuredImage: "/images/blog/645ab1d97922870b8d5bf303_P1-2-1.jpg"
+featuredImage: "/images/blog/645ab1d97922870b8d5bf303_P1-2-1-mg81619468.jpg"
 publishDate: "June 16, 2021"
 lastUpdated: "June 16, 2021"
 category: "los-angeles"

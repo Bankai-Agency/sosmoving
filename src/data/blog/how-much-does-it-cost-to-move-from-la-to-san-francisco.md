@@ -2,7 +2,7 @@
 slug: "how-much-does-it-cost-to-move-from-la-to-san-francisco"
 title: "How Much Does It Cost to Move From LA to San Francisco? - SOS Moving & Storage"
 metaDescription: "Have you been considering moving from LA to SF lately? Well, trading the sunshine and beautiful sceneries of Southern California for the Golden Gate City located in the Northern region might just be the best choice for you if you are looking to settle down in a city with a thriving economy. After all, San […]"
-featuredImage: "/images/blog/645ab1d979228751cf5bf211_moving-from-la-to-sf.jpg"
+featuredImage: "/images/blog/645ab1d979228751cf5bf211_moving-from-la-to-sf-mg175714558.jpg"
 publishDate: "May 30, 2022"
 lastUpdated: "May 30, 2022"
 category: "long-distance"

@@ -2,7 +2,7 @@
 slug: "moving-boxes-complete-guide-sizes-prices-where-to-buy"
 title: "Where to Get Cheap Moving Boxes (and What They Cost)"
 metaDescription: "Where to get cheap moving boxes: Walmart, Home Depot, Lowe's and U-Haul prices by size, what a full move costs, and when free or mover boxes make sense."
-featuredImage: "/images/blog/69219371ce17890b34c0878d_moving-boxes-complete-guide-sizes-prices-where-to-buy-img.jpg"
+featuredImage: "/images/blog/69219371ce17890b34c0878d_moving-boxes-complete-guide-sizes-prices-where-to-buy-img-mg969331.jpg"
 publishDate: "November 20, 2025"
 lastUpdated: "October 29, 2026"
 category: "packing-tips"

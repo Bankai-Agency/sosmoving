@@ -2,7 +2,7 @@
 slug: "average-cost-of-moving-in-los-angeles"
 title: "Moving Cost in Los Angeles: How Much Movers Charge"
 metaDescription: "How much a local move in Los Angeles costs: hourly rates by crew size and day, totals from a studio to a 4-bedroom, extra fees and what drives LA prices up."
-featuredImage: "/images/blog/645ab1d979228770075bf203_cost-of-moving-in-los-angeles.jpg"
+featuredImage: "/images/blog/645ab1d979228770075bf203_cost-of-moving-in-los-angeles-mg3519097.jpg"
 publishDate: "October 3, 2022"
 lastUpdated: "October 29, 2026"
 category: "los-angeles"

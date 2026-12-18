@@ -2,7 +2,7 @@
 slug: "la-canada-flintridge-movers-guide"
 title: "La Cañada Flintridge Movers: Top Schools & Mountain Living"
 metaDescription: "Moving to La Cañada Flintridge? Discover California's top-rated schools and foothill luxury. Complete guide with costs and neighborhoods."
-featuredImage: "/images/blog/68dbe6c27c608d144335c31b_la-canada-flintridge-movers-guide-img.jpg"
+featuredImage: "/images/blog/68dbe6c27c608d144335c31b_la-canada-flintridge-movers-guide-img-mg41001693.jpg"
 publishDate: "September 30, 2025"
 lastUpdated: "September 30, 2025"
 category: "los-angeles"

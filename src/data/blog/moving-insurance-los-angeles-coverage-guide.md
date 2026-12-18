@@ -2,7 +2,7 @@
 slug: "moving-insurance-los-angeles-coverage-guide"
 title: "Moving Insurance Los Angeles"
 metaDescription: "Complete guide to moving insurance in LA. Basic vs full coverage, claims process, what's covered. Protect your belongings properly!"
-featuredImage: "/images/blog/690c90929456018387b0ae21_moving-insurance-los-angeles-coverage-guide-img.jpg"
+featuredImage: "/images/blog/690c90929456018387b0ae21_moving-insurance-los-angeles-coverage-guide-img-mg25855740.jpg"
 publishDate: "November 5, 2025"
 lastUpdated: "November 5, 2025"
 category: "moving-professionals"

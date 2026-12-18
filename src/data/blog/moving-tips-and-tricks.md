@@ -2,7 +2,7 @@
 slug: "moving-tips-and-tricks"
 title: "Moving Tips and Tricks - SOS Moving & Storage"
 metaDescription: "Moving tips and tricks are here to help you experience a stress-free relocation. Contact SOS Moving and Storage Los Angeles to get more info!"
-featuredImage: "/images/blog/645ab1d979228748215bf491_Moving_tips_and_tricks_main__750x4251_large-1.jpg"
+featuredImage: "/images/blog/645ab1d979228748215bf491_Moving_tips_and_tricks_main__750x4251_large-1-mg3953866.jpg"
 publishDate: "September 15, 2020"
 lastUpdated: "September 15, 2020"
 category: "general"

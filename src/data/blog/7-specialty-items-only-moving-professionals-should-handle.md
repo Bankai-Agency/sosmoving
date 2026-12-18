@@ -2,7 +2,7 @@
 slug: "7-specialty-items-only-moving-professionals-should-handle"
 title: "7 specialty items only moving professionals should handle"
 metaDescription: "There are some specialty items only moving professionals should handle. If you are interested to learn more about them, read our guide."
-featuredImage: "/images/blog/645ab1d9792287a1a65bf3d0_Featured1-1.jpg"
+featuredImage: "/images/blog/645ab1d9792287a1a65bf3d0_Featured1-1-mg25969956.jpg"
 publishDate: "February 25, 2021"
 lastUpdated: "February 25, 2021"
 category: "moving-professionals"

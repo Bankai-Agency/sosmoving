@@ -2,7 +2,7 @@
 slug: "how-to-evaluate-your-interstate-movers"
 title: "How to Evaluate Your Interstate Movers? - SOS Moving & Storage"
 metaDescription: "How should you evaluate your interstate movers? What should you be looking for and value? Read the article from SOS Moving and Storage LA to find out!"
-featuredImage: "/images/blog/645ab1d979228781465bf456_feature-1.jpg"
+featuredImage: "/images/blog/645ab1d979228781465bf456_feature-1-mg12558035.jpg"
 publishDate: "November 6, 2020"
 lastUpdated: "November 6, 2020"
 category: "long-distance"

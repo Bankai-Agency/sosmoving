@@ -2,7 +2,7 @@
 slug: "expand-your-business-to-ca-without-breaking-the-bank"
 title: "Expand Your Business to CA Without Breaking the Bank"
 metaDescription: "There are some things you can do to expand your business to CA without breaking the bank. One of them is reading our guide!"
-featuredImage: "/images/blog/645ab1d97922873e8f5bf312_F-4-2048x864.jpg"
+featuredImage: "/images/blog/645ab1d97922873e8f5bf312_F-4-2048x864-mg21540491.jpg"
 publishDate: "June 12, 2021"
 lastUpdated: "June 12, 2021"
 category: "long-distance"

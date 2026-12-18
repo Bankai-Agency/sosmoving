@@ -2,7 +2,7 @@
 slug: "reason-to-hire-movers-for-a-long-distance-move-to-or-from-la"
 title: "Reason to hire movers for a long distance move to or from LA"
 metaDescription: "In case you wish to hire movers for a long distance move to or from LA, you have come to the perfect place. Read our guide for more tips!"
-featuredImage: "/images/blog/645ab1d9792287a3e35bf2ac_F.jpg"
+featuredImage: "/images/blog/645ab1d9792287a3e35bf2ac_F-mg418611970.jpg"
 publishDate: "July 31, 2021"
 lastUpdated: "July 31, 2021"
 category: "long-distance"

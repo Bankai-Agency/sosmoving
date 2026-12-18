@@ -2,7 +2,7 @@
 slug: "how-to-avoid-downtime-when-relocating-your-business-to-ca"
 title: "How to avoid downtime when relocating your business to CA"
 metaDescription: "There are some ways to avoid downtime when relocating your business to CA. Read our guide for more information about this one."
-featuredImage: "/images/blog/645ab1d97922879a835bf2cc_F-1.jpg"
+featuredImage: "/images/blog/645ab1d97922879a835bf2cc_F-1-mg3938734.jpg"
 publishDate: "July 18, 2021"
 lastUpdated: "July 18, 2021"
 category: "long-distance"

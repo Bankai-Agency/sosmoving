@@ -2,7 +2,7 @@
 slug: "how-to-dispose-of-a-mattress-when-moving"
 title: "How to Dispose of a Mattress When Moving LA"
 metaDescription: "Need to dispose of a mattress before moving in LA? Free pickup options, donation centers, recycling programs. Legal disposal methods explained!"
-featuredImage: "/images/blog/692d6b384596439c9a01ad08_how-to-dispose-of-a-mattress-when-moving-img.jpg"
+featuredImage: "/images/blog/692d6b384596439c9a01ad08_how-to-dispose-of-a-mattress-when-moving-img-mg38866293.jpg"
 publishDate: "November 25, 2025"
 lastUpdated: "November 25, 2025"
 category: "general"

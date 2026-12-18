@@ -2,7 +2,7 @@
 slug: "7-tips-you-need-to-keep-in-mind-when-planning-a-commercial-move"
 title: "7 Tips You Need To Keep In Mind When Planning A Commercial Move - SOS Moving & Storage"
 metaDescription: "Table of Contents Get an Early Start Inform Your Stakeholders About Your Move Create a Full Inventory List Hire Specialized Commercial Moves Allow the Professionals to Handle the Packing Encourage Your Employees to Pack Their Desks Evaluate Your Storage Needs Moves are always a more complex and extensive task than they seem initially. They […]"
-featuredImage: "/images/blog/645ab1d97922872db75bf208_tips-you-need-to-keep-in-mind-when-planning-a-commercial-move.jpg"
+featuredImage: "/images/blog/645ab1d97922872db75bf208_tips-you-need-to-keep-in-mind-when-planning-a-commercial-move-mg21518915.jpg"
 publishDate: "June 6, 2022"
 lastUpdated: "June 6, 2022"
 category: "general"

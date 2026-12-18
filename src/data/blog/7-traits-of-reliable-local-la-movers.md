@@ -2,7 +2,7 @@
 slug: "7-traits-of-reliable-local-la-movers"
 title: "7 traits of reliable local LA movers"
 metaDescription: "In case you are looking for some reliable local LA movers, then you have come to the perfect place to learn more about them!"
-featuredImage: "/images/blog/645ab1d9792287da325bf28b_F-1.jpg"
+featuredImage: "/images/blog/645ab1d9792287da325bf28b_F-1-mg25622074.jpg"
 publishDate: "August 22, 2021"
 lastUpdated: "August 22, 2021"
 category: "local-moving-tips"

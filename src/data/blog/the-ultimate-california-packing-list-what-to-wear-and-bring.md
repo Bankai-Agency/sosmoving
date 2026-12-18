@@ -2,7 +2,7 @@
 slug: "the-ultimate-california-packing-list-what-to-wear-and-bring"
 title: "The ultimate California packing list: what to wear and bring"
 metaDescription: "You will need to make sure that you create the finest California packing list if you want to complete your relocation without any issues."
-featuredImage: "/images/blog/645ab1d97922876eac5bf39b_list-3205464_640-1.jpg"
+featuredImage: "/images/blog/645ab1d97922876eac5bf39b_list-3205464_640-1-mg172721731.jpg"
 publishDate: "March 12, 2021"
 lastUpdated: "March 12, 2021"
 category: "long-distance"
