@@ -2,7 +2,7 @@
 slug: "ways-to-involve-your-children-in-the-moving-process"
 title: "Ways to Involve Your Children in the Moving Process - SOS Moving & Storage"
 metaDescription: "There are ways you can involve your children in the moving process with ease. Here are some tips and tricks that will help you out!"
-featuredImage: "/images/blog/645ab1d979228719bb5bf437_geature-mom-and-dauther-1.jpg"
+featuredImage: "/images/blog/645ab1d979228719bb5bf437_geature-mom-and-dauther-1-mg1125582.jpg"
 publishDate: "December 29, 2020"
 lastUpdated: "December 29, 2020"
 category: "general"

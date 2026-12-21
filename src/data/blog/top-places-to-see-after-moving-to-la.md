@@ -2,7 +2,7 @@
 slug: "top-places-to-see-after-moving-to-la"
 title: "Top Places to See After Moving to LA - SOS Moving & Storage"
 metaDescription: "Los Angeles is a city full of wonders. That is why we have narrowed down the list of places to see after moving to LA. Take a look."
-featuredImage: "/images/blog/645ab1d97922875e9e5bf278_griffith-observatory-3897616_1280.png"
+featuredImage: "/images/blog/645ab1d97922875e9e5bf278_griffith-observatory-3897616_1280-mg26740549.jpg"
 publishDate: "September 12, 2021"
 lastUpdated: "September 12, 2021"
 category: "los-angeles"

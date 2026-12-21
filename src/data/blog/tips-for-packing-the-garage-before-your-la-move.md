@@ -2,7 +2,7 @@
 slug: "tips-for-packing-the-garage-before-your-la-move"
 title: "Tips for packing the garage before your LA move"
 metaDescription: "In case you are packing the garage before your LA move, make sure to learn how to do it. Fortunately, our guide can help you out!"
-featuredImage: "/images/blog/645ab1d979228715475bf377_Featured-1-1.jpg"
+featuredImage: "/images/blog/645ab1d979228715475bf377_Featured-1-1-mg412835806.jpg"
 publishDate: "April 14, 2021"
 lastUpdated: "April 14, 2021"
 category: "general"

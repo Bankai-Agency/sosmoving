@@ -2,7 +2,7 @@
 slug: "what-to-know-about-moving-company-insurance-and-coverage"
 title: "What to Know About Moving Insurance & Coverage - SOS Moving & Storage"
 metaDescription: "Released & full value protection. What's not included in coverage. Moving insurance for DIY. 3rd party insurance. Homeowners/renters insurance."
-featuredImage: "/images/blog/645ab1d979228749fc5bf242_what-to-know-about-moving-insurance-coverage.jpg"
+featuredImage: "/images/blog/645ab1d979228749fc5bf242_what-to-know-about-moving-insurance-coverage-mg1211583.jpg"
 publishDate: "April 11, 2022"
 lastUpdated: "April 11, 2022"
 category: "general"

@@ -2,7 +2,7 @@
 slug: "tips-on-how-to-move-to-los-angeles-on-a-budget"
 title: "Tips on How to Move to Los Angeles on a Budget - SOS Moving & Storage"
 metaDescription: "Cost of living in LA. Calculate your moving costs. Think about other expenses. Affordable places to rent in LA. Finding a job in LA. Your backup plan. Read more"
-featuredImage: "/images/blog/645ab1d979228705fe5bf213_how-to-move-to-los-angeles-on-a-budget.jpg"
+featuredImage: "/images/blog/645ab1d979228705fe5bf213_how-to-move-to-los-angeles-on-a-budget-mg149299595.jpg"
 publishDate: "May 9, 2022"
 lastUpdated: "May 9, 2022"
 category: "general"

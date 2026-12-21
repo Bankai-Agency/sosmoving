@@ -2,7 +2,7 @@
 slug: "tips-for-moving-carpets-and-rugs-in-la"
 title: "Tips for Moving Carpets and Rugs in LA - SOS Moving & Storage"
 metaDescription: "When you're moving to LA you can't miss taking your carpets with you. Here are some tips on moving carpets and rugs in LA."
-featuredImage: "/images/blog/645ab1d97922872c865bf3a5_rug-main-1.jpg"
+featuredImage: "/images/blog/645ab1d97922872c865bf3a5_rug-main-1-mg41673704.jpg"
 publishDate: "March 16, 2021"
 lastUpdated: "March 16, 2021"
 category: "los-angeles"

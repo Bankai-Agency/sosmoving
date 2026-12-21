@@ -2,7 +2,7 @@
 slug: "weekend-moving-los-angeles-guide"
 title: "Do Movers Work on Weekends? LA Rates & Tips"
 metaDescription: "Yes, most movers work weekends. SOS Moving runs crews Monday–Sunday, 8AM–6PM. See real Friday–Sunday rates, worked examples and LA curb rules before you book."
-featuredImage: "/images/blog/68e3e00d37a3911dd4e04244_weekend-moving-los-angeles-guide-img.jpg"
+featuredImage: "/images/blog/68e3e00d37a3911dd4e04244_weekend-moving-los-angeles-guide-img-mg8622829.jpg"
 publishDate: "October 4, 2025"
 lastUpdated: "October 29, 2026"
 category: "moving-day-preparation"

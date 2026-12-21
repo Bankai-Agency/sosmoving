@@ -2,7 +2,7 @@
 slug: "what-to-know-when-you-are-selecting-a-moving-company"
 title: "What to Know When You Are Selecting a Moving Company? - SOS Moving & Storage"
 metaDescription: "Here is what to know when you are selecting a moving company. Get in touch with SOS Moving and Storage Los Angeles and get a free moving quote."
-featuredImage: "/images/blog/645ab1d979228709365bf48b_labor_large-1.jpg"
+featuredImage: "/images/blog/645ab1d979228709365bf48b_labor_large-1-mg25622094.jpg"
 publishDate: "September 16, 2020"
 lastUpdated: "September 16, 2020"
 category: "general"

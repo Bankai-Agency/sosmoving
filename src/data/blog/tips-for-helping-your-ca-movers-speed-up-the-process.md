@@ -2,7 +2,7 @@
 slug: "tips-for-helping-your-ca-movers-speed-up-the-process"
 title: "Tips for helping your CA movers speed up the process"
 metaDescription: "There are some ideas you might have for helping your CA movers speed up the process. Make sure to read our guide for some more of them!"
-featuredImage: "/images/blog/645ab1d979228718905bf316_F-3-1.jpg"
+featuredImage: "/images/blog/645ab1d979228718905bf316_F-3-1-mg27507008.jpg"
 publishDate: "June 4, 2021"
 lastUpdated: "June 4, 2021"
 category: "los-angeles"
