@@ -14,6 +14,17 @@ import type { ParsedSection } from '@/components/sections/types';
 
 const PAGES_DIR = join(process.cwd(), 'public/pages');
 
+// Standing early-booking offer, one line under the first step of every quote
+// form. It is part of the page HTML (not added by a script) so the form does
+// not jump after load. Set to '' to take the line off the site.
+// The dated holiday offers live in public/sos-offers.js.
+const EARLY_BOOKING_LINE =
+  '<b>Booking 14+ days ahead?</b> We waive the $30 gas fee on moves with 3+ movers.';
+
+// The gas fee is part of the hourly local rate: the ad landings keep their
+// own layout, and the long-distance pages are priced differently.
+const NO_EARLY_BOOKING = /^ads__|long-distance|interstate|cross-country|state-to-state/;
+
 const cache = new Map<string, ParsedSection[]>();
 
 export function parsePageSections(slug: string): ParsedSection[] {
@@ -45,6 +56,17 @@ export function parsePageSections(slug: string): ParsedSection[] {
       `<div class="vidzflow-facade" data-src="${escAttr(src)}" data-title="${escAttr(title)}" aria-label="${escAttr(title)}" style="width:100%;height:100%;background:#000;overflow:hidden"></div>`
     );
   });
+
+  if (EARLY_BOOKING_LINE && !NO_EARLY_BOOKING.test(slug)) {
+    $('form').each((_i, form) => {
+      $(form)
+        .find('.services-hero-form-submit-wrap')
+        .first()
+        .children('div')
+        .first()
+        .append(`<span class="sos-early-offer">${EARLY_BOOKING_LINE}</span>`);
+    });
+  }
 
   const sections: ParsedSection[] = [];
   $('body').children().each((_i, el) => {

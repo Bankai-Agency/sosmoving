@@ -251,3 +251,18 @@ html.sos-native .cta-form-step-1.sos-step-hidden {
   .faq-dd-content.is-light { font-size: max(11px, 1rem); }
   .description-1 { font-size: max(11px, 2.821vw); }
 }
+
+/* Early-booking offer line under the first step of the quote forms
+   (added to the page HTML in src/lib/page-sections.ts). */
+.sos-early-offer {
+  display: block;
+  margin-top: .75rem;
+  padding: .55rem .8rem;
+  border-radius: .6rem;
+  background: #fff6b8;
+  color: #1a1a1a;
+  font-size: .95em;
+  line-height: 1.35;
+  text-align: left;
+}
+.sos-early-offer b { font-weight: 700; }

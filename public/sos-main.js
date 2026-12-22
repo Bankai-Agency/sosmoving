@@ -223,6 +223,23 @@
     // campaign. Values already in the URL are never overwritten.
     formData.page_path = withAttributionParams(formData.page_path);
 
+    // Holiday offer the visitor was shown (sos-offers.js). The code rides
+    // with the lead twice: in the comments, where the sales rep reads it in
+    // the request, and in page_path as promo=CODE next to the click id and
+    // UTM tags, so it is also in the raw payload of the MoveBoard log.
+    var sosOfferLead = window.sosOffer && typeof window.sosOffer.forLead === "function" ? window.sosOffer.forLead() : null;
+    if (sosOfferLead) {
+        formData.promo_code = sosOfferLead.code;
+        formData.field_additional_comments = formData.field_additional_comments
+            ? formData.field_additional_comments + " | " + sosOfferLead.note
+            : sosOfferLead.note;
+        try {
+            var offerUrl = new URL(formData.page_path, window.location.origin);
+            offerUrl.searchParams.set("promo", sosOfferLead.code);
+            formData.page_path = offerUrl.toString();
+        } catch (e) {}
+    }
+
     if (!formData.field_date) {
         var now = new Date();
         formData.field_date = now.getFullYear() + "-" +

@@ -74,6 +74,7 @@ const FIELD_LABELS: Record<string, string> = {
   company_name: 'Company',
   checkbox: 'Privacy Policy',
   calc_summary: 'Price calculator',
+  promo_code: 'Promo code',
   page_path: 'Page URL',
 };
 

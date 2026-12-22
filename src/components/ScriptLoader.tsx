@@ -115,6 +115,10 @@ export default function ScriptLoader() {
           select2: !lean || has('.is-select, .is-address-autocomplate'),
         };
 
+        // Holiday offers (popup texts, bottom bar, promo code in the lead):
+        // the main site only, the ad landings stay as they are.
+        const offers = !document.documentElement.classList.contains('sos-ads');
+
         if (native) {
           preloadScripts(
             [
@@ -128,6 +132,7 @@ export default function ScriptLoader() {
               need.datepicker && '/vendor/datepicker.min.js',
               need.select2 && '/vendor/select2.min.js',
               '/sos-main.js',
+              offers && '/sos-offers.js',
               '/custom-scripts.js',
             ].filter((s): s is string => !!s),
           );
@@ -243,6 +248,14 @@ export default function ScriptLoader() {
         // public gh/Evgeny2723/sos-moving repo (@adaf8ac) so the site no
         // longer depends on it.
         await loadScript('/sos-main.js');
+
+        // ── Step 7.5: Holiday offers ──
+        // Before custom-scripts.js, which asks window.sosOffer how to run the
+        // popup and what to add to the lead. A blocked or failed load must
+        // not stop the chain: the site then simply runs without the offer.
+        if (offers) {
+          await loadScript('/sos-offers.js').catch((e) => console.warn('[ScriptLoader] offers unavailable:', e));
+        }
 
         // ── Step 8: Custom scripts (exit popup, touchbar, form validation) ──
         await loadScript('/custom-scripts.js');

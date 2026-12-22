@@ -139,7 +139,13 @@ if (document.getElementById("exit-popup")) {
     const ONE_HOUR = 60 * 60 * 1000;
     const STORAGE_KEY = "exitPopupShownAt";
 
+    // Holiday offers (sos-offers.js): while one runs, this same popup
+    // carries the offer. `offer` is null outside the offer dates.
+    const offer = window.sosOffer && window.sosOffer.active ? window.sosOffer : null;
+
     function showPopup() {
+      // The visitor already opened it from the offer bar - don't push it again.
+      if (offer && offer.popupOpened) return;
       if (!hasShownPopup) {
         const popupElement = document.getElementById("exit-popup");
         if (popupElement) {
@@ -148,6 +154,7 @@ if (document.getElementById("exit-popup")) {
         hasShownPopup = true;
         localStorage.setItem(STORAGE_KEY, Date.now());
         document.removeEventListener("mouseleave", handleMouseLeave);
+        if (offer) offer.onPopupShown();
       }
     }
 
@@ -185,6 +192,13 @@ if (document.getElementById("exit-popup")) {
         setTimeout(function() {
           document.addEventListener("mouseleave", handleMouseLeave);
         }, 20000);
+        // With an offer the popup does not wait for the visitor to leave:
+        // it opens by itself, unless they are in the middle of a form.
+        if (offer && !offer.preview) {
+          setTimeout(function() {
+            if (!offer.visitorBusy()) showPopup();
+          }, 20000);
+        }
       }
     }
 
@@ -529,6 +543,10 @@ if (document.getElementById("exit-popup")) {
     fd.forEach(function(value, key) {
       if (typeof value === 'string' && value.trim() !== '') fields[key] = value;
     });
+    // Holiday offer the visitor was shown (sos-offers.js): its code goes
+    // into the backup e-mail as one more field.
+    var offer = window.sosOffer && typeof window.sosOffer.forLead === 'function' ? window.sosOffer.forLead() : null;
+    if (offer) fields.promo_code = offer.code;
     return {
       formName: (form.getAttribute('data-name') || form.getAttribute('name') || form.id || 'form').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim(),
       page: window.location.pathname,
@@ -543,7 +561,8 @@ if (document.getElementById("exit-popup")) {
       event: 'lead_submit',
       formName: payload.formName,
       page: payload.page,
-      lead_channel: payload.attribution ? payload.attribution.channel : ''
+      lead_channel: payload.attribution ? payload.attribution.channel : '',
+      offer_code: payload.fields.promo_code || ''
     });
   }
 
