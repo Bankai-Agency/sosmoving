@@ -1,8 +1,8 @@
 // ── Holiday offers of the main site ──
 // A dated offer from the calendar below turns the callback popup
-// (#exit-popup, src/data/shared/exit-popup.html) into the offer popup, adds
-// a slim bar at the bottom of the screen and sends its code along with the
-// lead. Outside the dates this file does nothing. The ad landings (/ads/*)
+// (#exit-popup, src/data/shared/exit-popup.html) into the offer popup, leaves
+// a slim bar at the bottom of the screen once it is closed and sends its code
+// along with the lead. Outside the dates this file does nothing. The ad landings (/ads/*)
 // do not load it at all (ScriptLoader.tsx).
 //
 // To run a new offer: add a line to OFFERS. To stop one early: delete its
@@ -114,7 +114,11 @@
       }
       return false;
     },
-    onPopupShown: function () {}
+    onPopupShown: function () {},
+    // The bar on its own, for the cases where a window over the page would
+    // be in the way (custom-scripts.js decides): a form in progress, a
+    // phone visitor from an ad.
+    showBar: function () {}
   };
 
   if (!active) return;
@@ -294,6 +298,8 @@
     track('offer_view', 'bar');
   }
 
+  api.showBar = showBar;
+
   function hideBar() {
     if (!bar) return;
     barOn = false;
@@ -329,17 +335,15 @@
     }).observe(popup, { attributes: true, attributeFilter: ['style'] });
   }
 
-  var isPhoneOrTablet = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || window.innerWidth <= 991;
+  // A first-time visitor gets the popup from custom-scripts.js (after 20 s,
+  // or on exit intent on desktop), and the bar once it is closed.
   var seenBefore = store(SEEN_KEY);
 
   if (preview) {
     showBar();
     setTimeout(openPopup, 1200);
-  } else if (isPhoneOrTablet) {
-    // Phones: the bar is the offer, no window over the page on arrival.
-    setTimeout(showBar, 1500);
   } else if (seenBefore && seenBefore.code === active.code) {
-    // Desktop, came back after having seen the popup: keep the offer in sight.
+    // Came back after having seen the offer: keep it in sight.
     setTimeout(showBar, 1500);
   }
 })();

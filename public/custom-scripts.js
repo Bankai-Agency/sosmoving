@@ -184,22 +184,28 @@ if (document.getElementById("exit-popup")) {
     if (shouldShowPopupAgain()) {
       const isMobile = isMobileOrTablet();
       const fromCPC = isFromCPC();
+      // With an offer the popup opens by itself after 20 s on every device.
+      // A visitor in the middle of a form gets the offer bar instead of a
+      // window over what they are typing.
+      const openOffer = function() {
+        if (offer.visitorBusy()) offer.showBar(); else showPopup();
+      };
+      const timedOffer = offer && !offer.preview;
       if (isMobile && fromCPC) {
-        // Do nothing for mobile CPC users
+        // No popup for mobile CPC users; an offer still reaches them as the bar.
+        if (timedOffer) offer.showBar();
       } else if (isMobile) {
-        setTimeout(showPopup, 45000);
+        if (timedOffer) setTimeout(openOffer, 20000);
+        else setTimeout(showPopup, 45000);
       } else {
         setTimeout(function() {
           document.addEventListener("mouseleave", handleMouseLeave);
         }, 20000);
-        // With an offer the popup does not wait for the visitor to leave:
-        // it opens by itself, unless they are in the middle of a form.
-        if (offer && !offer.preview) {
-          setTimeout(function() {
-            if (!offer.visitorBusy()) showPopup();
-          }, 20000);
-        }
+        if (timedOffer) setTimeout(openOffer, 20000);
       }
+    } else if (offer && !offer.preview) {
+      // Had the popup within the hour: the bar keeps the offer in sight.
+      offer.showBar();
     }
 
     const closeButton = document.getElementById("close-popup");
